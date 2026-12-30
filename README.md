@@ -170,7 +170,7 @@ VeloDisk 支持多块外接盘，并在读取前让用户选择目标 USB 型号
 
 - **测速临时文件路径**：此前 `DocumentViewPicker` 返回的目录 URI 被直接拼接文件名交给 `fs.open(..., CREATE)`，在外接盘上会报 `13900002 No such file or directory`。现在改用 `fileUri.FileUri(uri).path` 转出的路径，并依次尝试 `/storage/External/<id>/...`、`/mnt/data/external/<id>/...` 和原始 URI；临时文件、释放和回收站仍以实际打开的候选路径为准。
 - **测速目录**：页面打开时通过 `volumeManager.getExternalVolumeInfos()` 自动定位已挂载外接卷的根目录，恢复使用 `file://docs/storage/External/<uuid>` 及 `FileUri` 转换后的候选路径。`DocumentViewPicker` 和目录权限持久化代码仍保留为未启用的后备实现，但当前 2in1/PC 的自动目标流程不会触发选择器。当前发行包仅支持 2in1。
-- 为上述能力新增系统授权权限 `ohos.permission.FILE_ACCESS_PERSIST`、`ohos.permission.GET_STORAGE_VOLUME_INFO`（均为 system_grant normal）。
+- 历史上曾为文件夹授权声明 `ohos.permission.FILE_ACCESS_PERSIST` 和 `ohos.permission.GET_STORAGE_VOLUME_INFO`；当前没有启用的文件夹持久化授权功能，因此发行包已移除未使用的 `FILE_ACCESS_PERSIST`，只保留卷枚举所需的 `GET_STORAGE_VOLUME_INFO`（normal，system_grant）。
 - **导出**：读取会话保持期间（按钮显示“结束读取”）导出按钮保持可用，健康数据已经在内存中，不再要求先结束读取；只有扫描进行中或确认框打开时禁用。
 - **标题栏**：读取/结束读取、导出、诊断、设置所在的按钮行高度适配 56vp 标题栏并垂直居中。
 - **最小化**：`EntryAbility.onBackground()` 不再取消 SMART 读取/会话，`Index.onPageHide()` 不再触发生命周期取消；只有窗口/Ability 真正销毁（`onWindowStageDestroy` / `onDestroy`）才释放 USB 接口。最小化时不会再把硬盘还给系统；测速仍会因退到后台而取消，因为其 I/O 依赖前台运行和可见进度。
@@ -193,6 +193,16 @@ hvigorw --mode module -p product=default -p module=entry@default -p buildMode=de
 ```
 
 如果修改了 `entry/src/main/cpp` 下的 native 代码，但增量构建后运行时报 `native 模块缺少 ...` 或 `xxx is not a function`，请先清理构建缓存：在 DevEco Studio 中执行 Build > Clean Project；仍不行时关闭工程，删除 `entry/build`、`entry/.cxx` 和项目根目录的 `.hvigor`，再重新打开并构建。旧版 `libdiskinfo.so` 被增量打包会覆盖新编译的 native 库。
+
+### 上架包构建
+
+发布到 AppGallery 时，除了使用 Release 证书和 Release Profile，还必须同时满足：
+
+- 在 DevEco Studio 选择 **Release** 构建模式；
+- 本地 `build-profile.json5` 的产品 `buildOption.debuggable` 设为 `false`（设为 `true` 会在包内写入 `"debug": true`）；
+- 使用 **Build → Build Hap(s)/APP(s) → Build APP(s)** 生成 `build/outputs/default/*.app`。
+
+只配置发布签名并不意味着包内调试标记已经关闭；AGC 会直接检查包内 `module.json` 的 `buildMode` 和 `debug` 字段。
 
 未配置签名时会生成：
 

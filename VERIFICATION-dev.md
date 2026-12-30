@@ -265,3 +265,15 @@
 - **问题**：`icon-build/store_icon_1024.png`、`store_icon_216.png` 和 `store/icon/appgallery_icon_400.png` 都带透明圆角（RGBA，四角透明）。AGC 对 HarmonyOS 2in1 要求图标为正方形 216×216 或 1024×1024 PNG，上架检测 FAQ 还明确禁止透明像素和自行裁剪的圆角；当前素材直接上传会被拒收。
 - **修复**：新增 `tools/make_store_icon.py`，从当前的 1024×1024 不透明背景层与前景层做 alpha 合成后转换为 RGB，生成 `icon-build/store_icon_1024.png`、`icon-build/store_icon_216.png`、`store/icon/appgallery_icon_1024.png`、`store/icon/appgallery_icon_216.png`。同时修复 `tools/make_icon.py` 中保存带透明角 composite 的旧逻辑。
 - **验证**：新图标为 1024×1024 与 216×216 RGB PNG，无 alpha 通道，四角不透明，文件小于 3 MB；应用包中的分层图标不需要重新构建。AGC 提交时优先上传 `store/icon/appgallery_icon_1024.png`。旧的 400×400 透明圆角上传图已删除，避免误选。
+
+## 25. AppGallery 上架检测两项失败修复（当前）
+
+- **失败一（调试信息）**：上传的 `.app` 内 `entry-default.hap/module.json` 的 `app` 节点包含 `"buildMode":"debug"` 和 `"debug":true`。原因是签名使用 Release 配置，但本地 `build-profile.json5` 产品的 `buildOption.debuggable` 为 `true`，并且 DevEco 之前按 Debug 模式编译。已将该本地产品配置改为 `"debuggable": false`，并以 Release 模式重新构建。新包内为 `buildMode: release`、`debug: false`，不再包含 `"debug":true`。
+- **失败二（ACL 声明不一致）**：AGC 检测到包内声明 `ohos.permission.FILE_ACCESS_PERSIST`，但发布 Profile 的 `allowed-acls` 为空。当前界面没有可使用该持久化文件夹授权功能的入口，因此从 `entry/src/main/module.json5` 移除了这个未使用权限；发布 Profile 无需申请或添加 ACL。
+- **新包验证**：
+  - 权限只剩 `ohos.permission.GET_STORAGE_VOLUME_INFO`，`allowed-acls: []` 与 Profile 一致；
+  - Profile 类型 `release`、分发类型 `app_gallery`、包名 `com.damncabbage.velodisk`；
+  - `hap-sign-tool verify-app` 对 `.app` 校验成功，摘要与签名链通过；
+  - 版本仍为 `0.9.0 / 1006002`，设备类型仅 `2in1`；
+  - 重建产物为 `build/outputs/default/DiskInfo-NVMe-default-signed.app`（约 2.49 MB）。
+- **第三项“鸿蒙生态规则检测”告警**：截图只显示告警汇总，未包含“详情”报告，无法从工程侧判断具体规则；它不同于前两项的“不通过”，需要用户在 AGC 点击“详情”提供报告后处理。
