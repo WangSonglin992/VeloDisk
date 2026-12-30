@@ -213,9 +213,14 @@ ImageDraw.Draw(mask).rounded_rectangle([0, 0, 143, 143], radius=34, fill=255)
 start.putalpha(mask)
 start.save(os.path.join(OUT, 'startIcon.png'))
 
-# AppGallery: square, no baked corners, RGB
-comp.save(os.path.join(OUT, 'store_icon_1024.png'))
-comp.resize((216, 216), Image.LANCZOS).save(os.path.join(OUT, 'store_icon_216.png'))
+# AppGallery: square, normally opaque, no baked corners, RGB. Flatten the
+# foreground over the opaque background instead of saving the transparent
+# composite directly; AppGallery rejects icons containing transparent pixels.
+store_icon = Image.alpha_composite(
+    bg_small.convert('RGBA'), fg_small).convert('RGB')
+store_icon.save(os.path.join(OUT, 'store_icon_1024.png'))
+store_icon.resize((216, 216), Image.LANCZOS).save(
+    os.path.join(OUT, 'store_icon_216.png'))
 
 for s in (512, 288, 144, 96, 64, 48):
     comp.resize((s, s), Image.LANCZOS).save(os.path.join(OUT, 'preview_%d.png' % s))

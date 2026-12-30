@@ -19,7 +19,7 @@ VeloDisk 以 MIT 许可在 GitHub 公开。源码、问题反馈和开发文档�
 
 ## VeloDisk 品牌与界面重设计（当前）
 
-- **独立品牌**：应用名、启动页、关于页和报告统一使用 **VeloDisk**；原创新图标为墨靛底色、青紫速度仪表弧与 V 字标记，已替换桌面图标、启动图标和应用市场图标。新图标预览见 `icon-build/preview_512.png`，设计规范见 `.superdesign/velodisk-design-system.md`。
+- **独立品牌**：应用名、启动页、关于页和报告统一使用 **VeloDisk**；原创新图标为墨靛底色、青紫速度仪表弧与 V 字标记，已替换桌面图标、启动图标和应用市场图标。新图标预览见 `icon-build/preview_512.png`，设计规范见 `.superdesign/velodisk-design-system.md`。**AGC 2in1 应用图标上传 `store/icon/appgallery_icon_1024.png`**（1024×1024、约 0.3 MB、RGB 无透明通道；素材规范也接受 216×216）；`appgallery_icon_216.png` 为备用尺寸。带透明圆角的预览图和原 400px 上传图均不符合当前规范，其中 400px 文件已从仓库移除。
 - **信息架构**：2in1/PC 外壳使用 **88vp 窄图标导航轨**（品牌图标、概览、设备、性能、底部关于），不再复用 DiskInfo 的硬盘列表侧栏；首页改为品牌 Hero、我的设备概览、空状态、统一高度且图标/标题/说明居中的三张功能卡片、界面风格快捷切换和本地隐私提示。
 - **界面风格切换**：概览页新增 Studio / Aurora / Midnight 三段式切换条，点击立即生效并持久化；设置 → 外观仍保留带预览的详细选择。三者共用 VeloDisk 新信息架构，同时保留各自不同的圆角、卡片表面、强调色和明暗表现。
 - **读取范围与确认说明**：点击读取后先显示 USB 型号组选择框；只有勾选的组会被扫描和接管，未勾选的组保持挂载。警告弹窗使用自定义排版，并将“这是当前 HarmonyOS 的接口限制，不是软件故障”放在独立的原因卡片中；三张编号说明分别解释先安全弹出所选组、只有所选组的卷未挂载才会接管 USB 接口、读取结束后重新连接。弹窗明确说明应用不会强制卸载仍挂载的磁盘，并提醒读取期间不要拔出所选设备。
@@ -249,7 +249,7 @@ node tests/read-groups/run.mjs
 - `tests/nvme-protocol/` — **新增** 离线协议测试
 - `tests/read-groups/` — **新增** USB 型号组读取范围与扫描过滤测试
 - `icon-build/`、`tools/make_icon*.py` — VeloDisk 图标生成脚本与不同尺寸的导出
-- `store/icon/` — 应用市场图标
+- `store/icon/` — AppGallery 方形不透明图标（1024 为推荐上传尺寸，216 为备用；由 `tools/make_store_icon.py` 从当前前景/背景层生成）
 
 ## 实现参考与许可
 

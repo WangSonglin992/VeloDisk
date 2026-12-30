@@ -259,3 +259,9 @@
 - **文档**：README 的设备支持范围改为“仅 2in1/PC，手机和平板不在支持范围”；`PHONE-TEST.md` 改名为历史试验记录并明确不代表当前功能；`CONTRIBUTING.md` 同步说明发行目标。现有移动端响应式代码仅作为历史实现保留，不再通过 manifest 分发或宣称支持。
 - **打包验证**：ArkTS、arm64 原生与 PackageHap 通过（仅 SignHap 受本环境签名材料限制）；五组离线测试通过。最终 HAP 的 `pack.info` 中模块与 package 的 `deviceType` 均为 `["2in1"]`，版本仍为 `0.9.0 / 1006002`。
 - **上架**：应用市场配置时应选择 2in1/PC 设备形态；该 HAP 不能在手机或平板安装，签名后仍建议在 2in1 真机确认功能卡居中、仓库链接与扩展分辨率布局。
+
+## 24. AppGallery 应用图标透明角修复（当前）
+
+- **问题**：`icon-build/store_icon_1024.png`、`store_icon_216.png` 和 `store/icon/appgallery_icon_400.png` 都带透明圆角（RGBA，四角透明）。AGC 对 HarmonyOS 2in1 要求图标为正方形 216×216 或 1024×1024 PNG，上架检测 FAQ 还明确禁止透明像素和自行裁剪的圆角；当前素材直接上传会被拒收。
+- **修复**：新增 `tools/make_store_icon.py`，从当前的 1024×1024 不透明背景层与前景层做 alpha 合成后转换为 RGB，生成 `icon-build/store_icon_1024.png`、`icon-build/store_icon_216.png`、`store/icon/appgallery_icon_1024.png`、`store/icon/appgallery_icon_216.png`。同时修复 `tools/make_icon.py` 中保存带透明角 composite 的旧逻辑。
+- **验证**：新图标为 1024×1024 与 216×216 RGB PNG，无 alpha 通道，四角不透明，文件小于 3 MB；应用包中的分层图标不需要重新构建。AGC 提交时优先上传 `store/icon/appgallery_icon_1024.png`。旧的 400×400 透明圆角上传图已删除，避免误选。
