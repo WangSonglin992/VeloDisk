@@ -1,0 +1,1236 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "VeloDisk — 磁碟健康與效能實驗室"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "home",
+      "value": "概覽"
+    },
+    {
+      "name": "home_intro",
+      "value": "VeloDisk 讀取 USB-NVMe 與 USB-SATA 磁碟的 SMART 健康資料，檢視屬性，測量本機或外接儲存效能，並匯出本機報告。"
+    },
+    {
+      "name": "home_steps_title",
+      "value": "使用步驟"
+    },
+    {
+      "name": "home_step_connect_title",
+      "value": "連接硬碟"
+    },
+    {
+      "name": "home_step_connect_desc",
+      "value": "用 USB 連接外接硬碟或硬碟盒，按系統提示允許存取。"
+    },
+    {
+      "name": "home_step_read_title",
+      "value": "自動讀取"
+    },
+    {
+      "name": "home_step_read_desc",
+      "value": "點擊頂部「讀取磁碟」後，先選擇要讀取的 USB 型號群組。請先在系統檔案管理程式中安全退出所選群組內所有磁碟區；未勾選的群組可以保持掛載。只有所選群組的磁碟區都回報未掛載，VeloDisk 才會接管這些群組。查看完畢點擊「結束讀取」歸還介面，若所選磁碟沒有自動恢復，請重新插拔。"
+    },
+    {
+      "name": "home_step_view_title",
+      "value": "查看健康"
+    },
+    {
+      "name": "home_step_view_desc",
+      "value": "在「硬碟」頁查看各項指標，讀取異常時到診斷頁排查。"
+    },
+    {
+      "name": "home_cta",
+      "value": "查看硬碟"
+    },
+    {
+      "name": "home_local_note",
+      "value": "所有資料均在本機讀取，不會上傳網路"
+    },
+    {
+      "name": "disks",
+      "value": "裝置"
+    },
+    {
+      "name": "refresh",
+      "value": "重新整理"
+    },
+    {
+      "name": "more",
+      "value": "更多"
+    },
+    {
+      "name": "settings",
+      "value": "設定"
+    },
+    {
+      "name": "about",
+      "value": "關於"
+    },
+    {
+      "name": "diagnostics",
+      "value": "診斷"
+    },
+    {
+      "name": "last_scan",
+      "value": "上次掃描"
+    },
+    {
+      "name": "scanning",
+      "value": "掃描中…"
+    },
+    {
+      "name": "no_disk",
+      "value": "未偵測到外接硬碟"
+    },
+    {
+      "name": "status_good",
+      "value": "良好"
+    },
+    {
+      "name": "status_caution",
+      "value": "警告"
+    },
+    {
+      "name": "status_bad",
+      "value": "不良"
+    },
+    {
+      "name": "status_unknown",
+      "value": "未知"
+    },
+    {
+      "name": "health",
+      "value": "健康狀態"
+    },
+    {
+      "name": "temperature",
+      "value": "溫度"
+    },
+    {
+      "name": "life",
+      "value": "剩餘壽命"
+    },
+    {
+      "name": "life_estimated",
+      "value": "估算"
+    },
+    {
+      "name": "power_on_hours",
+      "value": "通電時間"
+    },
+    {
+      "name": "power_on_count",
+      "value": "通電次數"
+    },
+    {
+      "name": "capacity",
+      "value": "容量"
+    },
+    {
+      "name": "info_title",
+      "value": "裝置資訊"
+    },
+    {
+      "name": "info_model",
+      "value": "型號"
+    },
+    {
+      "name": "info_serial",
+      "value": "序號"
+    },
+    {
+      "name": "info_firmware",
+      "value": "韌體"
+    },
+    {
+      "name": "info_interface",
+      "value": "介面"
+    },
+    {
+      "name": "info_transfer",
+      "value": "傳輸模式"
+    },
+    {
+      "name": "info_form_factor",
+      "value": "外形規格"
+    },
+    {
+      "name": "info_rotation",
+      "value": "轉速"
+    },
+    {
+      "name": "info_features",
+      "value": "功能"
+    },
+    {
+      "name": "info_bus",
+      "value": "匯流排"
+    },
+    {
+      "name": "smart_title",
+      "value": "SMART 屬性"
+    },
+    {
+      "name": "col_id",
+      "value": "ID"
+    },
+    {
+      "name": "col_name",
+      "value": "屬性名稱"
+    },
+    {
+      "name": "col_current",
+      "value": "目前值"
+    },
+    {
+      "name": "col_worst",
+      "value": "最差值"
+    },
+    {
+      "name": "col_threshold",
+      "value": "閾值"
+    },
+    {
+      "name": "col_raw",
+      "value": "原始值"
+    },
+    {
+      "name": "smart_unavailable",
+      "value": "無法讀取此裝置的 SMART 資料。"
+    },
+    {
+      "name": "degraded_hint",
+      "value": "請連接 USB 硬碟或 SSD 行動硬碟盒。內部硬碟不參與偵測。"
+    },
+    {
+      "name": "chart_title",
+      "value": "溫度歷史"
+    },
+    {
+      "name": "chart_min",
+      "value": "最低"
+    },
+    {
+      "name": "chart_max",
+      "value": "最高"
+    },
+    {
+      "name": "bus_ata",
+      "value": "ATA"
+    },
+    {
+      "name": "bus_nvme",
+      "value": "NVMe"
+    },
+    {
+      "name": "bus_usb",
+      "value": "USB"
+    },
+    {
+      "name": "bus_unknown",
+      "value": "未知"
+    },
+    {
+      "name": "rotation_ssd",
+      "value": "固態硬碟"
+    },
+    {
+      "name": "rotation_hdd",
+      "value": "機械硬碟"
+    },
+    {
+      "name": "rotation_unreported",
+      "value": "轉速未回報"
+    },
+    {
+      "name": "rotation_estimated",
+      "value": "按型號推斷"
+    },
+    {
+      "name": "unit_rpm",
+      "value": "轉/分"
+    },
+    {
+      "name": "unit_hours",
+      "value": "小時"
+    },
+    {
+      "name": "unit_minutes",
+      "value": "分鐘"
+    },
+    {
+      "name": "power_on_under_minute",
+      "value": "不足 1 分鐘"
+    },
+    {
+      "name": "unit_times",
+      "value": "次"
+    },
+    {
+      "name": "value_na",
+      "value": "---"
+    },
+    {
+      "name": "warnings",
+      "value": "警告訊息"
+    },
+    {
+      "name": "settings_refresh",
+      "value": "重新整理間隔"
+    },
+    {
+      "name": "settings_unit",
+      "value": "溫度單位"
+    },
+    {
+      "name": "settings_unit_c",
+      "value": "攝氏度 (°C)"
+    },
+    {
+      "name": "settings_unit_f",
+      "value": "華氏度 (°F)"
+    },
+    {
+      "name": "settings_alarm",
+      "value": "溫度告警值"
+    },
+    {
+      "name": "settings_raw",
+      "value": "原始值顯示"
+    },
+    {
+      "name": "settings_raw_dec",
+      "value": "十進位"
+    },
+    {
+      "name": "settings_raw_hex",
+      "value": "十六進位"
+    },
+    {
+      "name": "settings_hide_serial",
+      "value": "隱藏序號"
+    },
+    {
+      "name": "settings_thresholds",
+      "value": "硬碟狀態閾值"
+    },
+    {
+      "name": "settings_threshold_05",
+      "value": "重映射磁區 (05)"
+    },
+    {
+      "name": "settings_threshold_c5",
+      "value": "待映射磁區 (C5)"
+    },
+    {
+      "name": "settings_threshold_c6",
+      "value": "無法修正磁區 (C6)"
+    },
+    {
+      "name": "settings_threshold_ff",
+      "value": "壽命告警水準"
+    },
+    {
+      "name": "settings_language",
+      "value": "語言"
+    },
+    {
+      "name": "language_auto",
+      "value": "跟隨系統"
+    },
+    {
+      "name": "language_zh",
+      "value": "简体中文"
+    },
+    {
+      "name": "language_en",
+      "value": "English"
+    },
+    {
+      "name": "about_version",
+      "value": "版本"
+    },
+    {
+      "name": "about_developer",
+      "value": "開發者"
+    },
+    {
+      "name": "about_developer_name",
+      "value": "damncabbage"
+    },
+    {
+      "name": "about_bundle",
+      "value": "應用程式識別碼"
+    },
+    {
+      "name": "about_website",
+      "value": "上游網站"
+    },
+    {
+      "name": "about_email",
+      "value": "聯絡信箱"
+    },
+    {
+      "name": "about_email_copied",
+      "value": "信箱已複製"
+    },
+    {
+      "name": "about_website_copied",
+      "value": "官方網站已複製"
+    },
+    {
+      "name": "about_license",
+      "value": "開源專案與致謝"
+    },
+    {
+      "name": "diag_title",
+      "value": "診斷"
+    },
+    {
+      "name": "diag_channels",
+      "value": "USB 通道訊息"
+    },
+    {
+      "name": "app_tagline",
+      "value": "磁碟健康與效能實驗室"
+    },
+    {
+      "name": "settings_core",
+      "value": "核心設定"
+    },
+    {
+      "name": "settings_display",
+      "value": "顯示"
+    },
+    {
+      "name": "settings_group_general",
+      "value": "一般"
+    },
+    {
+      "name": "settings_group_detection",
+      "value": "偵測"
+    },
+    {
+      "name": "settings_appearance",
+      "value": "外觀"
+    },
+    {
+      "name": "settings_theme_mode",
+      "value": "主題模式"
+    },
+    {
+      "name": "settings_accent",
+      "value": "按鈕色彩"
+    },
+    {
+      "name": "settings_theme_auto",
+      "value": "跟隨系統"
+    },
+    {
+      "name": "settings_light",
+      "value": "淺色"
+    },
+    {
+      "name": "settings_dark",
+      "value": "深色"
+    },
+    {
+      "name": "accent_blue",
+      "value": "藍色"
+    },
+    {
+      "name": "accent_red",
+      "value": "紅色"
+    },
+    {
+      "name": "accent_purple",
+      "value": "紫色"
+    },
+    {
+      "name": "accent_teal",
+      "value": "青綠色"
+    },
+    {
+      "name": "language_zh_hant",
+      "value": "繁體中文"
+    },
+    {
+      "name": "language_ja",
+      "value": "日本語"
+    },
+    {
+      "name": "language_ko",
+      "value": "한국어"
+    },
+    {
+      "name": "language_ru",
+      "value": "Русский"
+    },
+    {
+      "name": "licenses_list_title",
+      "value": "致謝"
+    },
+    {
+      "name": "licenses_section_projects",
+      "value": "專案名稱與倉庫"
+    },
+    {
+      "name": "licenses_section_third",
+      "value": "第三方元件與許可"
+    },
+    {
+      "name": "licenses_section_third_sub",
+      "value": "隨應用分發的元件及許可全文"
+    },
+    {
+      "name": "licenses_this_project",
+      "value": "本應用程式 · 開源儲存庫"
+    },
+    {
+      "name": "licenses_upstream_project",
+      "value": "感謝的開源專案"
+    },
+    {
+      "name": "licenses_components",
+      "value": "元件"
+    },
+    {
+      "name": "licenses_copyright",
+      "value": "版權聲明"
+    },
+    {
+      "name": "licenses_full_text",
+      "value": "許可全文"
+    },
+    {
+      "name": "licenses_note_label",
+      "value": "說明"
+    },
+    {
+      "name": "licenses_note_body",
+      "value": "VeloDisk 是一個獨立專案。CrystalDiskInfo 與 CrystalDiskMark 是 hiyohiyo 的開源專案，其 MIT 授權全文隨應用程式分發。華為應用程式市場上已上架的 DiskInfo 應用程式以及李晨的 DiskInfo 開源專案，為本應用程式提供了基礎與啟發。所有商標與版權歸各自權利人所有。"
+    },
+    {
+      "name": "licenses_view_upstream",
+      "value": "檢視上游完整許可"
+    },
+    {
+      "name": "licenses_view_project",
+      "value": "檢視本專案完整許可"
+    },
+    {
+      "name": "licenses_project_sub",
+      "value": "本專案使用的 MIT 許可"
+    },
+    {
+      "name": "licenses_view_supplement",
+      "value": "檢視完整補充聲明"
+    },
+    {
+      "name": "licenses_supplement_title",
+      "value": "第三方元件補充聲明"
+    },
+    {
+      "name": "licenses_supplement_sub",
+      "value": "隨應用分發的元件與內嵌資源"
+    },
+    {
+      "name": "licenses_upstream_sub",
+      "value": "隨上游專案分發的許可檔案"
+    },
+    {
+      "name": "a11y_licenses_back",
+      "value": "返回開源許可"
+    },
+    {
+      "name": "toast_link_copied",
+      "value": "連結已複製到剪貼簿"
+    },
+    {
+      "name": "toast_license_read_failed",
+      "value": "讀取許可檔案失敗"
+    },
+    {
+      "name": "crystaldiskinfo_components",
+      "value": "CrystalDiskInfo（SMART 解析引擎，已移植）"
+    },
+    {
+      "name": "licenses_section_mit_sub",
+      "value": "CrystalDiskInfo 與 CrystalDiskMark 的授權"
+    },
+    {
+      "name": "smart_nvme_hint",
+      "value": "NVMe SMART 沒有 ATA 的目前值、最差值與閾值，下表顯示原始值。"
+    },
+    {
+      "name": "settings_auto_refresh",
+      "value": "自動刷新"
+    },
+    {
+      "name": "settings_auto_refresh_desc",
+      "value": "舊的自動重新整理選項。讀取 SMART 前必須先安全退出所選的 USB 型號群組；需要保持掛載的磁碟不適合開啟自動讀取。"
+    },
+    {
+      "name": "manual_scan_title",
+      "value": "尚未讀取硬碟"
+    },
+    {
+      "name": "manual_scan_hint",
+      "value": "點擊頂部「讀取磁碟」並選擇要讀取的 USB 型號群組。讀取前請安全退出所選群組內所有磁碟區；未勾選的群組可以保持掛載。只有所選群組回報未掛載，應用程式才接管它們，並在點擊「結束讀取」時歸還介面。"
+    },
+    {
+      "name": "smart_usb_warning",
+      "value": "讀取 SMART 前必須先安全退出所選的 USB 型號群組；VeloDisk 不會強制卸載仍掛載的磁碟，未勾選的群組不會受影響。讀取結束後如果所選磁碟沒有重新出現，請重新插拔。"
+    },
+    {
+      "name": "read_warning_title",
+      "value": "讀取外接硬碟 SMART"
+    },
+    {
+      "name": "read_warning_intro",
+      "value": "所選 USB 磁碟群組已安全退出。開始讀取前請確認以下事項。"
+    },
+    {
+      "name": "read_warning_reason_title",
+      "value": "為什麼所選群組必須先安全退出"
+    },
+    {
+      "name": "read_warning_reason_body",
+      "value": "目前 HarmonyOS 沒有提供在保持磁碟區掛載時讀取外接磁碟 SMART 資料的公開介面，而 VeloDisk 不會強制卸載仍掛載的磁碟。應用程式只接管所選的 USB 型號群組，而且只有這些群組目前回報的所有磁碟區都已未掛載時才會接管。"
+    },
+    {
+      "name": "read_warning_reason_emphasis",
+      "value": "這是目前系統的介面限制，不是軟體故障。"
+    },
+    {
+      "name": "read_warning_point1_title",
+      "value": "請先安全退出所選群組"
+    },
+    {
+      "name": "read_warning_point1_body",
+      "value": "只要所選群組中仍有磁碟區處於已掛載、檢查中或正在退出的狀態，本次讀取就會被取消。請把這些群組內所有磁碟區安全退出；未勾選的群組可以保持掛載。同型號多盤和多 LUN 硬碟盒會作為一組處理。"
+    },
+    {
+      "name": "read_warning_point2_title",
+      "value": "只接管所選的 USB 群組"
+    },
+    {
+      "name": "read_warning_point2_body",
+      "value": "所選群組的磁碟區已經安全退出，接管這些 USB 介面不會再打斷檔案系統寫入；未勾選的群組繼續由系統管理。讀取結束時應用程式會歸還介面。"
+    },
+    {
+      "name": "read_warning_point3_title",
+      "value": "讀取結束後請重新連接所選磁碟"
+    },
+    {
+      "name": "read_warning_point3_body",
+      "value": "應用程式佔用介面期間，所選磁碟不會出現在檔案管理程式中。點擊「結束讀取」歸還介面；如果所選磁碟沒有自動恢復，請重新插拔。讀取過程中不要拔出磁碟；未勾選的磁碟保持掛載。"
+    },
+    {
+      "name": "read_warning_note_title",
+      "value": "關於系統移除提示"
+    },
+    {
+      "name": "read_warning_note_body",
+      "value": "因為所選磁碟區已先安全退出，VeloDisk 不會打斷正在使用的檔案系統；系統仍可能顯示 USB 裝置移除提示。要重新使用所選磁碟，請結束讀取歸還介面；是否自動掛載由系統決定，如果沒有恢復，請重新插拔。"
+    },
+    {
+      "name": "read_warning_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "read_warning_confirm",
+      "value": "確認讀取"
+    },
+    {
+      "name": "stop_reading",
+      "value": "停止讀取"
+    },
+    {
+      "name": "stopping_reading",
+      "value": "正在停止…"
+    },
+    {
+      "name": "scan_stage_permission",
+      "value": "正在等待 USB 存取授權…"
+    },
+    {
+      "name": "scan_stage_starting",
+      "value": "正在啟動讀取執行緒…"
+    },
+    {
+      "name": "scan_stage_reading",
+      "value": "正在讀取磁碟資訊…"
+    },
+    {
+      "name": "scan_stage_slow",
+      "value": "讀取較慢，可停止後重試"
+    },
+    {
+      "name": "scan_stage_noresponse",
+      "value": "讀取執行緒沒有回應。請點擊「讀取磁碟」重試；如果反覆出現，請在「診斷」頁查看資訊。"
+    },
+    {
+      "name": "scan_permission_timeout",
+      "value": "等待 USB 授權逾時。如果沒有出現系統授權彈窗，請重新插拔磁碟或重新啟動裝置後再試。"
+    },
+    {
+      "name": "end_reading",
+      "value": "結束讀取"
+    },
+    {
+      "name": "ending_reading",
+      "value": "正在結束…"
+    },
+    {
+      "name": "scan_stage_retry",
+      "value": "首次讀取失敗，正在重新連線並重試…"
+    },
+    {
+      "name": "session_hold_message",
+      "value": "讀取完成，但應用程式仍佔用 USB 介面。查看完畢後請點擊「結束讀取」歸還介面；外接磁碟是否自動重新掛載由系統決定，如果沒有恢復，請重新插拔。"
+    },
+    {
+      "name": "session_ended",
+      "value": "讀取已結束，USB 介面已歸還；如果外接磁碟沒有自動恢復，請重新插拔。"
+    },
+    {
+      "name": "session_remount_failed",
+      "value": "USB 介面已歸還，但外接磁碟暫時沒有重新出現。請稍候並重新整理檔案管理程式；若仍看不到，請重新插拔磁碟。"
+    },
+    {
+      "name": "read_drive",
+      "value": "讀取磁碟"
+    },
+    {
+      "name": "benchmark_title",
+      "value": "效能測試"
+    },
+    {
+      "name": "benchmark_entry",
+      "value": "效能"
+    },
+    {
+      "name": "benchmark_target",
+      "value": "測速目錄"
+    },
+    {
+      "name": "benchmark_choose_folder",
+      "value": "選擇資料夾"
+    },
+    {
+      "name": "benchmark_change_folder",
+      "value": "更換資料夾"
+    },
+    {
+      "name": "benchmark_no_folder",
+      "value": "尚未選擇資料夾"
+    },
+    {
+      "name": "benchmark_target_hint",
+      "value": "請選擇內建儲存或外接磁碟中可寫入的資料夾。測速時會在此建立與測試大小相同的暫存檔。"
+    },
+    {
+      "name": "benchmark_settings",
+      "value": "測試設定"
+    },
+    {
+      "name": "benchmark_profile",
+      "value": "測試設定檔"
+    },
+    {
+      "name": "benchmark_size",
+      "value": "測試大小"
+    },
+    {
+      "name": "benchmark_count",
+      "value": "測試次數"
+    },
+    {
+      "name": "benchmark_start",
+      "value": "開始測速"
+    },
+    {
+      "name": "benchmark_starting",
+      "value": "正在啟動…"
+    },
+    {
+      "name": "benchmark_stop",
+      "value": "停止測速"
+    },
+    {
+      "name": "benchmark_stopping",
+      "value": "正在停止…"
+    },
+    {
+      "name": "benchmark_note_title",
+      "value": "開始前請瞭解"
+    },
+    {
+      "name": "benchmark_note_body",
+      "value": "每個測試項先進行一次不計分的預熱，再按設定次數進行正式測試。每次執行持續 5 秒，測試之間間隔 5 秒。所有讀取測試完成後才進行寫入測試，結果取正式測試中的最佳成績。測試資料以隨機位元組填充，暫存檔案會在測速結束時移出所選目錄；如果系統不允許直接刪除，會移入資源回收筒。測速期間請保持應用程式在前景。"
+    },
+    {
+      "name": "benchmark_phase_idle",
+      "value": "就緒"
+    },
+    {
+      "name": "benchmark_phase_fill",
+      "value": "正在準備測試檔案…"
+    },
+    {
+      "name": "benchmark_phase_flush",
+      "value": "正在寫入測試資料…"
+    },
+    {
+      "name": "benchmark_phase_warmup",
+      "value": "預熱（不計分）"
+    },
+    {
+      "name": "benchmark_phase_run",
+      "value": "正在測速…"
+    },
+    {
+      "name": "benchmark_phase_interval",
+      "value": "測試間隔等待中…"
+    },
+    {
+      "name": "benchmark_phase_done",
+      "value": "測速完成"
+    },
+    {
+      "name": "benchmark_phase_cancelled",
+      "value": "測速已停止"
+    },
+    {
+      "name": "benchmark_phase_error",
+      "value": "測速失敗"
+    },
+    {
+      "name": "benchmark_round",
+      "value": "輪次"
+    },
+    {
+      "name": "benchmark_warmup_note",
+      "value": "本輪為預熱，不計分"
+    },
+    {
+      "name": "benchmark_completed_tests",
+      "value": "測試項目"
+    },
+    {
+      "name": "benchmark_direction_read",
+      "value": "讀取"
+    },
+    {
+      "name": "benchmark_direction_write",
+      "value": "寫入"
+    },
+    {
+      "name": "benchmark_results",
+      "value": "測速結果"
+    },
+    {
+      "name": "benchmark_no_results",
+      "value": "尚無結果。請選擇資料夾並開始測速。"
+    },
+    {
+      "name": "benchmark_no_value",
+      "value": "尚未測速"
+    },
+    {
+      "name": "benchmark_random",
+      "value": "隨機"
+    },
+    {
+      "name": "benchmark_sequential",
+      "value": "循序"
+    },
+    {
+      "name": "benchmark_latency",
+      "value": "延遲"
+    },
+    {
+      "name": "benchmark_attribution",
+      "value": "測速方法參考 CrystalDiskMark（MIT License，© hiyohiyo）；詳見「開源專案與致謝」。"
+    },
+    {
+      "name": "benchmark_cache_warning",
+      "value": "本次無法啟用繞過快取的直接 I/O，吞吐量（尤其 4K 隨機讀寫）可能明顯高於實際效能。"
+    },
+    {
+      "name": "benchmark_worker_warning",
+      "value": "系統限制了 I/O 並行數，部分測試的實際並行執行緒少於要求值（實際 / 要求）："
+    },
+    {
+      "name": "benchmark_cleanup_warning",
+      "value": "有暫存測速檔案未能刪除，請手動刪除："
+    },
+    {
+      "name": "benchmark_error_busy",
+      "value": "已有測速正在執行。"
+    },
+    {
+      "name": "benchmark_error_no_folder",
+      "value": "請先選擇資料夾。"
+    },
+    {
+      "name": "benchmark_error_space",
+      "value": "可用空間不足，無法容納測試檔案與必要餘量。"
+    },
+    {
+      "name": "benchmark_error_open",
+      "value": "無法建立臨時測試檔案："
+    },
+    {
+      "name": "benchmark_error_start",
+      "value": "無法啟動測速："
+    },
+    {
+      "name": "benchmark_error_native",
+      "value": "原生模組缺少測速介面。請清理建置後重新編譯應用程式。"
+    },
+    {
+      "name": "benchmark_leave_block",
+      "value": "請先停止測速，再離開此頁面。"
+    },
+    {
+      "name": "benchmark_smart_block",
+      "value": "請先結束測速，再讀取硬碟。"
+    },
+    {
+      "name": "benchmark_session_block",
+      "value": "請先在首頁結束 SMART 讀取工作階段，再開始測速。"
+    },
+    {
+      "name": "crystaldiskmark_components",
+      "value": "CrystalDiskMark（測速項目與測試方法參考）"
+    },
+    {
+      "name": "licenses_view_cdm",
+      "value": "查看 CrystalDiskMark 完整授權"
+    },
+    {
+      "name": "licenses_cdm_sub",
+      "value": "測速方法參考的 CrystalDiskMark 授權（MIT）"
+    },
+    {
+      "name": "benchmark_results_hint",
+      "value": "MB/s 為正式測試中最高的吞吐量，延遲為最低的平均延遲。"
+    },
+    {
+      "name": "benchmark_trash_notice",
+      "value": "系統不允許直接刪除，部分測試檔案已移至資源回收筒。需要釋放空間時，請清空資源回收筒。"
+    },
+    {
+      "name": "export",
+      "value": "匯出"
+    },
+    {
+      "name": "export_report",
+      "value": "匯出報告"
+    },
+    {
+      "name": "export_health_report",
+      "value": "匯出健康報告"
+    },
+    {
+      "name": "export_benchmark_report",
+      "value": "匯出測速報告"
+    },
+    {
+      "name": "export_note",
+      "value": "先選擇格式，再選擇儲存位置。報告會遵循你的序號顯示與單位設定。"
+    },
+    {
+      "name": "export_txt",
+      "value": "TXT"
+    },
+    {
+      "name": "export_txt_desc",
+      "value": "純文字\n體積小，可編輯、易分享"
+    },
+    {
+      "name": "export_png",
+      "value": "PNG"
+    },
+    {
+      "name": "export_png_desc",
+      "value": "圖片\n版式固定，直接分享"
+    },
+    {
+      "name": "export_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "export_save",
+      "value": "儲存檔案"
+    },
+    {
+      "name": "export_generating",
+      "value": "正在產生…"
+    },
+    {
+      "name": "export_saved",
+      "value": "已儲存"
+    },
+    {
+      "name": "export_failed",
+      "value": "匯出失敗"
+    },
+    {
+      "name": "report_health_title",
+      "value": "健康報告"
+    },
+    {
+      "name": "report_benchmark_title",
+      "value": "測速報告"
+    },
+    {
+      "name": "report_generated",
+      "value": "產生時間"
+    },
+    {
+      "name": "report_footer",
+      "value": "由 VeloDisk 在本機產生，資料未離開裝置。"
+    },
+    {
+      "name": "report_thresholds_missing",
+      "value": "未能讀取 SMART 閾值，健康狀態顯示為未知；屬性仍可檢視。"
+    },
+    {
+      "name": "report_hdd_life_note",
+      "value": "機械硬碟的狀況指數由正規化 SMART 屬性估算，不代表磨損壽命保證。"
+    },
+    {
+      "name": "report_description",
+      "value": "說明"
+    },
+    {
+      "name": "life_condition",
+      "value": "狀況指數"
+    },
+    {
+      "name": "hdd_tip",
+      "value": "偵測到機械硬碟。測速建議使用 Default 設定；狀況指數由 SMART 屬性估算。"
+    },
+    {
+      "name": "hdd_tip_action",
+      "value": "去測速"
+    },
+    {
+      "name": "style_title",
+      "value": "介面風格"
+    },
+    {
+      "name": "style_classic",
+      "value": "Studio"
+    },
+    {
+      "name": "style_classic_desc",
+      "value": "乾淨扁平，適合日常診斷"
+    },
+    {
+      "name": "style_crystal",
+      "value": "Aurora"
+    },
+    {
+      "name": "style_crystal_desc",
+      "value": "明亮玻璃，冰藍光感"
+    },
+    {
+      "name": "style_nocturne",
+      "value": "Midnight"
+    },
+    {
+      "name": "style_nocturne_desc",
+      "value": "深色技術儀表，螢光綠點綴"
+    },
+    {
+      "name": "style_note",
+      "value": "Studio、Aurora 與 Midnight 控制顏色與形狀；淺色/深色模式與強調色仍然生效。"
+    },
+    {
+      "name": "accent_classic_only",
+      "value": "強調色僅在 Classic 風格中使用。"
+    },
+    {
+      "name": "report_test",
+      "value": "測試項"
+    },
+    {
+      "name": "benchmark_root_hint",
+      "value": "測試檔案會建立在外接硬碟根目錄。首次點擊「開始測速」時只需在系統面板確認一次根目錄，之後會自動重用，測速結束後刪除測試檔案。"
+    },
+    {
+      "name": "benchmark_device",
+      "value": "測速裝置"
+    },
+    {
+      "name": "benchmark_device_hint",
+      "value": "從下拉式清單中選擇本機或外接儲存裝置。暫存測試檔案會寫入所選裝置，測速結束後自動刪除。"
+    },
+    {
+      "name": "benchmark_target_internal",
+      "value": "本機儲存（應用程式目錄）"
+    },
+    {
+      "name": "benchmark_target_external",
+      "value": "外接儲存"
+    },
+    {
+      "name": "benchmark_external_warning",
+      "value": "外接磁碟的測速結果受硬碟盒／橋接晶片、USB 與介面速率、檔案系統和快取策略等因素影響，通常低於硬碟廠商標稱值，結果僅供對比參考。"
+    },
+    {
+      "name": "brand_name",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "overview_devices_title",
+      "value": "我的裝置"
+    },
+    {
+      "name": "overview_empty_title",
+      "value": "尚未讀取裝置"
+    },
+    {
+      "name": "overview_empty_body",
+      "value": "連接 USB 磁碟後，點擊頂部的「讀取磁碟」。VeloDisk 的所有診斷都在本機完成。"
+    },
+    {
+      "name": "feature_health_title",
+      "value": "SMART 健康"
+    },
+    {
+      "name": "feature_health_desc",
+      "value": "溫度、壽命、通電時間與完整屬性表。"
+    },
+    {
+      "name": "feature_performance_title",
+      "value": "效能實驗室"
+    },
+    {
+      "name": "feature_performance_desc",
+      "value": "在本機或外接儲存上測試循序與 4K 效能，優先使用直接 I/O。"
+    },
+    {
+      "name": "feature_reports_title",
+      "value": "本機報告"
+    },
+    {
+      "name": "feature_reports_desc",
+      "value": "將健康或效能報告匯出為 TXT 或 PNG，由你選擇儲存位置。"
+    },
+    {
+      "name": "credits_thanks_title",
+      "value": "致謝"
+    },
+    {
+      "name": "credits_thanks_body",
+      "value": "VeloDisk 是一個獨立專案，建立在他人工作之上。特別感謝李晨以及華為應用程式市場上已上架的 DiskInfo 應用程式，為本專案提供了基礎與啟發；也感謝 hiyohiyo 與 CrystalDiskInfo / CrystalDiskMark 社群，以及所有讓本應用程式成為可能的開源貢獻者。VeloDisk 與這些專案沒有從屬或官方背書關係。"
+    },
+    {
+      "name": "credit_diskinfo_app",
+      "value": "華為應用程式市場 DiskInfo — 李晨 · com.52wfun.diskinfo"
+    },
+    {
+      "name": "accent_velo",
+      "value": "星環紫"
+    },
+    {
+      "name": "benchmark_safety_notice_title",
+      "value": "外接磁碟測速會寫入並刪除暫存檔案"
+    },
+    {
+      "name": "benchmark_safety_notice_body",
+      "value": "測速會在所選外接磁碟上建立、寫入並刪除較大的暫存檔案。如果磁碟還在寫入，或檔案系統快取尚未落盤，可能造成檔案系統損壞或資料遺失。應用程式會在開始前檢查可觀察的寫入活動和卷狀態，但無法偵測所有應用程式的佔用；請先備份重要資料。測速結束後若要讀取 SMART，請先安全退出讀取時選中的磁碟群組。寫入測試和最後清理期間，請不要在系統中退出或拔出外接磁碟。系統可能在檔案仍被打開時拒絕退出，但 VeloDisk 無法保證攔截系統強制退出或實體拔除。請等待介面顯示測速完成且沒有清理警告後再安全退出；若裝置已被強制移除，請重新插拔後再繼續操作。"
+    },
+    {
+      "name": "benchmark_risk_title",
+      "value": "對外接磁碟執行寫入測速？"
+    },
+    {
+      "name": "benchmark_risk_message",
+      "value": "VeloDisk 將在該磁碟上建立、寫入並刪除較大的暫存檔案。請確認沒有其他檔案操作、重要資料已備份，且此磁碟不是唯一副本。測速結束後讀取 SMART 前，需要先安全退出讀取時選中的磁碟群組。測速和清理期間不要退出或拔除磁碟，請等待測速完成；VeloDisk 無法保證攔截系統退出或實體拔除。"
+    },
+    {
+      "name": "benchmark_risk_confirm",
+      "value": "繼續寫入測速"
+    },
+    {
+      "name": "benchmark_error_disk_busy",
+      "value": "偵測到外接磁碟仍在寫入、刪除，或卷狀態正在變化，已取消測速。請等待檔案操作完成後再試。"
+    },
+    {
+      "name": "scan_stage_checking",
+      "value": "正在確認所選 USB 磁碟群組已安全退出…"
+    },
+    {
+      "name": "read_eject_required_title",
+      "value": "請先安全退出所選磁碟群組"
+    },
+    {
+      "name": "read_eject_required_message",
+      "value": "只有所選 USB 型號群組中所有可回報的磁碟區都已未掛載，VeloDisk 才會接管這些群組；應用程式不會強制卸載仍掛載的磁碟。請把這些群組內所有磁碟區安全退出，再回來點擊「重新檢查」。未勾選的群組可以保持掛載。同型號盤按一組處理；如果無法確認磁碟區狀態，本次讀取會被取消。"
+    },
+    {
+      "name": "read_eject_required_confirm",
+      "value": "重新檢查"
+    },
+    {
+      "name": "benchmark_cleanup_pending_notice",
+      "value": "正在清理暫存檔案。清理完成前請不要在系統中退出或拔出外接磁碟。"
+    },
+    {
+      "name": "benchmark_phase_cleanup",
+      "value": "正在清理暫存檔案，請勿退出或拔出…"
+    },
+    {
+      "name": "read_scope_title",
+      "value": "選擇要讀取的磁碟"
+    },
+    {
+      "name": "read_scope_intro",
+      "value": "先選擇要讀取的 USB 型號群組，再安全退出所選群組。只接管勾選的群組；未勾選的群組保持掛載，不會被掃描或接管。"
+    },
+    {
+      "name": "read_scope_empty",
+      "value": "找不到可選的 USB 外接磁碟群組。請確認磁碟已連接，並在系統檔案中顯示為已掛載的外接儲存裝置。如果剛剛已經安全退出，請重新插拔讓系統重新識別，再選擇讀取範圍。"
+    },
+    {
+      "name": "read_scope_status_ready",
+      "value": "全部磁碟區皆未掛載，可以讀取"
+    },
+    {
+      "name": "read_scope_status_eject",
+      "value": "仍有磁碟區掛載，繼續後需先安全退出"
+    },
+    {
+      "name": "read_scope_same_model_note",
+      "value": "同一 USB 廠商／產品 ID 的磁碟視為一組，包括同型號多盤與多 LUN 硬碟盒。勾選的群組必須全部磁碟區未掛載；無法確認狀態時，本次讀取會取消。"
+    },
+    {
+      "name": "read_scope_next",
+      "value": "下一步"
+    },
+    {
+      "name": "read_scope_check_failed",
+      "value": "無法確認所選磁碟群組。請檢查 USB 與儲存服務後重試。"
+    },
+    {
+      "name": "diag_usb_scope",
+      "value": "USB / 外接儲存"
+    }
+  ]
+}

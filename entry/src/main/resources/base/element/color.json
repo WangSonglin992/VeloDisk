@@ -1,0 +1,180 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#F1F3F5"
+    },
+    {
+      "name": "page_bg",
+      "value": "#F1F3F5"
+    },
+    {
+      "name": "card_bg",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "sidebar_bg",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "text_primary",
+      "value": "#E6000000"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#99000000"
+    },
+    {
+      "name": "text_tertiary",
+      "value": "#66000000"
+    },
+    {
+      "name": "divider",
+      "value": "#1A000000"
+    },
+    {
+      "name": "accent",
+      "value": "#0A59F7"
+    },
+    {
+      "name": "accent_bg",
+      "value": "#1F0A59F7"
+    },
+    {
+      "name": "good",
+      "value": "#1F9E4C"
+    },
+    {
+      "name": "caution",
+      "value": "#E08A00"
+    },
+    {
+      "name": "bad",
+      "value": "#D93025"
+    },
+    {
+      "name": "unknown",
+      "value": "#8A8A8A"
+    },
+    {
+      "name": "warn_bg",
+      "value": "#FFF4E0"
+    },
+    {
+      "name": "chip_bg",
+      "value": "#14000000"
+    },
+    {
+      "name": "crystal_page_bg",
+      "value": "#EAF3FF"
+    },
+    {
+      "name": "crystal_page_bg_2",
+      "value": "#E8F7F5"
+    },
+    {
+      "name": "crystal_sidebar_bg",
+      "value": "#D9FFFFFF"
+    },
+    {
+      "name": "crystal_card_bg",
+      "value": "#CCFFFFFF"
+    },
+    {
+      "name": "crystal_card_border",
+      "value": "#E6FFFFFF"
+    },
+    {
+      "name": "crystal_inset_bg",
+      "value": "#99FFFFFF"
+    },
+    {
+      "name": "crystal_chip_bg",
+      "value": "#B3FFFFFF"
+    },
+    {
+      "name": "crystal_accent",
+      "value": "#0A84FF"
+    },
+    {
+      "name": "crystal_accent_2",
+      "value": "#34C6D9"
+    },
+    {
+      "name": "crystal_accent_bg",
+      "value": "#1F0A84FF"
+    },
+    {
+      "name": "crystal_shadow",
+      "value": "#14204678"
+    },
+    {
+      "name": "crystal_on_accent",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "nocturne_page_bg",
+      "value": "#F4F6F8"
+    },
+    {
+      "name": "nocturne_page_bg_2",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "nocturne_sidebar_bg",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "nocturne_card_bg",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "nocturne_card_border",
+      "value": "#FFD8E0E8"
+    },
+    {
+      "name": "nocturne_inset_bg",
+      "value": "#FFF2F6F9"
+    },
+    {
+      "name": "nocturne_chip_bg",
+      "value": "#FFEFF3F6"
+    },
+    {
+      "name": "nocturne_accent",
+      "value": "#087F5B"
+    },
+    {
+      "name": "nocturne_accent_alt",
+      "value": "#0B7A9E"
+    },
+    {
+      "name": "nocturne_accent_bg",
+      "value": "#1A087F5B"
+    },
+    {
+      "name": "nocturne_warn_bg",
+      "value": "#2EF5B544"
+    },
+    {
+      "name": "nocturne_warn_border",
+      "value": "#99C77700"
+    },
+    {
+      "name": "nocturne_shadow",
+      "value": "#00000000"
+    },
+    {
+      "name": "nocturne_on_accent",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "nocturne_grid",
+      "value": "#0D142846"
+    },
+    {
+      "name": "nocturne_divider",
+      "value": "#FFE4EAF0"
+    }
+  ]
+}

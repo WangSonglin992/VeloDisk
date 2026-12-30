@@ -1,0 +1,1236 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "VeloDisk — ストレージの健康と性能を診るラボ"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "home",
+      "value": "概要"
+    },
+    {
+      "name": "home_intro",
+      "value": "VeloDisk は USB-NVMe / USB-SATA ドライブの SMART 情報を読み取り、属性の確認、内蔵・外付けストレージの性能測定、ローカルレポート出力を行います。"
+    },
+    {
+      "name": "home_steps_title",
+      "value": "使い方"
+    },
+    {
+      "name": "home_step_connect_title",
+      "value": "ドライブを接続"
+    },
+    {
+      "name": "home_step_connect_desc",
+      "value": "外付けドライブまたは外付けケースを USB に接続し、システムの確認でアクセスを許可します。"
+    },
+    {
+      "name": "home_step_read_title",
+      "value": "自動読み取り"
+    },
+    {
+      "name": "home_step_read_desc",
+      "value": "上部の「ドライブを読み取る」をタップし、読み取る USB 型番グループを選択します。先に選択したグループ内のすべてのボリュームをシステムのファイル管理で安全に取り出してください。チェックしていないグループはマウントしたままで構いません。選択したグループのボリュームがすべて未マウントと報告されて初めて、VeloDisk はそのグループを引き受けます。確認後、「読み取りを終了」を押してインターフェースを返却し、選択したドライブが自動で戻らない場合は再接続してください。"
+    },
+    {
+      "name": "home_step_view_title",
+      "value": "健康状態を確認"
+    },
+    {
+      "name": "home_step_view_desc",
+      "value": "「ディスク」ページで各指標を確認できます。読み取りに失敗した場合は「診断」で原因を調べられます。"
+    },
+    {
+      "name": "home_cta",
+      "value": "ディスクを表示"
+    },
+    {
+      "name": "home_local_note",
+      "value": "すべてのデータは端末内で読み取られ、ネットワークに送信されません"
+    },
+    {
+      "name": "disks",
+      "value": "デバイス"
+    },
+    {
+      "name": "refresh",
+      "value": "更新"
+    },
+    {
+      "name": "more",
+      "value": "その他"
+    },
+    {
+      "name": "settings",
+      "value": "設定"
+    },
+    {
+      "name": "about",
+      "value": "このアプリについて"
+    },
+    {
+      "name": "diagnostics",
+      "value": "診断"
+    },
+    {
+      "name": "last_scan",
+      "value": "前回のスキャン"
+    },
+    {
+      "name": "scanning",
+      "value": "スキャン中…"
+    },
+    {
+      "name": "no_disk",
+      "value": "外付けディスクが検出されません"
+    },
+    {
+      "name": "status_good",
+      "value": "良好"
+    },
+    {
+      "name": "status_caution",
+      "value": "注意"
+    },
+    {
+      "name": "status_bad",
+      "value": "異常"
+    },
+    {
+      "name": "status_unknown",
+      "value": "不明"
+    },
+    {
+      "name": "health",
+      "value": "健康状態"
+    },
+    {
+      "name": "temperature",
+      "value": "温度"
+    },
+    {
+      "name": "life",
+      "value": "余寿命"
+    },
+    {
+      "name": "life_estimated",
+      "value": "推定"
+    },
+    {
+      "name": "power_on_hours",
+      "value": "通電時間"
+    },
+    {
+      "name": "power_on_count",
+      "value": "通電回数"
+    },
+    {
+      "name": "capacity",
+      "value": "容量"
+    },
+    {
+      "name": "info_title",
+      "value": "デバイス情報"
+    },
+    {
+      "name": "info_model",
+      "value": "型番"
+    },
+    {
+      "name": "info_serial",
+      "value": "シリアル番号"
+    },
+    {
+      "name": "info_firmware",
+      "value": "ファームウェア"
+    },
+    {
+      "name": "info_interface",
+      "value": "インターフェース"
+    },
+    {
+      "name": "info_transfer",
+      "value": "転送モード"
+    },
+    {
+      "name": "info_form_factor",
+      "value": "フォームファクター"
+    },
+    {
+      "name": "info_rotation",
+      "value": "回転数"
+    },
+    {
+      "name": "info_features",
+      "value": "機能"
+    },
+    {
+      "name": "info_bus",
+      "value": "バス"
+    },
+    {
+      "name": "smart_title",
+      "value": "SMART 属性"
+    },
+    {
+      "name": "col_id",
+      "value": "ID"
+    },
+    {
+      "name": "col_name",
+      "value": "属性名"
+    },
+    {
+      "name": "col_current",
+      "value": "現在値"
+    },
+    {
+      "name": "col_worst",
+      "value": "最悪値"
+    },
+    {
+      "name": "col_threshold",
+      "value": "しきい値"
+    },
+    {
+      "name": "col_raw",
+      "value": "生の値"
+    },
+    {
+      "name": "smart_unavailable",
+      "value": "このデバイスの SMART データを読み取れません。"
+    },
+    {
+      "name": "degraded_hint",
+      "value": "USB ハードディスクまたは SSD 外付けケースを接続してください。内蔵ディスクはスキャンされません。"
+    },
+    {
+      "name": "chart_title",
+      "value": "温度履歴"
+    },
+    {
+      "name": "chart_min",
+      "value": "最低"
+    },
+    {
+      "name": "chart_max",
+      "value": "最高"
+    },
+    {
+      "name": "bus_ata",
+      "value": "ATA"
+    },
+    {
+      "name": "bus_nvme",
+      "value": "NVMe"
+    },
+    {
+      "name": "bus_usb",
+      "value": "USB"
+    },
+    {
+      "name": "bus_unknown",
+      "value": "不明"
+    },
+    {
+      "name": "rotation_ssd",
+      "value": "SSD"
+    },
+    {
+      "name": "rotation_hdd",
+      "value": "HDD"
+    },
+    {
+      "name": "rotation_unreported",
+      "value": "回転数は報告されません"
+    },
+    {
+      "name": "rotation_estimated",
+      "value": "型番から推定"
+    },
+    {
+      "name": "unit_rpm",
+      "value": "rpm"
+    },
+    {
+      "name": "unit_hours",
+      "value": "時間"
+    },
+    {
+      "name": "unit_minutes",
+      "value": "分"
+    },
+    {
+      "name": "power_on_under_minute",
+      "value": "1 分未満"
+    },
+    {
+      "name": "unit_times",
+      "value": "回"
+    },
+    {
+      "name": "value_na",
+      "value": "---"
+    },
+    {
+      "name": "warnings",
+      "value": "警告"
+    },
+    {
+      "name": "settings_refresh",
+      "value": "更新間隔"
+    },
+    {
+      "name": "settings_unit",
+      "value": "温度単位"
+    },
+    {
+      "name": "settings_unit_c",
+      "value": "摂氏 (°C)"
+    },
+    {
+      "name": "settings_unit_f",
+      "value": "華氏 (°F)"
+    },
+    {
+      "name": "settings_alarm",
+      "value": "温度アラーム値"
+    },
+    {
+      "name": "settings_raw",
+      "value": "生の値の表示"
+    },
+    {
+      "name": "settings_raw_dec",
+      "value": "10 進数"
+    },
+    {
+      "name": "settings_raw_hex",
+      "value": "16 進数"
+    },
+    {
+      "name": "settings_hide_serial",
+      "value": "シリアル番号を隠す"
+    },
+    {
+      "name": "settings_thresholds",
+      "value": "ディスク状態のしきい値"
+    },
+    {
+      "name": "settings_threshold_05",
+      "value": "代替処理済みセクタ (05)"
+    },
+    {
+      "name": "settings_threshold_c5",
+      "value": "代替処理保留中のセクタ (C5)"
+    },
+    {
+      "name": "settings_threshold_c6",
+      "value": "修正不能セクタ (C6)"
+    },
+    {
+      "name": "settings_threshold_ff",
+      "value": "寿命注意レベル"
+    },
+    {
+      "name": "settings_language",
+      "value": "言語"
+    },
+    {
+      "name": "language_auto",
+      "value": "システムに従う"
+    },
+    {
+      "name": "language_zh",
+      "value": "简体中文"
+    },
+    {
+      "name": "language_en",
+      "value": "English"
+    },
+    {
+      "name": "about_version",
+      "value": "バージョン"
+    },
+    {
+      "name": "about_developer",
+      "value": "開発者"
+    },
+    {
+      "name": "about_developer_name",
+      "value": "damncabbage"
+    },
+    {
+      "name": "about_bundle",
+      "value": "アプリケーション ID"
+    },
+    {
+      "name": "about_website",
+      "value": "上流サイト"
+    },
+    {
+      "name": "about_email",
+      "value": "連絡先メール"
+    },
+    {
+      "name": "about_email_copied",
+      "value": "メールをコピーしました"
+    },
+    {
+      "name": "about_website_copied",
+      "value": "ウェブサイトをコピーしました"
+    },
+    {
+      "name": "about_license",
+      "value": "オープンソースと謝辞"
+    },
+    {
+      "name": "diag_title",
+      "value": "診断"
+    },
+    {
+      "name": "diag_channels",
+      "value": "USB チャネルメッセージ"
+    },
+    {
+      "name": "app_tagline",
+      "value": "ストレージの健康と性能"
+    },
+    {
+      "name": "settings_core",
+      "value": "コア設定"
+    },
+    {
+      "name": "settings_display",
+      "value": "表示"
+    },
+    {
+      "name": "settings_group_general",
+      "value": "一般"
+    },
+    {
+      "name": "settings_group_detection",
+      "value": "検出"
+    },
+    {
+      "name": "settings_appearance",
+      "value": "外観"
+    },
+    {
+      "name": "settings_theme_mode",
+      "value": "テーマ"
+    },
+    {
+      "name": "settings_accent",
+      "value": "ボタンの色"
+    },
+    {
+      "name": "settings_theme_auto",
+      "value": "システムに従う"
+    },
+    {
+      "name": "settings_light",
+      "value": "ライト"
+    },
+    {
+      "name": "settings_dark",
+      "value": "ダーク"
+    },
+    {
+      "name": "accent_blue",
+      "value": "ブルー"
+    },
+    {
+      "name": "accent_red",
+      "value": "レッド"
+    },
+    {
+      "name": "accent_purple",
+      "value": "パープル"
+    },
+    {
+      "name": "accent_teal",
+      "value": "ティール"
+    },
+    {
+      "name": "language_zh_hant",
+      "value": "繁體中文"
+    },
+    {
+      "name": "language_ja",
+      "value": "日本語"
+    },
+    {
+      "name": "language_ko",
+      "value": "한국어"
+    },
+    {
+      "name": "language_ru",
+      "value": "Русский"
+    },
+    {
+      "name": "licenses_list_title",
+      "value": "クレジット"
+    },
+    {
+      "name": "licenses_section_projects",
+      "value": "プロジェクト名とリポジトリ"
+    },
+    {
+      "name": "licenses_section_third",
+      "value": "サードパーティコンポーネントとライセンス"
+    },
+    {
+      "name": "licenses_section_third_sub",
+      "value": "本アプリに同梱されるコンポーネントとライセンス全文"
+    },
+    {
+      "name": "licenses_this_project",
+      "value": "このアプリ · オープンソースリポジトリ"
+    },
+    {
+      "name": "licenses_upstream_project",
+      "value": "感謝しているオープンソースプロジェクト"
+    },
+    {
+      "name": "licenses_components",
+      "value": "コンポーネント"
+    },
+    {
+      "name": "licenses_copyright",
+      "value": "著作権表示"
+    },
+    {
+      "name": "licenses_full_text",
+      "value": "ライセンス全文"
+    },
+    {
+      "name": "licenses_note_label",
+      "value": "注記"
+    },
+    {
+      "name": "licenses_note_body",
+      "value": "VeloDisk は独立したプロジェクトです。CrystalDiskInfo と CrystalDiskMark は hiyohiyo によるオープンソースプロジェクトで、MIT ライセンス全文は本アプリに同梱されています。Huawei AppGallery で公開されている DiskInfo アプリおよび Li Chen の DiskInfo オープンソースプロジェクトが本アプリの土台と着想を与えました。各商標・著作権はそれぞれの権利者に帰属します。"
+    },
+    {
+      "name": "licenses_view_upstream",
+      "value": "上流ライセンスの全文を表示"
+    },
+    {
+      "name": "licenses_view_project",
+      "value": "このプロジェクトのライセンス全文を表示"
+    },
+    {
+      "name": "licenses_project_sub",
+      "value": "このプロジェクトが使用する MIT ライセンス"
+    },
+    {
+      "name": "licenses_view_supplement",
+      "value": "補足声明の全文を表示"
+    },
+    {
+      "name": "licenses_supplement_title",
+      "value": "サードパーティ補足声明"
+    },
+    {
+      "name": "licenses_supplement_sub",
+      "value": "本アプリに同梱されるコンポーネントとリソース"
+    },
+    {
+      "name": "licenses_upstream_sub",
+      "value": "上流プロジェクトに同梱されるライセンスファイル"
+    },
+    {
+      "name": "a11y_licenses_back",
+      "value": "ライセンスに戻る"
+    },
+    {
+      "name": "toast_link_copied",
+      "value": "リンクをクリップボードにコピーしました"
+    },
+    {
+      "name": "toast_license_read_failed",
+      "value": "ライセンスファイルの読み込みに失敗しました"
+    },
+    {
+      "name": "crystaldiskinfo_components",
+      "value": "CrystalDiskInfo（SMART 解析エンジン、移植版）"
+    },
+    {
+      "name": "licenses_section_mit_sub",
+      "value": "CrystalDiskInfo と CrystalDiskMark のライセンス"
+    },
+    {
+      "name": "smart_nvme_hint",
+      "value": "NVMe SMART には ATA の正規化値やしきい値がないため、生の値を表示します。"
+    },
+    {
+      "name": "settings_auto_refresh",
+      "value": "自動更新"
+    },
+    {
+      "name": "settings_auto_refresh_desc",
+      "value": "従来の自動更新オプションです。SMART を読み取る前に、選択した USB 型番グループをすべて安全に取り出す必要があります。マウントしたままにしたいドライブでは自動読み取りを有効にしないでください。"
+    },
+    {
+      "name": "manual_scan_title",
+      "value": "ドライブはまだ読み取られていません"
+    },
+    {
+      "name": "manual_scan_hint",
+      "value": "上部の「ドライブを読み取る」をタップし、読み取る USB 型番グループを選択します。読み取り前に、選択したグループ内のすべてのボリュームを安全に取り出してください。チェックしていないグループはマウントしたままで構いません。選択したグループが未マウントと報告されて初めて VeloDisk はそれらを引き受け、「読み取りを終了」を押すとインターフェースを返却します。"
+    },
+    {
+      "name": "smart_usb_warning",
+      "value": "SMART を読み取る前に、選択した USB 型番グループをすべて安全に取り出してください。VeloDisk はマウント中のボリュームを強制アンマウントせず、チェックしていないグループには触れません。読み取り終了後に選択したドライブが再び表示されない場合は再接続してください。"
+    },
+    {
+      "name": "read_warning_title",
+      "value": "外付けドライブの SMART を読み取る"
+    },
+    {
+      "name": "read_warning_intro",
+      "value": "選択した USB ディスクグループは安全に取り出されています。読み取り前に以下を確認してください。"
+    },
+    {
+      "name": "read_warning_reason_title",
+      "value": "選択したグループを先に取り出す必要がある理由"
+    },
+    {
+      "name": "read_warning_reason_body",
+      "value": "現在の HarmonyOS には、ボリュームをマウントしたまま SMART データを読み取る公開インターフェースがなく、VeloDisk はマウント中のボリュームを強制アンマウントしません。アプリは選択した USB 型番グループだけを引き受け、それらのグループで報告されたすべてのボリュームが未マウントの場合に限り引き受けます。"
+    },
+    {
+      "name": "read_warning_reason_emphasis",
+      "value": "これは現在のシステムの制限であり、ソフトウェアの不具合ではありません。"
+    },
+    {
+      "name": "read_warning_point1_title",
+      "value": "先に選択したグループを取り出してください"
+    },
+    {
+      "name": "read_warning_point1_body",
+      "value": "選択したグループ内にマウント中、確認中、または取り出し中のボリュームがある場合、読み取りは中止されます。それらのグループ内のすべてのボリュームを安全に取り出してください。チェックしていないグループはマウントしたままで構いません。同じ型番の複数台やマルチ LUN エンクロージャーは 1 つのグループとして扱われます。"
+    },
+    {
+      "name": "read_warning_point2_title",
+      "value": "選択した USB グループだけを引き受けます"
+    },
+    {
+      "name": "read_warning_point2_body",
+      "value": "選択したボリュームはすでに安全に取り出されているため、それらの USB インターフェースを引き受けてもファイルシステムの書き込みは中断されません。チェックしていないグループはシステムに残ります。読み取り終了時にインターフェースを返却します。"
+    },
+    {
+      "name": "read_warning_point3_title",
+      "value": "読み取り後は選択したドライブを再接続してください"
+    },
+    {
+      "name": "read_warning_point3_body",
+      "value": "アプリがインターフェースを占有している間、選択したドライブはファイル管理に表示されません。「読み取りを終了」を押して返却し、選択したドライブが自動で戻らない場合は再接続してください。読み取り中は抜かないでください。チェックしていないドライブはマウントしたままです。"
+    },
+    {
+      "name": "read_warning_note_title",
+      "value": "システムの取り外し通知について"
+    },
+    {
+      "name": "read_warning_note_body",
+      "value": "選択したボリュームは先に安全に取り出されているため、VeloDisk は使用中のファイルシステムを中断しません。システムが USB デバイスの取り外し通知を表示する場合があります。選択したドライブを再び使うには読み取りを終了してインターフェースを返却してください。自動でマウントされるかはシステムが決めるため、表示されない場合は再接続してください。"
+    },
+    {
+      "name": "read_warning_cancel",
+      "value": "キャンセル"
+    },
+    {
+      "name": "read_warning_confirm",
+      "value": "読み取る"
+    },
+    {
+      "name": "stop_reading",
+      "value": "読み取りを停止"
+    },
+    {
+      "name": "stopping_reading",
+      "value": "停止中…"
+    },
+    {
+      "name": "scan_stage_permission",
+      "value": "USB アクセス許可を待っています…"
+    },
+    {
+      "name": "scan_stage_starting",
+      "value": "読み取りスレッドを起動しています…"
+    },
+    {
+      "name": "scan_stage_reading",
+      "value": "ドライブ情報を読み取っています…"
+    },
+    {
+      "name": "scan_stage_slow",
+      "value": "読み取りに時間がかかっています。停止して再試行できます。"
+    },
+    {
+      "name": "scan_stage_noresponse",
+      "value": "読み取りスレッドが応答しません。「ドライブを読み取る」を押して再試行してください。繰り返す場合は「診断」を確認してください。"
+    },
+    {
+      "name": "scan_permission_timeout",
+      "value": "USB 許可の待機がタイムアウトしました。システムの許可ダイアログが表示されない場合は、ドライブを再接続するか、デバイスを再起動してから再試行してください。"
+    },
+    {
+      "name": "end_reading",
+      "value": "読み取りを終了"
+    },
+    {
+      "name": "ending_reading",
+      "value": "終了中…"
+    },
+    {
+      "name": "scan_stage_retry",
+      "value": "初回の読み取りに失敗しました。再接続して再試行しています…"
+    },
+    {
+      "name": "session_hold_message",
+      "value": "読み取りは完了しましたが、アプリが USB インターフェースを引き続き占有しています。確認後、「読み取りを終了」を押してインターフェースを返却してください。ドライブを自動で再マウントするかはシステムが決めます。表示されない場合は再接続してください。"
+    },
+    {
+      "name": "session_ended",
+      "value": "読み取りを終了し、USB インターフェースを返却しました。ドライブが自動で戻らない場合は再接続してください。"
+    },
+    {
+      "name": "session_remount_failed",
+      "value": "USB インターフェースは返却しましたが、ドライブはまだ表示されていません。少し待ってファイル管理を更新し、表示されない場合は再接続してください。"
+    },
+    {
+      "name": "read_drive",
+      "value": "ドライブを読み取る"
+    },
+    {
+      "name": "benchmark_title",
+      "value": "パフォーマンステスト"
+    },
+    {
+      "name": "benchmark_entry",
+      "value": "パフォーマンス"
+    },
+    {
+      "name": "benchmark_target",
+      "value": "テストフォルダー"
+    },
+    {
+      "name": "benchmark_choose_folder",
+      "value": "フォルダーを選択"
+    },
+    {
+      "name": "benchmark_change_folder",
+      "value": "フォルダーを変更"
+    },
+    {
+      "name": "benchmark_no_folder",
+      "value": "フォルダーが選択されていません"
+    },
+    {
+      "name": "benchmark_target_hint",
+      "value": "内蔵ストレージまたは外部ドライブの書き込み可能なフォルダーを選択してください。テストサイズと同じ一時ファイルがここに作成されます。"
+    },
+    {
+      "name": "benchmark_settings",
+      "value": "テスト設定"
+    },
+    {
+      "name": "benchmark_profile",
+      "value": "テストプロファイル"
+    },
+    {
+      "name": "benchmark_size",
+      "value": "テストサイズ"
+    },
+    {
+      "name": "benchmark_count",
+      "value": "テスト回数"
+    },
+    {
+      "name": "benchmark_start",
+      "value": "ベンチマーク開始"
+    },
+    {
+      "name": "benchmark_starting",
+      "value": "開始しています…"
+    },
+    {
+      "name": "benchmark_stop",
+      "value": "ベンチマーク停止"
+    },
+    {
+      "name": "benchmark_stopping",
+      "value": "停止しています…"
+    },
+    {
+      "name": "benchmark_note_title",
+      "value": "開始する前に"
+    },
+    {
+      "name": "benchmark_note_body",
+      "value": "各項目は採点対象外のウォームアップを 1 回行った後、設定回数の本番テストを実行します。1 回の実行は 5 秒で、テスト間は 5 秒です。すべての読み取りテストの後に書き込みテストを行い、正式テストの最良値を表示します。データはランダムバイトで埋め、一時ファイルは測速終了時に選択したディレクトリから削除されます。直接削除できない場合はごみ箱へ移動します。測速中はアプリを前面に保ってください。"
+    },
+    {
+      "name": "benchmark_phase_idle",
+      "value": "準備完了"
+    },
+    {
+      "name": "benchmark_phase_fill",
+      "value": "テストファイルを準備しています…"
+    },
+    {
+      "name": "benchmark_phase_flush",
+      "value": "テストデータをフラッシュしています…"
+    },
+    {
+      "name": "benchmark_phase_warmup",
+      "value": "ウォームアップ（採点対象外）"
+    },
+    {
+      "name": "benchmark_phase_run",
+      "value": "計測中…"
+    },
+    {
+      "name": "benchmark_phase_interval",
+      "value": "テスト間隔を待機中…"
+    },
+    {
+      "name": "benchmark_phase_done",
+      "value": "ベンチマーク完了"
+    },
+    {
+      "name": "benchmark_phase_cancelled",
+      "value": "ベンチマークを停止しました"
+    },
+    {
+      "name": "benchmark_phase_error",
+      "value": "ベンチマークに失敗しました"
+    },
+    {
+      "name": "benchmark_round",
+      "value": "回数"
+    },
+    {
+      "name": "benchmark_warmup_note",
+      "value": "この実行は採点対象外です"
+    },
+    {
+      "name": "benchmark_completed_tests",
+      "value": "テスト"
+    },
+    {
+      "name": "benchmark_direction_read",
+      "value": "読み取り"
+    },
+    {
+      "name": "benchmark_direction_write",
+      "value": "書き込み"
+    },
+    {
+      "name": "benchmark_results",
+      "value": "結果"
+    },
+    {
+      "name": "benchmark_no_results",
+      "value": "結果はまだありません。フォルダーを選択してベンチマークを開始してください。"
+    },
+    {
+      "name": "benchmark_no_value",
+      "value": "未計測"
+    },
+    {
+      "name": "benchmark_random",
+      "value": "ランダム"
+    },
+    {
+      "name": "benchmark_sequential",
+      "value": "シーケンシャル"
+    },
+    {
+      "name": "benchmark_latency",
+      "value": "レイテンシ"
+    },
+    {
+      "name": "benchmark_attribution",
+      "value": "ベンチマーク方式は CrystalDiskMark（MIT License、© hiyohiyo）に着想を得ています。詳しくは「オープンソースと謝辞」をご覧ください。"
+    },
+    {
+      "name": "benchmark_cache_warning",
+      "value": "この実行ではキャッシュを迂回するダイレクト I/O を有効にできませんでした。スループット、特に 4K ランダムの結果は実際の性能より大幅に高く出る可能性があります。"
+    },
+    {
+      "name": "benchmark_worker_warning",
+      "value": "システムが I/O の並列数を制限しました。一部の結果では要求より少ないワーカーで実行されました（実際 / 要求）："
+    },
+    {
+      "name": "benchmark_cleanup_warning",
+      "value": "一時的なベンチマークファイルを削除できませんでした。手動で削除してください："
+    },
+    {
+      "name": "benchmark_error_busy",
+      "value": "ベンチマークはすでに実行中です。"
+    },
+    {
+      "name": "benchmark_error_no_folder",
+      "value": "先にフォルダーを選択してください。"
+    },
+    {
+      "name": "benchmark_error_space",
+      "value": "テストファイルと安全余裕を確保するだけの空き容量がありません。"
+    },
+    {
+      "name": "benchmark_error_open",
+      "value": "一時テストファイルを作成できませんでした："
+    },
+    {
+      "name": "benchmark_error_start",
+      "value": "ベンチマークを開始できませんでした："
+    },
+    {
+      "name": "benchmark_error_native",
+      "value": "ネイティブのベンチマークモジュールがありません。ビルドをクリーンして再ビルドしてください。"
+    },
+    {
+      "name": "benchmark_leave_block",
+      "value": "このページを離れる前にベンチマークを停止してください。"
+    },
+    {
+      "name": "benchmark_smart_block",
+      "value": "ドライブを読み取る前にベンチマークを終了してください。"
+    },
+    {
+      "name": "benchmark_session_block",
+      "value": "ベンチマークを開始する前に、メインページで SMART 読み取りセッションを終了してください。"
+    },
+    {
+      "name": "crystaldiskmark_components",
+      "value": "CrystalDiskMark（ベンチマーク項目とテスト方式の参考）"
+    },
+    {
+      "name": "licenses_view_cdm",
+      "value": "CrystalDiskMark のライセンス全文を表示"
+    },
+    {
+      "name": "licenses_cdm_sub",
+      "value": "ベンチマークの参考にした CrystalDiskMark の MIT ライセンス"
+    },
+    {
+      "name": "benchmark_results_hint",
+      "value": "MB/s は正式計測の最高スループット、レイテンシは最低平均レイテンシです。"
+    },
+    {
+      "name": "benchmark_trash_notice",
+      "value": "直接削除が許可されなかったため、一部のテストファイルをごみ箱に移動しました。容量を空けるにはごみ箱を空にしてください。"
+    },
+    {
+      "name": "export",
+      "value": "エクスポート"
+    },
+    {
+      "name": "export_report",
+      "value": "レポートをエクスポート"
+    },
+    {
+      "name": "export_health_report",
+      "value": "ヘルスレポートをエクスポート"
+    },
+    {
+      "name": "export_benchmark_report",
+      "value": "ベンチマークレポートをエクスポート"
+    },
+    {
+      "name": "export_note",
+      "value": "形式を選んでから保存先を選択します。レポートはシリアル表示と単位の設定に従います。"
+    },
+    {
+      "name": "export_txt",
+      "value": "TXT"
+    },
+    {
+      "name": "export_txt_desc",
+      "value": "プレーンテキスト\n小さく、編集・共有しやすい"
+    },
+    {
+      "name": "export_png",
+      "value": "PNG"
+    },
+    {
+      "name": "export_png_desc",
+      "value": "画像\nレイアウト固定で共有しやすい"
+    },
+    {
+      "name": "export_cancel",
+      "value": "キャンセル"
+    },
+    {
+      "name": "export_save",
+      "value": "ファイルを保存"
+    },
+    {
+      "name": "export_generating",
+      "value": "生成中…"
+    },
+    {
+      "name": "export_saved",
+      "value": "保存しました"
+    },
+    {
+      "name": "export_failed",
+      "value": "エクスポートに失敗しました"
+    },
+    {
+      "name": "report_health_title",
+      "value": "ヘルスレポート"
+    },
+    {
+      "name": "report_benchmark_title",
+      "value": "ベンチマークレポート"
+    },
+    {
+      "name": "report_generated",
+      "value": "生成日時"
+    },
+    {
+      "name": "report_footer",
+      "value": "VeloDisk がこのデバイス上で生成しました。データは外部に送信されていません。"
+    },
+    {
+      "name": "report_thresholds_missing",
+      "value": "SMART のしきい値を読み取れませんでした。状態は不明として表示されますが、属性は確認できます。"
+    },
+    {
+      "name": "report_hdd_life_note",
+      "value": "機械式ドライブの状態指数は正規化された SMART 属性からの推定値で、摩耗寿命を保証するものではありません。"
+    },
+    {
+      "name": "report_description",
+      "value": "説明"
+    },
+    {
+      "name": "life_condition",
+      "value": "状態指数"
+    },
+    {
+      "name": "hdd_tip",
+      "value": "機械式ドライブを検出しました。ベンチマークには Default プロファイルを推奨します。状態指数は SMART 属性からの推定値です。"
+    },
+    {
+      "name": "hdd_tip_action",
+      "value": "ベンチマークへ"
+    },
+    {
+      "name": "style_title",
+      "value": "インターフェーススタイル"
+    },
+    {
+      "name": "style_classic",
+      "value": "Studio"
+    },
+    {
+      "name": "style_classic_desc",
+      "value": "日常の診断に適したフラットなデザイン"
+    },
+    {
+      "name": "style_crystal",
+      "value": "Aurora"
+    },
+    {
+      "name": "style_crystal_desc",
+      "value": "明るいガラスとアイスブルーのアクセント"
+    },
+    {
+      "name": "style_nocturne",
+      "value": "Midnight"
+    },
+    {
+      "name": "style_nocturne_desc",
+      "value": "暗い計測器パネルと蛍光グリーンのアクセント"
+    },
+    {
+      "name": "style_note",
+      "value": "Studio、Aurora、Midnight は色と形を変えます。ライト／ダークモードとアクセントカラーも適用されます。"
+    },
+    {
+      "name": "accent_classic_only",
+      "value": "アクセントカラーは Classic スタイルでのみ使用されます。"
+    },
+    {
+      "name": "report_test",
+      "value": "テスト項目"
+    },
+    {
+      "name": "benchmark_root_hint",
+      "value": "テストファイルは外付けドライブのルートに作成されます。初回の「開始」時にシステム画面でフォルダを一度だけ確認すると、以降は自動的に再利用し、テスト後に削除します。"
+    },
+    {
+      "name": "benchmark_device",
+      "value": "テスト対象デバイス"
+    },
+    {
+      "name": "benchmark_device_hint",
+      "value": "リストから内蔵または外付けのストレージを選択します。テスト用の一時ファイルは選択したデバイスに作成され、終了時に削除されます。"
+    },
+    {
+      "name": "benchmark_target_internal",
+      "value": "内蔵ストレージ（アプリ領域）"
+    },
+    {
+      "name": "benchmark_target_external",
+      "value": "外部ストレージ"
+    },
+    {
+      "name": "benchmark_external_warning",
+      "value": "外付けドライブの結果は、エンクロージャーのブリッジ、USB／インターフェース速度、ファイルシステム、キャッシュ方針に左右され、ベンダー公表値より低いことがよくあります。相対的な参考値として扱ってください。"
+    },
+    {
+      "name": "brand_name",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "overview_devices_title",
+      "value": "マイデバイス"
+    },
+    {
+      "name": "overview_empty_title",
+      "value": "まだデバイスを読み取っていません"
+    },
+    {
+      "name": "overview_empty_body",
+      "value": "USB ドライブを接続し、上部の「ドライブを読み取る」を使用します。VeloDisk の診断はすべてこのデバイス内で行われます。"
+    },
+    {
+      "name": "feature_health_title",
+      "value": "SMART ヘルス"
+    },
+    {
+      "name": "feature_health_desc",
+      "value": "温度、寿命、通電時間、全属性テーブル。"
+    },
+    {
+      "name": "feature_performance_title",
+      "value": "パフォーマンスラボ"
+    },
+    {
+      "name": "feature_performance_desc",
+      "value": "内蔵・外付けストレージのシーケンシャルと 4K 性能を測定し、可能な限りダイレクト I/O を使用します。"
+    },
+    {
+      "name": "feature_reports_title",
+      "value": "ローカルレポート"
+    },
+    {
+      "name": "feature_reports_desc",
+      "value": "健康または性能レポートを TXT / PNG で、選んだ場所にエクスポートします。"
+    },
+    {
+      "name": "credits_thanks_title",
+      "value": "感謝"
+    },
+    {
+      "name": "credits_thanks_body",
+      "value": "VeloDisk は他者の仕事の上に成り立つ独立プロジェクトです。本プロジェクトの土台と着想を与えてくれた Li Chen と Huawei AppGallery で公開されている DiskInfo アプリに特に感謝します。また、hiyohiyo と CrystalDiskInfo / CrystalDiskMark コミュニティ、そして本アプリを可能にしたすべてのオープンソース貢献者に感謝します。VeloDisk はこれらのプロジェクトと提携しておらず、公認されてもいません。"
+    },
+    {
+      "name": "credit_diskinfo_app",
+      "value": "Huawei AppGallery の DiskInfo — Li Chen · com.52wfun.diskinfo"
+    },
+    {
+      "name": "accent_velo",
+      "value": "Velo バイオレット"
+    },
+    {
+      "name": "benchmark_safety_notice_title",
+      "value": "外付けドライブの測速は一時ファイルを書き込み、削除します"
+    },
+    {
+      "name": "benchmark_safety_notice_body",
+      "value": "測速は選択した外付けドライブに大きな一時ファイルを作成し、書き込み、削除します。ディスクへの書き込みが続いているか、ファイルシステムのキャッシュが書き戻されていない場合、ファイルシステムの破損やデータ損失につながるおそれがあります。VeloDisk は開始前に観測できる書き込み活動とボリューム状態を確認しますが、すべてのアプリによる使用を検出することはできません。重要なデータを先にバックアップし、測速後に SMART を読み取る場合は先に読み取り対象として選択する外付けドライブグループを安全に取り出してください。書き込みテストと最後のクリーンアップ中は、システムの取り出し操作を行ったりドライブを抜いたりしないでください。ファイルが開いている間はシステムが取り出しを拒否することがありますが、VeloDisk はシステムによる強制取り出しや物理的な取り外しを確実に防ぐことはできません。結果画面に完了と表示され、クリーンアップの警告が残っていないことを確認してから安全に取り出してください。強制的に取り外した場合は、再接続してから操作を続けてください。"
+    },
+    {
+      "name": "benchmark_risk_title",
+      "value": "外付けドライブで書き込み測速を実行しますか？"
+    },
+    {
+      "name": "benchmark_risk_message",
+      "value": "VeloDisk はこのドライブに大きな一時ファイルを作成し、書き込み、削除します。他のファイル操作がなく、重要なデータがバックアップ済みで、このドライブが唯一のコピーではないことを確認してください。SMART を読み取る前に、読み取り対象として選択する外付けドライブグループを安全に取り出す必要があります。テストとクリーンアップ中はドライブを取り出したり抜いたりせず、完了を待ってください。VeloDisk はシステムによる取り出しや物理的な取り外しを確実に防ぐことはできません。"
+    },
+    {
+      "name": "benchmark_risk_confirm",
+      "value": "書き込み測速を続行"
+    },
+    {
+      "name": "benchmark_error_disk_busy",
+      "value": "外付けドライブの書き込み・削除、またはボリューム状態の変化を検出したため、測速を開始しませんでした。ファイル操作が完了してから再試行してください。"
+    },
+    {
+      "name": "scan_stage_checking",
+      "value": "選択した外付けディスクが安全に取り出されているか確認しています…"
+    },
+    {
+      "name": "read_eject_required_title",
+      "value": "先に選択したディスクグループを取り出してください"
+    },
+    {
+      "name": "read_eject_required_message",
+      "value": "VeloDisk は選択した USB 型番グループだけを引き受け、それらのグループで報告されたすべてのボリュームが未マウントの場合に限り引き受けます。マウント中のディスクを強制アンマウントすることはありません。選択したグループ内のすべてのボリュームを安全に取り出してから戻り、「再確認」をタップしてください。チェックしていないグループはマウントしたままで構いません。同じ型番のディスクは 1 つのグループとして扱われます。状態を確認できない場合、読み取りは中止されたままになります。"
+    },
+    {
+      "name": "read_eject_required_confirm",
+      "value": "再確認"
+    },
+    {
+      "name": "benchmark_cleanup_pending_notice",
+      "value": "一時ファイルをクリーンアップしています。完了するまでドライブを取り出したり抜いたりしないでください。"
+    },
+    {
+      "name": "benchmark_phase_cleanup",
+      "value": "一時ファイルをクリーンアップ中です。取り出したり抜いたりしないでください…"
+    },
+    {
+      "name": "read_scope_title",
+      "value": "読み取るドライブを選択"
+    },
+    {
+      "name": "read_scope_intro",
+      "value": "先に読み取る USB 型番グループを選択し、その後で選択したグループを安全に取り出してください。チェックしたグループだけを引き受け、チェックしていないグループはマウントしたままで、スキャンも引き受けも行いません。"
+    },
+    {
+      "name": "read_scope_empty",
+      "value": "選択できる外付け USB ディスクグループが見つかりません。ディスクが接続され、システムのファイル管理でマウント済みの外付けストレージとして表示されているか確認してください。先ほど安全に取り出した場合は、再度接続してシステムに認識させてから読み取り範囲を選択してください。"
+    },
+    {
+      "name": "read_scope_status_ready",
+      "value": "すべてのボリュームが未マウントです。読み取り可能"
+    },
+    {
+      "name": "read_scope_status_eject",
+      "value": "まだマウント中のボリュームがあります。続行後、先に安全に取り出してください"
+    },
+    {
+      "name": "read_scope_same_model_note",
+      "value": "同じ USB ベンダー／プロダクト ID のディスクは、同型番の複数台やマルチ LUN エンクロージャーも含めて 1 つのグループとして扱います。チェックしたグループのすべてのボリュームを未マウントにする必要があります。状態を確認できない場合、読み取りは中止されます。"
+    },
+    {
+      "name": "read_scope_next",
+      "value": "次へ"
+    },
+    {
+      "name": "read_scope_check_failed",
+      "value": "選択したディスクグループを確認できませんでした。USB とストレージサービスを確認して、もう一度お試しください。"
+    },
+    {
+      "name": "diag_usb_scope",
+      "value": "USB / 外付けストレージ"
+    }
+  ]
+}

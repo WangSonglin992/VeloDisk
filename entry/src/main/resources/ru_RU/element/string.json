@@ -1,0 +1,1236 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "VeloDisk — лаборатория здоровья и производительности накопителей"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "home",
+      "value": "Обзор"
+    },
+    {
+      "name": "home_intro",
+      "value": "VeloDisk читает SMART-данные USB-NVMe и USB-SATA накопителей, показывает атрибуты, тестирует внутренние и внешние накопители и экспортирует локальные отчёты."
+    },
+    {
+      "name": "home_steps_title",
+      "value": "Как пользоваться"
+    },
+    {
+      "name": "home_step_connect_title",
+      "value": "Подключите диск"
+    },
+    {
+      "name": "home_step_connect_desc",
+      "value": "Подключите внешний диск или контейнер к USB и разрешите доступ по запросу системы."
+    },
+    {
+      "name": "home_step_read_title",
+      "value": "Автоматическое чтение"
+    },
+    {
+      "name": "home_step_read_desc",
+      "value": "Нажмите «Прочитать накопитель» вверху и выберите группы моделей USB для чтения. Сначала безопасно извлеките все тома выбранных групп в файловом менеджере; неотмеченные группы можно оставить смонтированными. VeloDisk захватывает только выбранные группы и только после того, как все их тома сообщат о размонтировании. После просмотра нажмите «Завершить чтение», чтобы вернуть интерфейсы; если выбранный диск не появился, подключите его снова."
+    },
+    {
+      "name": "home_step_view_title",
+      "value": "Проверьте состояние"
+    },
+    {
+      "name": "home_step_view_desc",
+      "value": "Все показатели на странице «Диски». Если чтение не удаётся, откройте «Диагностику»."
+    },
+    {
+      "name": "home_cta",
+      "value": "Показать диски"
+    },
+    {
+      "name": "home_local_note",
+      "value": "Все данные считываются локально и не передаются в сеть"
+    },
+    {
+      "name": "disks",
+      "value": "Устройства"
+    },
+    {
+      "name": "refresh",
+      "value": "Обновить"
+    },
+    {
+      "name": "more",
+      "value": "Ещё"
+    },
+    {
+      "name": "settings",
+      "value": "Настройки"
+    },
+    {
+      "name": "about",
+      "value": "О приложении"
+    },
+    {
+      "name": "diagnostics",
+      "value": "Диагностика"
+    },
+    {
+      "name": "last_scan",
+      "value": "Последнее сканирование"
+    },
+    {
+      "name": "scanning",
+      "value": "Сканирование…"
+    },
+    {
+      "name": "no_disk",
+      "value": "Внешний диск не обнаружен"
+    },
+    {
+      "name": "status_good",
+      "value": "Хорошо"
+    },
+    {
+      "name": "status_caution",
+      "value": "Внимание"
+    },
+    {
+      "name": "status_bad",
+      "value": "Плохо"
+    },
+    {
+      "name": "status_unknown",
+      "value": "Неизвестно"
+    },
+    {
+      "name": "health",
+      "value": "Состояние"
+    },
+    {
+      "name": "temperature",
+      "value": "Температура"
+    },
+    {
+      "name": "life",
+      "value": "Остаточный ресурс"
+    },
+    {
+      "name": "life_estimated",
+      "value": "Оценка"
+    },
+    {
+      "name": "power_on_hours",
+      "value": "Время работы"
+    },
+    {
+      "name": "power_on_count",
+      "value": "Число включений"
+    },
+    {
+      "name": "capacity",
+      "value": "Объём"
+    },
+    {
+      "name": "info_title",
+      "value": "Сведения об устройстве"
+    },
+    {
+      "name": "info_model",
+      "value": "Модель"
+    },
+    {
+      "name": "info_serial",
+      "value": "Серийный номер"
+    },
+    {
+      "name": "info_firmware",
+      "value": "Прошивка"
+    },
+    {
+      "name": "info_interface",
+      "value": "Интерфейс"
+    },
+    {
+      "name": "info_transfer",
+      "value": "Режим передачи"
+    },
+    {
+      "name": "info_form_factor",
+      "value": "Форм-фактор"
+    },
+    {
+      "name": "info_rotation",
+      "value": "Скорость вращения"
+    },
+    {
+      "name": "info_features",
+      "value": "Функции"
+    },
+    {
+      "name": "info_bus",
+      "value": "Шина"
+    },
+    {
+      "name": "smart_title",
+      "value": "Атрибуты SMART"
+    },
+    {
+      "name": "col_id",
+      "value": "ID"
+    },
+    {
+      "name": "col_name",
+      "value": "Атрибут"
+    },
+    {
+      "name": "col_current",
+      "value": "Текущее"
+    },
+    {
+      "name": "col_worst",
+      "value": "Худшее"
+    },
+    {
+      "name": "col_threshold",
+      "value": "Порог"
+    },
+    {
+      "name": "col_raw",
+      "value": "Исходное значение"
+    },
+    {
+      "name": "smart_unavailable",
+      "value": "Не удаётся прочитать данные SMART с этого устройства."
+    },
+    {
+      "name": "degraded_hint",
+      "value": "Подключите USB-диск или контейнер для SSD. Внутренние диски не сканируются."
+    },
+    {
+      "name": "chart_title",
+      "value": "История температуры"
+    },
+    {
+      "name": "chart_min",
+      "value": "Мин."
+    },
+    {
+      "name": "chart_max",
+      "value": "Макс."
+    },
+    {
+      "name": "bus_ata",
+      "value": "ATA"
+    },
+    {
+      "name": "bus_nvme",
+      "value": "NVMe"
+    },
+    {
+      "name": "bus_usb",
+      "value": "USB"
+    },
+    {
+      "name": "bus_unknown",
+      "value": "Неизвестно"
+    },
+    {
+      "name": "rotation_ssd",
+      "value": "SSD"
+    },
+    {
+      "name": "rotation_hdd",
+      "value": "HDD"
+    },
+    {
+      "name": "rotation_unreported",
+      "value": "не сообщается"
+    },
+    {
+      "name": "rotation_estimated",
+      "value": "определено по модели"
+    },
+    {
+      "name": "unit_rpm",
+      "value": "об/мин"
+    },
+    {
+      "name": "unit_hours",
+      "value": "ч"
+    },
+    {
+      "name": "unit_minutes",
+      "value": "мин"
+    },
+    {
+      "name": "power_on_under_minute",
+      "value": "< 1 мин"
+    },
+    {
+      "name": "unit_times",
+      "value": "раз"
+    },
+    {
+      "name": "value_na",
+      "value": "---"
+    },
+    {
+      "name": "warnings",
+      "value": "Предупреждения"
+    },
+    {
+      "name": "settings_refresh",
+      "value": "Интервал обновления"
+    },
+    {
+      "name": "settings_unit",
+      "value": "Единица температуры"
+    },
+    {
+      "name": "settings_unit_c",
+      "value": "Цельсий (°C)"
+    },
+    {
+      "name": "settings_unit_f",
+      "value": "Фаренгейт (°F)"
+    },
+    {
+      "name": "settings_alarm",
+      "value": "Порог температуры"
+    },
+    {
+      "name": "settings_raw",
+      "value": "Формат исходных значений"
+    },
+    {
+      "name": "settings_raw_dec",
+      "value": "Десятичный"
+    },
+    {
+      "name": "settings_raw_hex",
+      "value": "Шестнадцатеричный"
+    },
+    {
+      "name": "settings_hide_serial",
+      "value": "Скрыть серийный номер"
+    },
+    {
+      "name": "settings_thresholds",
+      "value": "Пороги состояния диска"
+    },
+    {
+      "name": "settings_threshold_05",
+      "value": "Переназначенные секторы (05)"
+    },
+    {
+      "name": "settings_threshold_c5",
+      "value": "Ожидающие секторы (C5)"
+    },
+    {
+      "name": "settings_threshold_c6",
+      "value": "Неисправимые секторы (C6)"
+    },
+    {
+      "name": "settings_threshold_ff",
+      "value": "Уровень предупреждения ресурса"
+    },
+    {
+      "name": "settings_language",
+      "value": "Язык"
+    },
+    {
+      "name": "language_auto",
+      "value": "Как в системе"
+    },
+    {
+      "name": "language_zh",
+      "value": "简体中文"
+    },
+    {
+      "name": "language_en",
+      "value": "English"
+    },
+    {
+      "name": "about_version",
+      "value": "Версия"
+    },
+    {
+      "name": "about_developer",
+      "value": "Разработчик"
+    },
+    {
+      "name": "about_developer_name",
+      "value": "damncabbage"
+    },
+    {
+      "name": "about_bundle",
+      "value": "Идентификатор приложения"
+    },
+    {
+      "name": "about_website",
+      "value": "Сайт автора"
+    },
+    {
+      "name": "about_email",
+      "value": "Контактная почта"
+    },
+    {
+      "name": "about_email_copied",
+      "value": "Адрес почты скопирован"
+    },
+    {
+      "name": "about_website_copied",
+      "value": "Адрес сайта скопирован"
+    },
+    {
+      "name": "about_license",
+      "value": "Открытый код и благодарности"
+    },
+    {
+      "name": "diag_title",
+      "value": "Диагностика"
+    },
+    {
+      "name": "diag_channels",
+      "value": "Сообщения USB-канала"
+    },
+    {
+      "name": "app_tagline",
+      "value": "Здоровье и скорость накопителей"
+    },
+    {
+      "name": "settings_core",
+      "value": "Основные настройки"
+    },
+    {
+      "name": "settings_display",
+      "value": "Отображение"
+    },
+    {
+      "name": "settings_group_general",
+      "value": "Общие"
+    },
+    {
+      "name": "settings_group_detection",
+      "value": "Обнаружение"
+    },
+    {
+      "name": "settings_appearance",
+      "value": "Внешний вид"
+    },
+    {
+      "name": "settings_theme_mode",
+      "value": "Тема"
+    },
+    {
+      "name": "settings_accent",
+      "value": "Цвет кнопок"
+    },
+    {
+      "name": "settings_theme_auto",
+      "value": "Как в системе"
+    },
+    {
+      "name": "settings_light",
+      "value": "Светлая"
+    },
+    {
+      "name": "settings_dark",
+      "value": "Тёмная"
+    },
+    {
+      "name": "accent_blue",
+      "value": "Синий"
+    },
+    {
+      "name": "accent_red",
+      "value": "Красный"
+    },
+    {
+      "name": "accent_purple",
+      "value": "Фиолетовый"
+    },
+    {
+      "name": "accent_teal",
+      "value": "Бирюзовый"
+    },
+    {
+      "name": "language_zh_hant",
+      "value": "繁體中文"
+    },
+    {
+      "name": "language_ja",
+      "value": "日本語"
+    },
+    {
+      "name": "language_ko",
+      "value": "한국어"
+    },
+    {
+      "name": "language_ru",
+      "value": "Русский"
+    },
+    {
+      "name": "licenses_list_title",
+      "value": "Благодарности"
+    },
+    {
+      "name": "licenses_section_projects",
+      "value": "Названия проектов и репозитории"
+    },
+    {
+      "name": "licenses_section_third",
+      "value": "Сторонние компоненты и лицензии"
+    },
+    {
+      "name": "licenses_section_third_sub",
+      "value": "Компоненты в составе приложения и полные тексты лицензий"
+    },
+    {
+      "name": "licenses_this_project",
+      "value": "Это приложение · Репозиторий с открытым исходным кодом"
+    },
+    {
+      "name": "licenses_upstream_project",
+      "value": "Проекты с открытым кодом, которым мы благодарны"
+    },
+    {
+      "name": "licenses_components",
+      "value": "Компонент"
+    },
+    {
+      "name": "licenses_copyright",
+      "value": "Уведомление об авторских правах"
+    },
+    {
+      "name": "licenses_full_text",
+      "value": "Полный текст лицензии"
+    },
+    {
+      "name": "licenses_note_label",
+      "value": "Примечание"
+    },
+    {
+      "name": "licenses_note_body",
+      "value": "VeloDisk — независимый проект. CrystalDiskInfo и CrystalDiskMark — проекты hiyohiyo с открытым кодом; полные тексты лицензий MIT поставляются с приложением. Приложение DiskInfo, опубликованное в Huawei AppGallery, и открытый проект DiskInfo Ли Чэня дали основу и вдохновение для этого приложения. Все товарные знаки и авторские права принадлежат их владельцам."
+    },
+    {
+      "name": "licenses_view_upstream",
+      "value": "Открыть полный текст лицензии upstream"
+    },
+    {
+      "name": "licenses_view_project",
+      "value": "Открыть полный текст лицензии проекта"
+    },
+    {
+      "name": "licenses_project_sub",
+      "value": "Лицензия MIT, используемая в этом проекте"
+    },
+    {
+      "name": "licenses_view_supplement",
+      "value": "Открыть полное дополнительное уведомление"
+    },
+    {
+      "name": "licenses_supplement_title",
+      "value": "Дополнительное уведомление о сторонних компонентах"
+    },
+    {
+      "name": "licenses_supplement_sub",
+      "value": "Компоненты и ресурсы в составе приложения"
+    },
+    {
+      "name": "licenses_upstream_sub",
+      "value": "Файл лицензии из upstream-проекта"
+    },
+    {
+      "name": "a11y_licenses_back",
+      "value": "Назад к лицензиям"
+    },
+    {
+      "name": "toast_link_copied",
+      "value": "Ссылка скопирована в буфер обмена"
+    },
+    {
+      "name": "toast_license_read_failed",
+      "value": "Не удалось прочитать файл лицензии"
+    },
+    {
+      "name": "crystaldiskinfo_components",
+      "value": "CrystalDiskInfo (движок анализа SMART, портирован)"
+    },
+    {
+      "name": "licenses_section_mit_sub",
+      "value": "Лицензии CrystalDiskInfo и CrystalDiskMark"
+    },
+    {
+      "name": "smart_nvme_hint",
+      "value": "У NVMe SMART нет нормализованных значений и порогов ATA; показаны исходные значения."
+    },
+    {
+      "name": "settings_auto_refresh",
+      "value": "Автообновление"
+    },
+    {
+      "name": "settings_auto_refresh_desc",
+      "value": "Устаревшая опция автообновления. Перед чтением SMART необходимо безопасно извлечь выбранные группы моделей USB; не включайте автообновление для дисков, которые должны оставаться смонтированными."
+    },
+    {
+      "name": "manual_scan_title",
+      "value": "Диск ещё не прочитан"
+    },
+    {
+      "name": "manual_scan_hint",
+      "value": "Нажмите «Прочитать накопитель» вверху и выберите группы моделей USB для чтения. Перед чтением безопасно извлеките все тома выбранных групп; неотмеченные группы можно оставить смонтированными. VeloDisk захватывает только выбранные группы после того, как они сообщат о размонтировании, и возвращает интерфейсы при нажатии «Завершить чтение»."
+    },
+    {
+      "name": "smart_usb_warning",
+      "value": "Перед чтением SMART безопасно извлеките выбранные группы моделей USB. VeloDisk не будет принудительно размонтировать смонтированный том и не затрагивает неотмеченные группы. Если после чтения выбранный диск не появился снова, подключите его заново."
+    },
+    {
+      "name": "read_warning_title",
+      "value": "Чтение SMART внешнего диска"
+    },
+    {
+      "name": "read_warning_intro",
+      "value": "Выбранные группы USB-дисков безопасно извлечены. Перед чтением подтвердите следующее."
+    },
+    {
+      "name": "read_warning_reason_title",
+      "value": "Почему выбранные группы нужно извлечь заранее"
+    },
+    {
+      "name": "read_warning_reason_body",
+      "value": "В текущей HarmonyOS нет публичного интерфейса для чтения SMART при смонтированном томе, а VeloDisk не будет принудительно размонтировать смонтированный том. Приложение захватывает только выбранные группы моделей USB и только после того, как все сообщённые тома этих групп будут размонтированы."
+    },
+    {
+      "name": "read_warning_reason_emphasis",
+      "value": "Это ограничение текущей системы, а не ошибка приложения."
+    },
+    {
+      "name": "read_warning_point1_title",
+      "value": "Сначала безопасно извлеките выбранные группы"
+    },
+    {
+      "name": "read_warning_point1_body",
+      "value": "Если в выбранной группе есть смонтированный, проверяемый или извлекаемый том, чтение отменяется. Безопасно извлеките все тома этих групп; неотмеченные группы можно оставить смонтированными. Одинаковые модели и многодисковые корпуса с несколькими LUN считаются одной группой."
+    },
+    {
+      "name": "read_warning_point2_title",
+      "value": "Захватываются только выбранные группы USB"
+    },
+    {
+      "name": "read_warning_point2_body",
+      "value": "Поскольку выбранные тома уже размонтированы, захват их USB-интерфейсов не прерывает запись файловой системы. Неотмеченные группы остаются в системе. При завершении чтения интерфейсы возвращаются."
+    },
+    {
+      "name": "read_warning_point3_title",
+      "value": "После чтения подключите выбранные диски снова"
+    },
+    {
+      "name": "read_warning_point3_body",
+      "value": "Пока приложение удерживает интерфейсы, выбранные диски не отображаются в файловом менеджере. Нажмите «Завершить чтение», чтобы вернуть их; если выбранный диск не появился, отключите и подключите его снова. Не отключайте его во время чтения. Неотмеченные диски остаются смонтированными."
+    },
+    {
+      "name": "read_warning_note_title",
+      "value": "О системном уведомлении об извлечении"
+    },
+    {
+      "name": "read_warning_note_body",
+      "value": "Поскольку выбранные тома были безопасно извлечены заранее, VeloDisk не прерывает смонтированную файловую систему. Система всё ещё может показать уведомление об извлечении USB-устройства. Чтобы снова использовать выбранный диск, завершите чтение и верните интерфейсы; решение о повторном монтировании принимает система, поэтому при отсутствии диска подключите его снова."
+    },
+    {
+      "name": "read_warning_cancel",
+      "value": "Отмена"
+    },
+    {
+      "name": "read_warning_confirm",
+      "value": "Читать"
+    },
+    {
+      "name": "stop_reading",
+      "value": "Остановить чтение"
+    },
+    {
+      "name": "stopping_reading",
+      "value": "Остановка…"
+    },
+    {
+      "name": "scan_stage_permission",
+      "value": "Ожидание разрешения на доступ к USB…"
+    },
+    {
+      "name": "scan_stage_starting",
+      "value": "Запуск потока чтения…"
+    },
+    {
+      "name": "scan_stage_reading",
+      "value": "Чтение информации о накопителе…"
+    },
+    {
+      "name": "scan_stage_slow",
+      "value": "Чтение занимает больше времени. Можно остановить и повторить."
+    },
+    {
+      "name": "scan_stage_noresponse",
+      "value": "Поток чтения не отвечает. Нажмите «Прочитать накопитель», чтобы повторить; если это повторяется, откройте «Диагностика»."
+    },
+    {
+      "name": "scan_permission_timeout",
+      "value": "Время ожидания разрешения USB истекло. Если системное окно не появилось, переподключите накопитель или перезагрузите устройство и повторите попытку."
+    },
+    {
+      "name": "end_reading",
+      "value": "Завершить чтение"
+    },
+    {
+      "name": "ending_reading",
+      "value": "Завершение…"
+    },
+    {
+      "name": "scan_stage_retry",
+      "value": "Первое чтение не удалось. Переподключение и повторная попытка…"
+    },
+    {
+      "name": "session_hold_message",
+      "value": "Чтение завершено, но приложение всё ещё удерживает интерфейс USB. Когда закончите просмотр, нажмите «Завершить чтение», чтобы вернуть интерфейс. Решение о повторном монтировании диска принимает система; если он не появился, подключите его заново."
+    },
+    {
+      "name": "session_ended",
+      "value": "Чтение завершено, интерфейс USB возвращён. Если диск не появился автоматически, подключите его заново."
+    },
+    {
+      "name": "session_remount_failed",
+      "value": "Интерфейс USB возвращён, но диск пока не появился снова. Подождите и обновите файловый менеджер; если диск не появился, подключите его заново."
+    },
+    {
+      "name": "read_drive",
+      "value": "Прочитать накопитель"
+    },
+    {
+      "name": "benchmark_title",
+      "value": "Тест производительности"
+    },
+    {
+      "name": "benchmark_entry",
+      "value": "Производительность"
+    },
+    {
+      "name": "benchmark_target",
+      "value": "Папка для теста"
+    },
+    {
+      "name": "benchmark_choose_folder",
+      "value": "Выбрать папку"
+    },
+    {
+      "name": "benchmark_change_folder",
+      "value": "Изменить папку"
+    },
+    {
+      "name": "benchmark_no_folder",
+      "value": "Папка не выбрана"
+    },
+    {
+      "name": "benchmark_target_hint",
+      "value": "Выберите папку с правом записи во внутреннем хранилище или на внешнем диске. В ней будет создан временный файл размером с тестовый."
+    },
+    {
+      "name": "benchmark_settings",
+      "value": "Параметры теста"
+    },
+    {
+      "name": "benchmark_profile",
+      "value": "Профиль теста"
+    },
+    {
+      "name": "benchmark_size",
+      "value": "Размер теста"
+    },
+    {
+      "name": "benchmark_count",
+      "value": "Число прогонов"
+    },
+    {
+      "name": "benchmark_start",
+      "value": "Начать тест"
+    },
+    {
+      "name": "benchmark_starting",
+      "value": "Запуск…"
+    },
+    {
+      "name": "benchmark_stop",
+      "value": "Остановить тест"
+    },
+    {
+      "name": "benchmark_stopping",
+      "value": "Остановка…"
+    },
+    {
+      "name": "benchmark_note_title",
+      "value": "Перед началом"
+    },
+    {
+      "name": "benchmark_note_body",
+      "value": "Для каждого пункта выполняется один неоцениваемый прогрев, затем заданное число зачётных запусков. Один запуск длится 5 секунд, интервал между тестами — 5 секунд. Сначала выполняются все тесты чтения, затем записи; показывается лучший результат зачётных запусков. Данные заполняются случайными байтами, временный файл удаляется из выбранного каталога по завершении теста; если прямое удаление недоступно, он перемещается в корзину. Во время теста держите приложение на переднем плане."
+    },
+    {
+      "name": "benchmark_phase_idle",
+      "value": "Готово"
+    },
+    {
+      "name": "benchmark_phase_fill",
+      "value": "Подготовка тестового файла…"
+    },
+    {
+      "name": "benchmark_phase_flush",
+      "value": "Сброс данных теста на диск…"
+    },
+    {
+      "name": "benchmark_phase_warmup",
+      "value": "Прогрев (без оценки)"
+    },
+    {
+      "name": "benchmark_phase_run",
+      "value": "Измерение…"
+    },
+    {
+      "name": "benchmark_phase_interval",
+      "value": "Ожидание между тестами…"
+    },
+    {
+      "name": "benchmark_phase_done",
+      "value": "Тест завершён"
+    },
+    {
+      "name": "benchmark_phase_cancelled",
+      "value": "Тест остановлен"
+    },
+    {
+      "name": "benchmark_phase_error",
+      "value": "Ошибка теста"
+    },
+    {
+      "name": "benchmark_round",
+      "value": "Прогон"
+    },
+    {
+      "name": "benchmark_warmup_note",
+      "value": "Этот прогон не учитывается"
+    },
+    {
+      "name": "benchmark_completed_tests",
+      "value": "Тесты"
+    },
+    {
+      "name": "benchmark_direction_read",
+      "value": "Чтение"
+    },
+    {
+      "name": "benchmark_direction_write",
+      "value": "Запись"
+    },
+    {
+      "name": "benchmark_results",
+      "value": "Результаты"
+    },
+    {
+      "name": "benchmark_no_results",
+      "value": "Результатов пока нет. Выберите папку и запустите тест."
+    },
+    {
+      "name": "benchmark_no_value",
+      "value": "Нет результата"
+    },
+    {
+      "name": "benchmark_random",
+      "value": "Случайно"
+    },
+    {
+      "name": "benchmark_sequential",
+      "value": "Последовательно"
+    },
+    {
+      "name": "benchmark_latency",
+      "value": "Задержка"
+    },
+    {
+      "name": "benchmark_attribution",
+      "value": "Методика теста вдохновлена CrystalDiskMark (MIT License, © hiyohiyo). См. раздел «Открытый код и благодарности»."
+    },
+    {
+      "name": "benchmark_cache_warning",
+      "value": "В этом запуске не удалось включить прямой ввод-вывод в обход кеша. Пропускная способность, особенно результаты случайных 4K, может быть заметно выше реальной."
+    },
+    {
+      "name": "benchmark_worker_warning",
+      "value": "Система ограничила параллелизм ввода-вывода. Некоторые результаты получены с меньшим числом потоков (фактически / запрошено):"
+    },
+    {
+      "name": "benchmark_cleanup_warning",
+      "value": "Временный файл теста не удалён. Удалите его вручную:"
+    },
+    {
+      "name": "benchmark_error_busy",
+      "value": "Тест уже выполняется."
+    },
+    {
+      "name": "benchmark_error_no_folder",
+      "value": "Сначала выберите папку."
+    },
+    {
+      "name": "benchmark_error_space",
+      "value": "Недостаточно свободного места для тестового файла с запасом."
+    },
+    {
+      "name": "benchmark_error_open",
+      "value": "Не удалось создать временный тестовый файл:"
+    },
+    {
+      "name": "benchmark_error_start",
+      "value": "Не удалось запустить тест:"
+    },
+    {
+      "name": "benchmark_error_native",
+      "value": "В приложении отсутствует нативный модуль теста. Очистите сборку и пересоберите приложение."
+    },
+    {
+      "name": "benchmark_leave_block",
+      "value": "Остановите тест, прежде чем покинуть эту страницу."
+    },
+    {
+      "name": "benchmark_smart_block",
+      "value": "Завершите тест, прежде чем читать диск."
+    },
+    {
+      "name": "benchmark_session_block",
+      "value": "Завершите сеанс чтения SMART на главной странице, прежде чем начинать тест."
+    },
+    {
+      "name": "crystaldiskmark_components",
+      "value": "CrystalDiskMark (ориентир по составу и методике теста)"
+    },
+    {
+      "name": "licenses_view_cdm",
+      "value": "Открыть полную лицензию CrystalDiskMark"
+    },
+    {
+      "name": "licenses_cdm_sub",
+      "value": "Лицензия MIT на CrystalDiskMark, использованный как ориентир для теста"
+    },
+    {
+      "name": "benchmark_results_hint",
+      "value": "MB/s — максимальная измеренная пропускная способность, задержка — минимальная средняя задержка."
+    },
+    {
+      "name": "benchmark_trash_notice",
+      "value": "Прямое удаление запрещено, поэтому некоторые тестовые файлы перемещены в корзину. Очистите корзину, чтобы освободить место."
+    },
+    {
+      "name": "export",
+      "value": "Экспорт"
+    },
+    {
+      "name": "export_report",
+      "value": "Экспорт отчёта"
+    },
+    {
+      "name": "export_health_report",
+      "value": "Экспорт отчёта о состоянии"
+    },
+    {
+      "name": "export_benchmark_report",
+      "value": "Экспорт отчёта о тесте"
+    },
+    {
+      "name": "export_note",
+      "value": "Выберите формат и место сохранения. Отчёт учитывает настройки отображения серийного номера и единиц измерения."
+    },
+    {
+      "name": "export_txt",
+      "value": "TXT"
+    },
+    {
+      "name": "export_txt_desc",
+      "value": "Обычный текст\nНебольшой, удобно редактировать и пересылать"
+    },
+    {
+      "name": "export_png",
+      "value": "PNG"
+    },
+    {
+      "name": "export_png_desc",
+      "value": "Изображение\nФиксированная вёрстка, готово к отправке"
+    },
+    {
+      "name": "export_cancel",
+      "value": "Отмена"
+    },
+    {
+      "name": "export_save",
+      "value": "Сохранить файл"
+    },
+    {
+      "name": "export_generating",
+      "value": "Создание…"
+    },
+    {
+      "name": "export_saved",
+      "value": "Сохранено"
+    },
+    {
+      "name": "export_failed",
+      "value": "Не удалось экспортировать"
+    },
+    {
+      "name": "report_health_title",
+      "value": "Отчёт о состоянии"
+    },
+    {
+      "name": "report_benchmark_title",
+      "value": "Отчёт о тесте"
+    },
+    {
+      "name": "report_generated",
+      "value": "Создано"
+    },
+    {
+      "name": "report_footer",
+      "value": "Отчёт создан локально VeloDisk. Данные не покидали устройство."
+    },
+    {
+      "name": "report_thresholds_missing",
+      "value": "Пороги SMART не прочитаны. Состояние показано как неизвестное; атрибуты доступны."
+    },
+    {
+      "name": "report_hdd_life_note",
+      "value": "Для механических дисков индекс состояния оценивается по нормализованным атрибутам SMART и не является гарантией ресурса."
+    },
+    {
+      "name": "report_description",
+      "value": "Описание"
+    },
+    {
+      "name": "life_condition",
+      "value": "Индекс состояния"
+    },
+    {
+      "name": "hdd_tip",
+      "value": "Обнаружен механический диск. Для теста рекомендуется профиль Default; индекс состояния оценивается по атрибутам SMART."
+    },
+    {
+      "name": "hdd_tip_action",
+      "value": "К тесту"
+    },
+    {
+      "name": "style_title",
+      "value": "Стиль интерфейса"
+    },
+    {
+      "name": "style_classic",
+      "value": "Studio"
+    },
+    {
+      "name": "style_classic_desc",
+      "value": "Чистые плоские поверхности для повседневной диагностики"
+    },
+    {
+      "name": "style_crystal",
+      "value": "Aurora"
+    },
+    {
+      "name": "style_crystal_desc",
+      "value": "Светлое стекло с ледяными акцентами"
+    },
+    {
+      "name": "style_nocturne",
+      "value": "Midnight"
+    },
+    {
+      "name": "style_nocturne_desc",
+      "value": "Тёмная приборная панель с фосфорными акцентами"
+    },
+    {
+      "name": "style_note",
+      "value": "Studio, Aurora и Midnight меняют цвета и форму. Светлая/тёмная тема и акцентный цвет по-прежнему действуют."
+    },
+    {
+      "name": "accent_classic_only",
+      "value": "Акцентный цвет используется только в стиле Classic."
+    },
+    {
+      "name": "report_test",
+      "value": "Тест"
+    },
+    {
+      "name": "benchmark_root_hint",
+      "value": "Тестовый файл создаётся в корне внешнего диска. При первом запуске нужно один раз подтвердить папку в системном окне; далее она используется автоматически, а файл удаляется после теста."
+    },
+    {
+      "name": "benchmark_device",
+      "value": "Устройство для теста"
+    },
+    {
+      "name": "benchmark_device_hint",
+      "value": "Выберите внутреннее или внешнее устройство хранения из списка. Временный тестовый файл создаётся на нём и удаляется по завершении теста."
+    },
+    {
+      "name": "benchmark_target_internal",
+      "value": "Внутреннее хранилище (файлы приложения)"
+    },
+    {
+      "name": "benchmark_target_external",
+      "value": "Внешнее хранилище"
+    },
+    {
+      "name": "benchmark_external_warning",
+      "value": "Результаты внешнего накопителя зависят от моста корпуса, скорости USB/интерфейса, файловой системы и политики кеширования и часто ниже заявленных производителем. Используйте их как относительный ориентир."
+    },
+    {
+      "name": "brand_name",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "overview_devices_title",
+      "value": "Мои устройства"
+    },
+    {
+      "name": "overview_empty_title",
+      "value": "Устройства ещё не прочитаны"
+    },
+    {
+      "name": "overview_empty_body",
+      "value": "Подключите USB-накопитель и нажмите «Прочитать накопитель» вверху. VeloDisk выполняет всю диагностику локально."
+    },
+    {
+      "name": "feature_health_title",
+      "value": "Здоровье SMART"
+    },
+    {
+      "name": "feature_health_desc",
+      "value": "Температура, ресурс, наработка и полная таблица атрибутов."
+    },
+    {
+      "name": "feature_performance_title",
+      "value": "Лаборатория скорости"
+    },
+    {
+      "name": "feature_performance_desc",
+      "value": "Последовательные и 4K-тесты внутренних и внешних накопителей с прямым вводом-выводом, когда он доступен."
+    },
+    {
+      "name": "feature_reports_title",
+      "value": "Локальные отчёты"
+    },
+    {
+      "name": "feature_reports_desc",
+      "value": "Экспортируйте отчёты о здоровье или производительности в TXT/PNG в выбранное место."
+    },
+    {
+      "name": "credits_thanks_title",
+      "value": "Спасибо"
+    },
+    {
+      "name": "credits_thanks_body",
+      "value": "VeloDisk — независимый проект, построенный на работе других. Особая благодарность Ли Чэню и приложению DiskInfo, опубликованному в Huawei AppGallery, — они дали этому проекту основу и вдохновение. Спасибо hiyohiyo и сообществам CrystalDiskInfo / CrystalDiskMark, а также всем участникам проектов с открытым кодом, благодаря которым это приложение существует. VeloDisk не связан с этими проектами и не одобрен ими."
+    },
+    {
+      "name": "credit_diskinfo_app",
+      "value": "DiskInfo в Huawei AppGallery — Ли Чэнь · com.52wfun.diskinfo"
+    },
+    {
+      "name": "accent_velo",
+      "value": "Velo"
+    },
+    {
+      "name": "benchmark_safety_notice_title",
+      "value": "Тесты внешних дисков записывают и удаляют временные файлы"
+    },
+    {
+      "name": "benchmark_safety_notice_body",
+      "value": "Тест создаёт, записывает и удаляет большой временный файл на выбранном внешнем диске. Если запись ещё идёт или кэшированные метаданные не сброшены на диск, файловая система может быть повреждена, а данные потеряны. VeloDisk проверяет наблюдаемую активность записи и состояние тома, но не может обнаружить использование диска всеми приложениями. Сначала сохраните важные данные; чтобы затем прочитать SMART, сначала безопасно извлеките группы дисков, выбранные для чтения. Во время записи и финальной очистки не извлекайте диск через систему и не отключайте его физически. Система может отказать в извлечении, пока файлы открыты, но VeloDisk не может гарантировать блокировку системного извлечения или физического отключения. Дождитесь, пока экран результатов сообщит о завершении и предупреждение об очистке не останется, затем безопасно извлеките диск. Если диск был принудительно отключён, подключите его снова и продолжите."
+    },
+    {
+      "name": "benchmark_risk_title",
+      "value": "Запустить тест записи на внешнем диске?"
+    },
+    {
+      "name": "benchmark_risk_message",
+      "value": "VeloDisk создаст, запишет и удалит большой временный файл на этом диске. Убедитесь, что нет других файловых операций, важные данные сохранены, а этот диск не является единственной копией. Для чтения SMART сначала безопасно извлеките группы дисков, выбранные для чтения. Не извлекайте и не отключайте диск во время теста и очистки, дождитесь завершения; VeloDisk не может гарантировать блокировку системного извлечения или физического отключения."
+    },
+    {
+      "name": "benchmark_risk_confirm",
+      "value": "Продолжить тест записи"
+    },
+    {
+      "name": "benchmark_error_disk_busy",
+      "value": "Обнаружена запись/удаление на внешнем диске или изменение состояния тома, поэтому тест не запущен. Дождитесь завершения файловых операций и повторите попытку."
+    },
+    {
+      "name": "scan_stage_checking",
+      "value": "Проверка безопасного извлечения выбранных внешних дисков…"
+    },
+    {
+      "name": "read_eject_required_title",
+      "value": "Сначала безопасно извлеките выбранные группы дисков"
+    },
+    {
+      "name": "read_eject_required_message",
+      "value": "VeloDisk захватывает только выбранные группы моделей USB и только после того, как все сообщённые тома этих групп будут размонтированы. Он не размонтирует смонтированный диск принудительно. Безопасно извлеките все тома выбранных групп, затем вернитесь и нажмите «Проверить снова»; неотмеченные группы можно оставить смонтированными. Одинаковые модели обрабатываются как одна группа. Если состояние подтвердить нельзя, чтение остаётся отменённым."
+    },
+    {
+      "name": "read_eject_required_confirm",
+      "value": "Проверить снова"
+    },
+    {
+      "name": "benchmark_cleanup_pending_notice",
+      "value": "Временные файлы ещё очищаются. Не извлекайте и не отключайте диск до завершения очистки."
+    },
+    {
+      "name": "benchmark_phase_cleanup",
+      "value": "Очистка временных файлов — не извлекайте и не отключайте диск…"
+    },
+    {
+      "name": "read_scope_title",
+      "value": "Выберите диски для чтения"
+    },
+    {
+      "name": "read_scope_intro",
+      "value": "Сначала выберите группы моделей USB для чтения, затем безопасно извлеките выбранные группы. Захватываются только отмеченные группы; неотмеченные остаются смонтированными и не сканируются."
+    },
+    {
+      "name": "read_scope_empty",
+      "value": "Выбираемые группы внешних USB-дисков не найдены. Убедитесь, что диски подключены и отображаются в системе как смонтированные внешние накопители. Если вы только что безопасно извлекли их, подключите снова, чтобы система снова их распознала, и затем выберите область чтения."
+    },
+    {
+      "name": "read_scope_status_ready",
+      "value": "Все тома размонтированы — готово к чтению"
+    },
+    {
+      "name": "read_scope_status_eject",
+      "value": "Есть смонтированные тома — после продолжения сначала безопасно извлеките группу"
+    },
+    {
+      "name": "read_scope_same_model_note",
+      "value": "Диски с одинаковыми USB vendor/product ID считаются одной группой, включая несколько одинаковых моделей и многодисковые корпуса с несколькими LUN. Перед чтением все тома отмеченной группы должны быть размонтированы; если состояние подтвердить нельзя, чтение отменяется."
+    },
+    {
+      "name": "read_scope_next",
+      "value": "Далее"
+    },
+    {
+      "name": "read_scope_check_failed",
+      "value": "Не удалось подтвердить выбранные группы дисков. Проверьте USB и службу хранения и повторите попытку."
+    },
+    {
+      "name": "diag_usb_scope",
+      "value": "USB / внешние накопители"
+    }
+  ]
+}

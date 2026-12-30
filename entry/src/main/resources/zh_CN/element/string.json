@@ -1,0 +1,1236 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "VeloDisk — 磁盘健康与性能实验室"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "home",
+      "value": "概览"
+    },
+    {
+      "name": "home_intro",
+      "value": "VeloDisk 读取 USB-NVMe 与 USB-SATA 硬盘的 SMART 健康数据，查看属性，测量本机或外接存储性能，并导出本地报告。"
+    },
+    {
+      "name": "home_steps_title",
+      "value": "使用步骤"
+    },
+    {
+      "name": "home_step_connect_title",
+      "value": "连接硬盘"
+    },
+    {
+      "name": "home_step_connect_desc",
+      "value": "用 USB 连接外接硬盘或硬盘盒，按系统提示允许访问。"
+    },
+    {
+      "name": "home_step_read_title",
+      "value": "自动读取"
+    },
+    {
+      "name": "home_step_read_desc",
+      "value": "点击顶部「读取硬盘」后，先选择要读取的 USB 型号组。请先在系统文件管理器中安全弹出所选组内所有卷；未勾选的组可以保持挂载。只有所选组的卷都报告未挂载，VeloDisk 才接管这些组。查看完毕点击「结束读取」归还接口，若所选硬盘没有自动恢复，请重新插拔。"
+    },
+    {
+      "name": "home_step_view_title",
+      "value": "查看健康"
+    },
+    {
+      "name": "home_step_view_desc",
+      "value": "在「硬盘」页查看各项指标，读取异常时到诊断页排查。"
+    },
+    {
+      "name": "home_cta",
+      "value": "查看硬盘"
+    },
+    {
+      "name": "home_local_note",
+      "value": "所有数据均在本机读取，不会上传网络"
+    },
+    {
+      "name": "disks",
+      "value": "设备"
+    },
+    {
+      "name": "refresh",
+      "value": "刷新"
+    },
+    {
+      "name": "more",
+      "value": "更多"
+    },
+    {
+      "name": "settings",
+      "value": "设置"
+    },
+    {
+      "name": "about",
+      "value": "关于"
+    },
+    {
+      "name": "diagnostics",
+      "value": "诊断"
+    },
+    {
+      "name": "last_scan",
+      "value": "上次扫描"
+    },
+    {
+      "name": "scanning",
+      "value": "扫描中…"
+    },
+    {
+      "name": "no_disk",
+      "value": "未检测到外接硬盘"
+    },
+    {
+      "name": "status_good",
+      "value": "良好"
+    },
+    {
+      "name": "status_caution",
+      "value": "警告"
+    },
+    {
+      "name": "status_bad",
+      "value": "不良"
+    },
+    {
+      "name": "status_unknown",
+      "value": "未知"
+    },
+    {
+      "name": "health",
+      "value": "健康状态"
+    },
+    {
+      "name": "temperature",
+      "value": "温度"
+    },
+    {
+      "name": "life",
+      "value": "剩余寿命"
+    },
+    {
+      "name": "life_estimated",
+      "value": "估算"
+    },
+    {
+      "name": "power_on_hours",
+      "value": "通电时间"
+    },
+    {
+      "name": "power_on_count",
+      "value": "通电次数"
+    },
+    {
+      "name": "capacity",
+      "value": "容量"
+    },
+    {
+      "name": "info_title",
+      "value": "设备信息"
+    },
+    {
+      "name": "info_model",
+      "value": "型号"
+    },
+    {
+      "name": "info_serial",
+      "value": "序列号"
+    },
+    {
+      "name": "info_firmware",
+      "value": "固件"
+    },
+    {
+      "name": "info_interface",
+      "value": "接口"
+    },
+    {
+      "name": "info_transfer",
+      "value": "传输模式"
+    },
+    {
+      "name": "info_form_factor",
+      "value": "外形规格"
+    },
+    {
+      "name": "info_rotation",
+      "value": "转速"
+    },
+    {
+      "name": "info_features",
+      "value": "功能"
+    },
+    {
+      "name": "info_bus",
+      "value": "总线"
+    },
+    {
+      "name": "smart_title",
+      "value": "SMART 属性"
+    },
+    {
+      "name": "col_id",
+      "value": "ID"
+    },
+    {
+      "name": "col_name",
+      "value": "属性名称"
+    },
+    {
+      "name": "col_current",
+      "value": "当前值"
+    },
+    {
+      "name": "col_worst",
+      "value": "最差值"
+    },
+    {
+      "name": "col_threshold",
+      "value": "阈值"
+    },
+    {
+      "name": "col_raw",
+      "value": "原始值"
+    },
+    {
+      "name": "smart_unavailable",
+      "value": "无法读取此设备的 SMART 数据。"
+    },
+    {
+      "name": "degraded_hint",
+      "value": "请连接 USB 硬盘或 SSD 移动硬盘盒。内部硬盘不参与检测。"
+    },
+    {
+      "name": "chart_title",
+      "value": "温度历史"
+    },
+    {
+      "name": "chart_min",
+      "value": "最低"
+    },
+    {
+      "name": "chart_max",
+      "value": "最高"
+    },
+    {
+      "name": "bus_ata",
+      "value": "ATA"
+    },
+    {
+      "name": "bus_nvme",
+      "value": "NVMe"
+    },
+    {
+      "name": "bus_usb",
+      "value": "USB"
+    },
+    {
+      "name": "bus_unknown",
+      "value": "未知"
+    },
+    {
+      "name": "rotation_ssd",
+      "value": "固态硬盘"
+    },
+    {
+      "name": "rotation_hdd",
+      "value": "机械硬盘"
+    },
+    {
+      "name": "rotation_unreported",
+      "value": "转速未报告"
+    },
+    {
+      "name": "rotation_estimated",
+      "value": "按型号推断"
+    },
+    {
+      "name": "unit_rpm",
+      "value": "转/分"
+    },
+    {
+      "name": "unit_hours",
+      "value": "小时"
+    },
+    {
+      "name": "unit_minutes",
+      "value": "分钟"
+    },
+    {
+      "name": "power_on_under_minute",
+      "value": "不足 1 分钟"
+    },
+    {
+      "name": "unit_times",
+      "value": "次"
+    },
+    {
+      "name": "value_na",
+      "value": "---"
+    },
+    {
+      "name": "warnings",
+      "value": "警告信息"
+    },
+    {
+      "name": "settings_refresh",
+      "value": "刷新间隔"
+    },
+    {
+      "name": "settings_unit",
+      "value": "温度单位"
+    },
+    {
+      "name": "settings_unit_c",
+      "value": "摄氏度 (°C)"
+    },
+    {
+      "name": "settings_unit_f",
+      "value": "华氏度 (°F)"
+    },
+    {
+      "name": "settings_alarm",
+      "value": "温度告警值"
+    },
+    {
+      "name": "settings_raw",
+      "value": "原始值显示"
+    },
+    {
+      "name": "settings_raw_dec",
+      "value": "十进制"
+    },
+    {
+      "name": "settings_raw_hex",
+      "value": "十六进制"
+    },
+    {
+      "name": "settings_hide_serial",
+      "value": "隐藏序列号"
+    },
+    {
+      "name": "settings_thresholds",
+      "value": "硬盘状态阈值"
+    },
+    {
+      "name": "settings_threshold_05",
+      "value": "重映射扇区 (05)"
+    },
+    {
+      "name": "settings_threshold_c5",
+      "value": "待映射扇区 (C5)"
+    },
+    {
+      "name": "settings_threshold_c6",
+      "value": "无法修正扇区 (C6)"
+    },
+    {
+      "name": "settings_threshold_ff",
+      "value": "寿命告警水平"
+    },
+    {
+      "name": "settings_language",
+      "value": "语言"
+    },
+    {
+      "name": "language_auto",
+      "value": "跟随系统"
+    },
+    {
+      "name": "language_zh",
+      "value": "简体中文"
+    },
+    {
+      "name": "language_en",
+      "value": "English"
+    },
+    {
+      "name": "about_version",
+      "value": "版本"
+    },
+    {
+      "name": "about_developer",
+      "value": "开发者"
+    },
+    {
+      "name": "about_developer_name",
+      "value": "damncabbage"
+    },
+    {
+      "name": "about_bundle",
+      "value": "应用标识"
+    },
+    {
+      "name": "about_website",
+      "value": "上游网站"
+    },
+    {
+      "name": "about_email",
+      "value": "联系邮箱"
+    },
+    {
+      "name": "about_email_copied",
+      "value": "邮箱已复制"
+    },
+    {
+      "name": "about_website_copied",
+      "value": "官网已复制"
+    },
+    {
+      "name": "about_license",
+      "value": "开源项目与致谢"
+    },
+    {
+      "name": "diag_title",
+      "value": "诊断"
+    },
+    {
+      "name": "diag_channels",
+      "value": "USB 通道消息"
+    },
+    {
+      "name": "app_tagline",
+      "value": "磁盘健康与性能实验室"
+    },
+    {
+      "name": "settings_core",
+      "value": "核心设置"
+    },
+    {
+      "name": "settings_display",
+      "value": "显示"
+    },
+    {
+      "name": "settings_group_general",
+      "value": "通用"
+    },
+    {
+      "name": "settings_group_detection",
+      "value": "检测"
+    },
+    {
+      "name": "settings_appearance",
+      "value": "外观"
+    },
+    {
+      "name": "settings_theme_mode",
+      "value": "主题模式"
+    },
+    {
+      "name": "settings_accent",
+      "value": "按钮色彩"
+    },
+    {
+      "name": "settings_theme_auto",
+      "value": "跟随系统"
+    },
+    {
+      "name": "settings_light",
+      "value": "浅色"
+    },
+    {
+      "name": "settings_dark",
+      "value": "深色"
+    },
+    {
+      "name": "accent_blue",
+      "value": "蓝色"
+    },
+    {
+      "name": "accent_red",
+      "value": "红色"
+    },
+    {
+      "name": "accent_purple",
+      "value": "紫色"
+    },
+    {
+      "name": "accent_teal",
+      "value": "青绿色"
+    },
+    {
+      "name": "language_zh_hant",
+      "value": "繁體中文"
+    },
+    {
+      "name": "language_ja",
+      "value": "日本語"
+    },
+    {
+      "name": "language_ko",
+      "value": "한국어"
+    },
+    {
+      "name": "language_ru",
+      "value": "Русский"
+    },
+    {
+      "name": "licenses_list_title",
+      "value": "致谢"
+    },
+    {
+      "name": "licenses_section_projects",
+      "value": "项目名称与仓库"
+    },
+    {
+      "name": "licenses_section_third",
+      "value": "第三方组件与许可"
+    },
+    {
+      "name": "licenses_section_third_sub",
+      "value": "随应用分发的组件及许可全文"
+    },
+    {
+      "name": "licenses_this_project",
+      "value": "本应用 · 开源仓库"
+    },
+    {
+      "name": "licenses_upstream_project",
+      "value": "感谢的开源项目"
+    },
+    {
+      "name": "licenses_components",
+      "value": "组件"
+    },
+    {
+      "name": "licenses_copyright",
+      "value": "版权声明"
+    },
+    {
+      "name": "licenses_full_text",
+      "value": "许可全文"
+    },
+    {
+      "name": "licenses_note_label",
+      "value": "说明"
+    },
+    {
+      "name": "licenses_note_body",
+      "value": "VeloDisk 是一个独立项目。CrystalDiskInfo 与 CrystalDiskMark 是 hiyohiyo 的开源项目，其 MIT 许可全文随应用分发。华为应用市场上已上架的 DiskInfo 应用以及李晨的 DiskInfo 开源项目为本应用提供了基础与启发。所有商标与版权归各自权利人所有。"
+    },
+    {
+      "name": "licenses_view_upstream",
+      "value": "查看上游完整许可"
+    },
+    {
+      "name": "licenses_view_project",
+      "value": "查看本项目完整许可"
+    },
+    {
+      "name": "licenses_project_sub",
+      "value": "本项目使用的 MIT 许可"
+    },
+    {
+      "name": "licenses_view_supplement",
+      "value": "查看完整补充声明"
+    },
+    {
+      "name": "licenses_supplement_title",
+      "value": "第三方组件补充声明"
+    },
+    {
+      "name": "licenses_supplement_sub",
+      "value": "随应用分发的组件与内嵌资源"
+    },
+    {
+      "name": "licenses_upstream_sub",
+      "value": "随上游项目分发的许可文件"
+    },
+    {
+      "name": "a11y_licenses_back",
+      "value": "返回开源许可"
+    },
+    {
+      "name": "toast_link_copied",
+      "value": "链接已复制到剪贴板"
+    },
+    {
+      "name": "toast_license_read_failed",
+      "value": "读取许可文件失败"
+    },
+    {
+      "name": "crystaldiskinfo_components",
+      "value": "CrystalDiskInfo（SMART 解析引擎，已移植）"
+    },
+    {
+      "name": "licenses_section_mit_sub",
+      "value": "CrystalDiskInfo 与 CrystalDiskMark 的许可"
+    },
+    {
+      "name": "smart_nvme_hint",
+      "value": "NVMe SMART 没有 ATA 的当前值、最差值和阈值，下表显示原始值。"
+    },
+    {
+      "name": "settings_auto_refresh",
+      "value": "自动刷新"
+    },
+    {
+      "name": "settings_auto_refresh_desc",
+      "value": "旧的自动刷新选项。读取 SMART 前必须先安全弹出所选的 USB 型号组；需要保持挂载的硬盘不适合开启自动读取。"
+    },
+    {
+      "name": "manual_scan_title",
+      "value": "尚未读取硬盘"
+    },
+    {
+      "name": "manual_scan_hint",
+      "value": "点击顶部「读取硬盘」并选择要读取的 USB 型号组。读取前请安全弹出所选组内所有卷；未勾选的组可以保持挂载。只有所选组报告未挂载，应用才接管它们，并在点击「结束读取」时归还接口。"
+    },
+    {
+      "name": "smart_usb_warning",
+      "value": "读取 SMART 前必须先安全弹出所选的 USB 型号组；VeloDisk 不会强制卸载仍挂载的卷，未勾选的组不会受影响。读取结束后如果所选硬盘没有重新出现，请重新插拔。"
+    },
+    {
+      "name": "read_warning_title",
+      "value": "读取外接硬盘 SMART"
+    },
+    {
+      "name": "read_warning_intro",
+      "value": "所选 USB 磁盘组已安全弹出。开始读取前请确认以下事项。"
+    },
+    {
+      "name": "read_warning_reason_title",
+      "value": "为什么所选组必须先安全弹出"
+    },
+    {
+      "name": "read_warning_reason_body",
+      "value": "当前 HarmonyOS 没有提供在保持卷挂载时读取外接盘 SMART 数据的公开接口，而 VeloDisk 不会强制卸载仍挂载的卷。应用只接管所选的 USB 型号组，并且只有这些组当前报告的所有卷都已未挂载时才接管。"
+    },
+    {
+      "name": "read_warning_reason_emphasis",
+      "value": "这是当前系统的接口限制，不是软件故障。"
+    },
+    {
+      "name": "read_warning_point1_title",
+      "value": "请先安全弹出所选组"
+    },
+    {
+      "name": "read_warning_point1_body",
+      "value": "只要所选组中仍有卷处于已挂载、检查中或正在弹出的状态，本次读取就会被取消。请把这些组内所有卷安全弹出；未勾选的组可以保持挂载。同型号多盘和多 LUN 硬盘盒会作为一组处理。"
+    },
+    {
+      "name": "read_warning_point2_title",
+      "value": "只接管所选的 USB 组"
+    },
+    {
+      "name": "read_warning_point2_body",
+      "value": "所选组的卷已经安全弹出，接管这些 USB 接口不会再打断文件系统写入；未勾选的组继续由系统管理。读取结束时应用会归还接口。"
+    },
+    {
+      "name": "read_warning_point3_title",
+      "value": "读取结束后请重新连接所选硬盘"
+    },
+    {
+      "name": "read_warning_point3_body",
+      "value": "应用占用接口期间，所选硬盘不会出现在文件管理器中。点击“结束读取”归还接口；如果所选硬盘没有自动恢复，请重新插拔。读取过程中不要拔出硬盘；未勾选的硬盘保持挂载。"
+    },
+    {
+      "name": "read_warning_note_title",
+      "value": "关于系统移除提示"
+    },
+    {
+      "name": "read_warning_note_body",
+      "value": "因为所选卷已先安全弹出，VeloDisk 不会打断正在使用的文件系统；系统仍可能显示 USB 设备移除提示。要重新使用所选硬盘，请结束读取归还接口；是否自动挂载由系统决定，如果没有恢复，请重新插拔。"
+    },
+    {
+      "name": "read_warning_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "read_warning_confirm",
+      "value": "确认读取"
+    },
+    {
+      "name": "stop_reading",
+      "value": "停止读取"
+    },
+    {
+      "name": "stopping_reading",
+      "value": "正在停止…"
+    },
+    {
+      "name": "scan_stage_permission",
+      "value": "正在等待 USB 访问授权…"
+    },
+    {
+      "name": "scan_stage_starting",
+      "value": "正在启动读取线程…"
+    },
+    {
+      "name": "scan_stage_reading",
+      "value": "正在读取硬盘信息…"
+    },
+    {
+      "name": "scan_stage_slow",
+      "value": "读取较慢，可停止后重试"
+    },
+    {
+      "name": "scan_stage_noresponse",
+      "value": "读取线程没有响应。请点击「读取硬盘」重试；如果反复出现，请在「诊断」页查看信息。"
+    },
+    {
+      "name": "scan_permission_timeout",
+      "value": "等待 USB 授权超时。如果没有出现系统授权弹窗，请重新插拔硬盘或重启设备后再试。"
+    },
+    {
+      "name": "end_reading",
+      "value": "结束读取"
+    },
+    {
+      "name": "ending_reading",
+      "value": "正在结束…"
+    },
+    {
+      "name": "scan_stage_retry",
+      "value": "首次读取失败，正在重新连接并重试…"
+    },
+    {
+      "name": "session_hold_message",
+      "value": "读取完成，但应用仍占用 USB 接口。查看完毕后请点击“结束读取”归还接口；外接盘是否自动重新挂载由系统决定，如果没有恢复，请重新插拔。"
+    },
+    {
+      "name": "session_ended",
+      "value": "读取已结束，USB 接口已归还；如果外接盘没有自动恢复，请重新插拔。"
+    },
+    {
+      "name": "session_remount_failed",
+      "value": "USB 接口已归还，但外接盘暂时没有重新出现。请稍候并刷新文件管理器；若仍看不到，请重新插拔硬盘。"
+    },
+    {
+      "name": "read_drive",
+      "value": "读取硬盘"
+    },
+    {
+      "name": "benchmark_title",
+      "value": "性能测试"
+    },
+    {
+      "name": "benchmark_entry",
+      "value": "性能"
+    },
+    {
+      "name": "benchmark_target",
+      "value": "测速目录"
+    },
+    {
+      "name": "benchmark_choose_folder",
+      "value": "选择文件夹"
+    },
+    {
+      "name": "benchmark_change_folder",
+      "value": "更换文件夹"
+    },
+    {
+      "name": "benchmark_no_folder",
+      "value": "尚未选择文件夹"
+    },
+    {
+      "name": "benchmark_target_hint",
+      "value": "请选择内置存储或外接盘中可写的文件夹。测速时会在此创建与测试大小相同的临时文件。"
+    },
+    {
+      "name": "benchmark_settings",
+      "value": "测试设置"
+    },
+    {
+      "name": "benchmark_profile",
+      "value": "测试配置"
+    },
+    {
+      "name": "benchmark_size",
+      "value": "测试大小"
+    },
+    {
+      "name": "benchmark_count",
+      "value": "测试次数"
+    },
+    {
+      "name": "benchmark_start",
+      "value": "开始测速"
+    },
+    {
+      "name": "benchmark_starting",
+      "value": "正在启动…"
+    },
+    {
+      "name": "benchmark_stop",
+      "value": "停止测速"
+    },
+    {
+      "name": "benchmark_stopping",
+      "value": "正在停止…"
+    },
+    {
+      "name": "benchmark_note_title",
+      "value": "开始前请了解"
+    },
+    {
+      "name": "benchmark_note_body",
+      "value": "每个测试项先进行一次不计分的预热，再按设定次数进行正式测试。每次运行持续 5 秒，测试之间间隔 5 秒。所有读取测试完成后才进行写入测试，结果取正式测试中的最好成绩。测试数据以随机字节填充，临时文件会在测速结束时移出所选目录；如果系统不允许直接删除，会移入回收站。测速期间请保持应用在前台。"
+    },
+    {
+      "name": "benchmark_phase_idle",
+      "value": "就绪"
+    },
+    {
+      "name": "benchmark_phase_fill",
+      "value": "正在准备测试文件…"
+    },
+    {
+      "name": "benchmark_phase_flush",
+      "value": "正在刷写测试数据…"
+    },
+    {
+      "name": "benchmark_phase_warmup",
+      "value": "预热（不计分）"
+    },
+    {
+      "name": "benchmark_phase_run",
+      "value": "正在测速…"
+    },
+    {
+      "name": "benchmark_phase_interval",
+      "value": "测试间隔等待中…"
+    },
+    {
+      "name": "benchmark_phase_done",
+      "value": "测速完成"
+    },
+    {
+      "name": "benchmark_phase_cancelled",
+      "value": "测速已停止"
+    },
+    {
+      "name": "benchmark_phase_error",
+      "value": "测速失败"
+    },
+    {
+      "name": "benchmark_round",
+      "value": "轮次"
+    },
+    {
+      "name": "benchmark_warmup_note",
+      "value": "本轮为预热，不计分"
+    },
+    {
+      "name": "benchmark_completed_tests",
+      "value": "测试项"
+    },
+    {
+      "name": "benchmark_direction_read",
+      "value": "读取"
+    },
+    {
+      "name": "benchmark_direction_write",
+      "value": "写入"
+    },
+    {
+      "name": "benchmark_results",
+      "value": "测速结果"
+    },
+    {
+      "name": "benchmark_no_results",
+      "value": "暂无结果。请选择文件夹并开始测速。"
+    },
+    {
+      "name": "benchmark_no_value",
+      "value": "尚未测速"
+    },
+    {
+      "name": "benchmark_random",
+      "value": "随机"
+    },
+    {
+      "name": "benchmark_sequential",
+      "value": "顺序"
+    },
+    {
+      "name": "benchmark_latency",
+      "value": "延迟"
+    },
+    {
+      "name": "benchmark_attribution",
+      "value": "测速方法参考 CrystalDiskMark（MIT License，© hiyohiyo）；详见“开源项目与致谢”。"
+    },
+    {
+      "name": "benchmark_cache_warning",
+      "value": "本次无法启用绕过缓存的直接 I/O，吞吐量（尤其 4K 随机读写）可能明显高于实际性能。"
+    },
+    {
+      "name": "benchmark_worker_warning",
+      "value": "系统限制了 I/O 并发数，部分测试的实际并发线程少于请求值（实际 / 请求）："
+    },
+    {
+      "name": "benchmark_cleanup_warning",
+      "value": "有临时测速文件未能删除，请手动删除："
+    },
+    {
+      "name": "benchmark_error_busy",
+      "value": "已有测速正在运行。"
+    },
+    {
+      "name": "benchmark_error_no_folder",
+      "value": "请先选择文件夹。"
+    },
+    {
+      "name": "benchmark_error_space",
+      "value": "可用空间不足，无法容纳测试文件和必要的余量。"
+    },
+    {
+      "name": "benchmark_error_open",
+      "value": "无法创建临时测试文件："
+    },
+    {
+      "name": "benchmark_error_start",
+      "value": "无法启动测速："
+    },
+    {
+      "name": "benchmark_error_native",
+      "value": "native 模块缺少测速接口。请清理构建后重新编译应用。"
+    },
+    {
+      "name": "benchmark_leave_block",
+      "value": "请先停止测速，再离开此页面。"
+    },
+    {
+      "name": "benchmark_smart_block",
+      "value": "请先结束测速，再读取硬盘。"
+    },
+    {
+      "name": "benchmark_session_block",
+      "value": "请先在首页结束 SMART 读取会话，再开始测速。"
+    },
+    {
+      "name": "crystaldiskmark_components",
+      "value": "CrystalDiskMark（测速项目与测试方法参考）"
+    },
+    {
+      "name": "licenses_view_cdm",
+      "value": "查看 CrystalDiskMark 完整许可"
+    },
+    {
+      "name": "licenses_cdm_sub",
+      "value": "测速方法参考的 CrystalDiskMark 许可（MIT）"
+    },
+    {
+      "name": "benchmark_results_hint",
+      "value": "MB/s 为正式测试中最高的吞吐，延迟为最低的平均延迟。"
+    },
+    {
+      "name": "benchmark_trash_notice",
+      "value": "系统不允许直接删除，部分测试文件已移入回收站。需要释放空间时，请清空回收站。"
+    },
+    {
+      "name": "export",
+      "value": "导出"
+    },
+    {
+      "name": "export_report",
+      "value": "导出报告"
+    },
+    {
+      "name": "export_health_report",
+      "value": "导出健康报告"
+    },
+    {
+      "name": "export_benchmark_report",
+      "value": "导出测速报告"
+    },
+    {
+      "name": "export_note",
+      "value": "先选择格式，再选择保存位置。报告会遵循你的序列号显示与单位设置。"
+    },
+    {
+      "name": "export_txt",
+      "value": "TXT"
+    },
+    {
+      "name": "export_txt_desc",
+      "value": "纯文本\n体积小，可编辑、易分享"
+    },
+    {
+      "name": "export_png",
+      "value": "PNG"
+    },
+    {
+      "name": "export_png_desc",
+      "value": "图片\n版式固定，直接分享"
+    },
+    {
+      "name": "export_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "export_save",
+      "value": "保存文件"
+    },
+    {
+      "name": "export_generating",
+      "value": "正在生成…"
+    },
+    {
+      "name": "export_saved",
+      "value": "已保存"
+    },
+    {
+      "name": "export_failed",
+      "value": "导出失败"
+    },
+    {
+      "name": "report_health_title",
+      "value": "健康报告"
+    },
+    {
+      "name": "report_benchmark_title",
+      "value": "测速报告"
+    },
+    {
+      "name": "report_generated",
+      "value": "生成时间"
+    },
+    {
+      "name": "report_footer",
+      "value": "由 VeloDisk 在本机生成，数据未离开设备。"
+    },
+    {
+      "name": "report_thresholds_missing",
+      "value": "未能读取 SMART 阈值，健康状态显示为未知；属性仍可查看。"
+    },
+    {
+      "name": "report_hdd_life_note",
+      "value": "机械硬盘的状况指数由归一化 SMART 属性估算，不代表磨损寿命保证。"
+    },
+    {
+      "name": "report_description",
+      "value": "说明"
+    },
+    {
+      "name": "life_condition",
+      "value": "状况指数"
+    },
+    {
+      "name": "hdd_tip",
+      "value": "检测到机械硬盘。测速建议使用 Default 配置；状况指数由 SMART 属性估算。"
+    },
+    {
+      "name": "hdd_tip_action",
+      "value": "去测速"
+    },
+    {
+      "name": "style_title",
+      "value": "界面风格"
+    },
+    {
+      "name": "style_classic",
+      "value": "Studio"
+    },
+    {
+      "name": "style_classic_desc",
+      "value": "干净扁平，适合日常诊断"
+    },
+    {
+      "name": "style_crystal",
+      "value": "Aurora"
+    },
+    {
+      "name": "style_crystal_desc",
+      "value": "明亮玻璃，冰蓝光感"
+    },
+    {
+      "name": "style_nocturne",
+      "value": "Midnight"
+    },
+    {
+      "name": "style_nocturne_desc",
+      "value": "深色技术仪表，荧光绿点缀"
+    },
+    {
+      "name": "style_note",
+      "value": "Studio、Aurora 与 Midnight 控制颜色与形状；浅色/深色模式与强调色仍然生效。"
+    },
+    {
+      "name": "accent_classic_only",
+      "value": "强调色仅在 Classic 风格中使用。"
+    },
+    {
+      "name": "report_test",
+      "value": "测试项"
+    },
+    {
+      "name": "benchmark_root_hint",
+      "value": "测试文件会创建在外接硬盘根目录。首次点击“开始测速”时只需在系统面板确认一次根目录，之后会自动复用，测速结束后删除测试文件。"
+    },
+    {
+      "name": "benchmark_device",
+      "value": "测速设备"
+    },
+    {
+      "name": "benchmark_device_hint",
+      "value": "从下拉列表中选择本机或外接存储设备。临时测试文件会写入所选设备，测速结束后自动删除。"
+    },
+    {
+      "name": "benchmark_target_internal",
+      "value": "本机存储（应用目录）"
+    },
+    {
+      "name": "benchmark_target_external",
+      "value": "外接存储"
+    },
+    {
+      "name": "benchmark_external_warning",
+      "value": "外接硬盘的测速结果受硬盘盒/桥接芯片、USB 与接口速率、文件系统和缓存策略等因素影响，通常低于硬盘厂商标称值，结果仅供对比参考。"
+    },
+    {
+      "name": "brand_name",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "overview_devices_title",
+      "value": "我的设备"
+    },
+    {
+      "name": "overview_empty_title",
+      "value": "还没有读取设备"
+    },
+    {
+      "name": "overview_empty_body",
+      "value": "连接 USB 硬盘后，点击顶部的“读取硬盘”。VeloDisk 的所有诊断都在本机完成。"
+    },
+    {
+      "name": "feature_health_title",
+      "value": "SMART 健康"
+    },
+    {
+      "name": "feature_health_desc",
+      "value": "温度、寿命、通电时间与完整属性表。"
+    },
+    {
+      "name": "feature_performance_title",
+      "value": "性能实验室"
+    },
+    {
+      "name": "feature_performance_desc",
+      "value": "在本机或外接存储上测试顺序与 4K 性能，优先使用直接 I/O。"
+    },
+    {
+      "name": "feature_reports_title",
+      "value": "本地报告"
+    },
+    {
+      "name": "feature_reports_desc",
+      "value": "将健康或性能报告导出为 TXT 或 PNG，由你选择保存位置。"
+    },
+    {
+      "name": "credits_thanks_title",
+      "value": "致谢"
+    },
+    {
+      "name": "credits_thanks_body",
+      "value": "VeloDisk 是一个独立项目，建立在他人工作之上。特别感谢李晨以及华为应用市场上已上架的 DiskInfo 应用，为本项目提供了基础与启发；也感谢 hiyohiyo 与 CrystalDiskInfo / CrystalDiskMark 社区，以及所有让本应用成为可能的开源贡献者。VeloDisk 与这些项目没有从属或官方背书关系。"
+    },
+    {
+      "name": "credit_diskinfo_app",
+      "value": "华为应用市场 DiskInfo — 李晨 · com.52wfun.diskinfo"
+    },
+    {
+      "name": "accent_velo",
+      "value": "星环紫"
+    },
+    {
+      "name": "benchmark_safety_notice_title",
+      "value": "外接盘测速会写入并删除临时文件"
+    },
+    {
+      "name": "benchmark_safety_notice_body",
+      "value": "测速会在所选外接盘上创建、写入并删除较大的临时文件。如果磁盘还在写入，或文件系统缓存尚未落盘，可能造成文件系统损坏或数据丢失。应用会在开始前检查可观察的写入活动和卷状态，但无法检测所有应用的占用；请先备份重要数据。测速结束后若要读取 SMART，请先安全弹出读取时选中的磁盘组。写入测试和最后清理期间，请不要在系统中弹出或拔出外接盘。系统可能在文件仍被打开时拒绝弹出，但 VeloDisk 无法保证拦截系统强制弹出或物理拔盘。请等待界面显示测速完成且没有清理警告后再安全弹出；若设备已被强制移除，请重新插拔后再继续操作。"
+    },
+    {
+      "name": "benchmark_risk_title",
+      "value": "对外接盘执行写入测速？"
+    },
+    {
+      "name": "benchmark_risk_message",
+      "value": "VeloDisk 将在该盘上创建、写入并删除较大的临时文件。请确认没有其他文件操作、重要数据已备份，且此盘不是唯一副本。测速结束后读取 SMART 前，需要先安全弹出读取时选中的磁盘组。测速和清理期间不要弹出或拔盘，请等待测速完成；VeloDisk 无法保证拦截系统弹出或物理拔盘。"
+    },
+    {
+      "name": "benchmark_risk_confirm",
+      "value": "继续写入测速"
+    },
+    {
+      "name": "benchmark_error_disk_busy",
+      "value": "检测到外接盘仍在写入、删除，或卷状态正在变化，已取消测速。请等待文件操作完成后再试。"
+    },
+    {
+      "name": "scan_stage_checking",
+      "value": "正在确认所选的 USB 磁盘组已安全弹出…"
+    },
+    {
+      "name": "read_eject_required_title",
+      "value": "请先安全弹出所选磁盘组"
+    },
+    {
+      "name": "read_eject_required_message",
+      "value": "只有所选 USB 型号组中所有可报告的卷都已未挂载，VeloDisk 才会接管这些组；应用不会强制卸载仍挂载的磁盘。请把这些组内所有卷安全弹出，再回来点击“重新检查”。未勾选的组可以保持挂载。同型号盘按一组处理；如果无法确认卷状态，本次读取会被取消。"
+    },
+    {
+      "name": "read_eject_required_confirm",
+      "value": "重新检查"
+    },
+    {
+      "name": "benchmark_cleanup_pending_notice",
+      "value": "正在清理临时文件。清理完成前请不要在系统中弹出或拔出外接盘。"
+    },
+    {
+      "name": "benchmark_phase_cleanup",
+      "value": "正在清理临时文件，请勿弹出或拔出…"
+    },
+    {
+      "name": "read_scope_title",
+      "value": "选择要读取的硬盘"
+    },
+    {
+      "name": "read_scope_intro",
+      "value": "先选择要读取的 USB 型号组，再安全弹出所选组。只接管勾选的组；未勾选的组保持挂载，不会被扫描或接管。"
+    },
+    {
+      "name": "read_scope_empty",
+      "value": "未发现可选的 USB 外接磁盘组。请确认磁盘已接入，并在系统文件中显示为已挂载的外接存储。如果刚刚已经安全弹出，请重新插拔让系统重新识别，再选择读取范围。"
+    },
+    {
+      "name": "read_scope_status_ready",
+      "value": "全部卷已未挂载，可以读取"
+    },
+    {
+      "name": "read_scope_status_eject",
+      "value": "仍有卷挂载，继续后需先安全弹出"
+    },
+    {
+      "name": "read_scope_same_model_note",
+      "value": "同一 USB 厂商/产品 ID 的磁盘视为一组，包括同型号多盘和多 LUN 硬盘盒。勾选的组必须全部卷都未挂载；无法确认状态时本次读取会取消。"
+    },
+    {
+      "name": "read_scope_next",
+      "value": "下一步"
+    },
+    {
+      "name": "read_scope_check_failed",
+      "value": "无法确认所选磁盘组。请检查 USB 与存储服务后重试。"
+    },
+    {
+      "name": "diag_usb_scope",
+      "value": "USB / 外接存储"
+    }
+  ]
+}

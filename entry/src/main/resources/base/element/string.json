@@ -1,0 +1,1236 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "VeloDisk — storage health and performance lab"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "home",
+      "value": "Overview"
+    },
+    {
+      "name": "home_intro",
+      "value": "VeloDisk reads SMART health from USB-NVMe and USB-SATA drives, inspects attributes, benchmarks internal or external storage, and exports local reports."
+    },
+    {
+      "name": "home_steps_title",
+      "value": "How to use"
+    },
+    {
+      "name": "home_step_connect_title",
+      "value": "Connect the drive"
+    },
+    {
+      "name": "home_step_connect_desc",
+      "value": "Plug the external drive or enclosure into USB and allow access when prompted."
+    },
+    {
+      "name": "home_step_read_title",
+      "value": "Automatic scan"
+    },
+    {
+      "name": "home_step_read_desc",
+      "value": "Tap Read drive at the top, then choose the USB model groups to read. Safely eject every volume in the selected groups first; unchecked groups can stay mounted. VeloDisk claims only the selected groups after their volumes report unmounted. Choose End reading to return the interfaces, and reconnect a selected drive if it does not reappear."
+    },
+    {
+      "name": "home_step_view_title",
+      "value": "Check the health"
+    },
+    {
+      "name": "home_step_view_desc",
+      "value": "See all metrics on the Disks page; if reading fails, open Diagnostics to troubleshoot."
+    },
+    {
+      "name": "home_cta",
+      "value": "View disks"
+    },
+    {
+      "name": "home_local_note",
+      "value": "All data is read locally and never uploaded"
+    },
+    {
+      "name": "disks",
+      "value": "Devices"
+    },
+    {
+      "name": "refresh",
+      "value": "Refresh"
+    },
+    {
+      "name": "more",
+      "value": "More"
+    },
+    {
+      "name": "settings",
+      "value": "Settings"
+    },
+    {
+      "name": "about",
+      "value": "About"
+    },
+    {
+      "name": "diagnostics",
+      "value": "Diagnostics"
+    },
+    {
+      "name": "last_scan",
+      "value": "Last scan"
+    },
+    {
+      "name": "scanning",
+      "value": "Scanning…"
+    },
+    {
+      "name": "no_disk",
+      "value": "No external disk detected"
+    },
+    {
+      "name": "status_good",
+      "value": "Good"
+    },
+    {
+      "name": "status_caution",
+      "value": "Caution"
+    },
+    {
+      "name": "status_bad",
+      "value": "Bad"
+    },
+    {
+      "name": "status_unknown",
+      "value": "Unknown"
+    },
+    {
+      "name": "health",
+      "value": "Health status"
+    },
+    {
+      "name": "temperature",
+      "value": "Temperature"
+    },
+    {
+      "name": "life",
+      "value": "Life"
+    },
+    {
+      "name": "life_estimated",
+      "value": "Estimated"
+    },
+    {
+      "name": "power_on_hours",
+      "value": "Power on hours"
+    },
+    {
+      "name": "power_on_count",
+      "value": "Power on count"
+    },
+    {
+      "name": "capacity",
+      "value": "Capacity"
+    },
+    {
+      "name": "info_title",
+      "value": "Device information"
+    },
+    {
+      "name": "info_model",
+      "value": "Model"
+    },
+    {
+      "name": "info_serial",
+      "value": "Serial number"
+    },
+    {
+      "name": "info_firmware",
+      "value": "Firmware"
+    },
+    {
+      "name": "info_interface",
+      "value": "Interface"
+    },
+    {
+      "name": "info_transfer",
+      "value": "Transfer mode"
+    },
+    {
+      "name": "info_form_factor",
+      "value": "Form factor"
+    },
+    {
+      "name": "info_rotation",
+      "value": "Rotation rate"
+    },
+    {
+      "name": "info_features",
+      "value": "Features"
+    },
+    {
+      "name": "info_bus",
+      "value": "Bus"
+    },
+    {
+      "name": "smart_title",
+      "value": "SMART attributes"
+    },
+    {
+      "name": "col_id",
+      "value": "ID"
+    },
+    {
+      "name": "col_name",
+      "value": "Attribute"
+    },
+    {
+      "name": "col_current",
+      "value": "Current"
+    },
+    {
+      "name": "col_worst",
+      "value": "Worst"
+    },
+    {
+      "name": "col_threshold",
+      "value": "Threshold"
+    },
+    {
+      "name": "col_raw",
+      "value": "Raw value"
+    },
+    {
+      "name": "smart_unavailable",
+      "value": "SMART data cannot be read on this device."
+    },
+    {
+      "name": "degraded_hint",
+      "value": "Connect a USB hard drive or SSD enclosure. Internal disks are not scanned."
+    },
+    {
+      "name": "chart_title",
+      "value": "Temperature history"
+    },
+    {
+      "name": "chart_min",
+      "value": "Min"
+    },
+    {
+      "name": "chart_max",
+      "value": "Max"
+    },
+    {
+      "name": "bus_ata",
+      "value": "ATA"
+    },
+    {
+      "name": "bus_nvme",
+      "value": "NVMe"
+    },
+    {
+      "name": "bus_usb",
+      "value": "USB"
+    },
+    {
+      "name": "bus_unknown",
+      "value": "Unknown"
+    },
+    {
+      "name": "rotation_ssd",
+      "value": "SSD"
+    },
+    {
+      "name": "rotation_hdd",
+      "value": "HDD"
+    },
+    {
+      "name": "rotation_unreported",
+      "value": "not reported"
+    },
+    {
+      "name": "rotation_estimated",
+      "value": "inferred from model"
+    },
+    {
+      "name": "unit_rpm",
+      "value": "rpm"
+    },
+    {
+      "name": "unit_hours",
+      "value": "hours"
+    },
+    {
+      "name": "unit_minutes",
+      "value": "min"
+    },
+    {
+      "name": "power_on_under_minute",
+      "value": "< 1 min"
+    },
+    {
+      "name": "unit_times",
+      "value": "times"
+    },
+    {
+      "name": "value_na",
+      "value": "---"
+    },
+    {
+      "name": "warnings",
+      "value": "Warnings"
+    },
+    {
+      "name": "settings_refresh",
+      "value": "Refresh interval"
+    },
+    {
+      "name": "settings_unit",
+      "value": "Temperature unit"
+    },
+    {
+      "name": "settings_unit_c",
+      "value": "Celsius (°C)"
+    },
+    {
+      "name": "settings_unit_f",
+      "value": "Fahrenheit (°F)"
+    },
+    {
+      "name": "settings_alarm",
+      "value": "Alarm temperature"
+    },
+    {
+      "name": "settings_raw",
+      "value": "Raw value format"
+    },
+    {
+      "name": "settings_raw_dec",
+      "value": "Decimal"
+    },
+    {
+      "name": "settings_raw_hex",
+      "value": "Hexadecimal"
+    },
+    {
+      "name": "settings_hide_serial",
+      "value": "Hide serial number"
+    },
+    {
+      "name": "settings_thresholds",
+      "value": "Disk status thresholds"
+    },
+    {
+      "name": "settings_threshold_05",
+      "value": "Reallocated sectors (05)"
+    },
+    {
+      "name": "settings_threshold_c5",
+      "value": "Pending sectors (C5)"
+    },
+    {
+      "name": "settings_threshold_c6",
+      "value": "Uncorrectable sectors (C6)"
+    },
+    {
+      "name": "settings_threshold_ff",
+      "value": "Life caution level"
+    },
+    {
+      "name": "settings_language",
+      "value": "Language"
+    },
+    {
+      "name": "language_auto",
+      "value": "Follow system"
+    },
+    {
+      "name": "language_zh",
+      "value": "简体中文"
+    },
+    {
+      "name": "language_en",
+      "value": "English"
+    },
+    {
+      "name": "about_version",
+      "value": "Version"
+    },
+    {
+      "name": "about_developer",
+      "value": "Developer"
+    },
+    {
+      "name": "about_developer_name",
+      "value": "damncabbage"
+    },
+    {
+      "name": "about_bundle",
+      "value": "Application ID"
+    },
+    {
+      "name": "about_website",
+      "value": "Upstream website"
+    },
+    {
+      "name": "about_email",
+      "value": "Contact email"
+    },
+    {
+      "name": "about_email_copied",
+      "value": "Email copied"
+    },
+    {
+      "name": "about_website_copied",
+      "value": "Website copied to clipboard"
+    },
+    {
+      "name": "about_license",
+      "value": "Open source & thanks"
+    },
+    {
+      "name": "diag_title",
+      "value": "Diagnostics"
+    },
+    {
+      "name": "diag_channels",
+      "value": "USB channel messages"
+    },
+    {
+      "name": "app_tagline",
+      "value": "Storage health & performance"
+    },
+    {
+      "name": "settings_core",
+      "value": "Core settings"
+    },
+    {
+      "name": "settings_display",
+      "value": "Display"
+    },
+    {
+      "name": "settings_group_general",
+      "value": "General"
+    },
+    {
+      "name": "settings_group_detection",
+      "value": "Detection"
+    },
+    {
+      "name": "settings_appearance",
+      "value": "Appearance"
+    },
+    {
+      "name": "settings_theme_mode",
+      "value": "Theme"
+    },
+    {
+      "name": "settings_accent",
+      "value": "Button color"
+    },
+    {
+      "name": "settings_theme_auto",
+      "value": "Follow system"
+    },
+    {
+      "name": "settings_light",
+      "value": "Light"
+    },
+    {
+      "name": "settings_dark",
+      "value": "Dark"
+    },
+    {
+      "name": "accent_blue",
+      "value": "Blue"
+    },
+    {
+      "name": "accent_red",
+      "value": "Red"
+    },
+    {
+      "name": "accent_purple",
+      "value": "Purple"
+    },
+    {
+      "name": "accent_teal",
+      "value": "Teal"
+    },
+    {
+      "name": "language_zh_hant",
+      "value": "繁體中文"
+    },
+    {
+      "name": "language_ja",
+      "value": "日本語"
+    },
+    {
+      "name": "language_ko",
+      "value": "한국어"
+    },
+    {
+      "name": "language_ru",
+      "value": "Русский"
+    },
+    {
+      "name": "licenses_list_title",
+      "value": "Credits"
+    },
+    {
+      "name": "licenses_section_projects",
+      "value": "Project names and repositories"
+    },
+    {
+      "name": "licenses_section_third",
+      "value": "Third-party components and licenses"
+    },
+    {
+      "name": "licenses_section_third_sub",
+      "value": "Components bundled with this app, with full license texts"
+    },
+    {
+      "name": "licenses_this_project",
+      "value": "This app · Open-source repository"
+    },
+    {
+      "name": "licenses_upstream_project",
+      "value": "Open-source projects we thank"
+    },
+    {
+      "name": "licenses_components",
+      "value": "Component"
+    },
+    {
+      "name": "licenses_copyright",
+      "value": "Copyright notice"
+    },
+    {
+      "name": "licenses_full_text",
+      "value": "Full license text"
+    },
+    {
+      "name": "licenses_note_label",
+      "value": "Notice"
+    },
+    {
+      "name": "licenses_note_body",
+      "value": "VeloDisk is an independent project. CrystalDiskInfo and CrystalDiskMark are open-source projects by hiyohiyo; their MIT license texts ship with this app. The DiskInfo app published on Huawei AppGallery and the DiskInfo open-source project by Li Chen inspired and provided the foundation for this app. All trademarks and copyrights belong to their respective owners."
+    },
+    {
+      "name": "licenses_view_upstream",
+      "value": "View the full upstream license"
+    },
+    {
+      "name": "licenses_view_project",
+      "value": "View the full project license"
+    },
+    {
+      "name": "licenses_project_sub",
+      "value": "MIT license used by this project"
+    },
+    {
+      "name": "licenses_view_supplement",
+      "value": "View the full supplemental notice"
+    },
+    {
+      "name": "licenses_supplement_title",
+      "value": "Third-party supplemental notice"
+    },
+    {
+      "name": "licenses_supplement_sub",
+      "value": "Components and resources bundled with this app"
+    },
+    {
+      "name": "licenses_upstream_sub",
+      "value": "License file shipped with the upstream project"
+    },
+    {
+      "name": "a11y_licenses_back",
+      "value": "Back to licenses"
+    },
+    {
+      "name": "toast_link_copied",
+      "value": "Link copied to clipboard"
+    },
+    {
+      "name": "toast_license_read_failed",
+      "value": "Failed to read the license file"
+    },
+    {
+      "name": "crystaldiskinfo_components",
+      "value": "CrystalDiskInfo (SMART interpretation engine, ported)"
+    },
+    {
+      "name": "licenses_section_mit_sub",
+      "value": "Upstream licenses of CrystalDiskInfo and CrystalDiskMark"
+    },
+    {
+      "name": "smart_nvme_hint",
+      "value": "NVMe SMART has no ATA normalized values or thresholds; raw values are shown."
+    },
+    {
+      "name": "settings_auto_refresh",
+      "value": "Auto refresh"
+    },
+    {
+      "name": "settings_auto_refresh_desc",
+      "value": "Legacy auto-refresh option. Reading SMART requires safely ejecting the selected USB model groups; do not enable automatic reads for a drive that should stay mounted."
+    },
+    {
+      "name": "manual_scan_title",
+      "value": "Drive not read yet"
+    },
+    {
+      "name": "manual_scan_hint",
+      "value": "Tap Read drive at the top and choose the USB model groups to read. Safely eject every volume in the selected groups before reading; unchecked groups can stay mounted. VeloDisk claims only the selected groups after they report unmounted and returns the interfaces when you choose End reading."
+    },
+    {
+      "name": "smart_usb_warning",
+      "value": "Before reading SMART, safely eject the selected USB model groups. VeloDisk will not force-unmount a mounted volume, and unchecked groups remain untouched. Reconnect a selected drive if it does not reappear after reading."
+    },
+    {
+      "name": "read_warning_title",
+      "value": "Read external drive SMART"
+    },
+    {
+      "name": "read_warning_intro",
+      "value": "The selected USB disk groups are safely ejected. Confirm the following before reading."
+    },
+    {
+      "name": "read_warning_reason_title",
+      "value": "Why the selected groups must be ejected first"
+    },
+    {
+      "name": "read_warning_reason_body",
+      "value": "HarmonyOS has no public interface for reading SMART data while a volume remains mounted, and VeloDisk will not force-unmount a mounted volume. It claims only the selected USB model groups, and only after all volumes reported for those groups are unmounted."
+    },
+    {
+      "name": "read_warning_reason_emphasis",
+      "value": "This is a current system limitation, not a software bug."
+    },
+    {
+      "name": "read_warning_point1_title",
+      "value": "Safely eject the selected groups first"
+    },
+    {
+      "name": "read_warning_point1_body",
+      "value": "If any volume in a selected group is still mounted, being checked, or ejecting, the read is canceled. Safely eject every volume in those groups; unchecked groups can stay mounted. Identical models and multi-LUN enclosures are handled as one group."
+    },
+    {
+      "name": "read_warning_point2_title",
+      "value": "Only the selected USB groups are claimed"
+    },
+    {
+      "name": "read_warning_point2_body",
+      "value": "Because the selected volumes are already unmounted, taking over those USB interfaces does not interrupt a filesystem write. Unchecked groups remain with the system. The interfaces are returned when reading ends."
+    },
+    {
+      "name": "read_warning_point3_title",
+      "value": "Reconnect the selected drives after reading"
+    },
+    {
+      "name": "read_warning_point3_body",
+      "value": "While the app holds the selected interfaces, those drives do not appear in Files. Tap End reading to return them; if a selected drive does not reappear, unplug and reconnect it. Do not unplug it during the read. Unchecked drives remain mounted."
+    },
+    {
+      "name": "read_warning_note_title",
+      "value": "About the system removal notice"
+    },
+    {
+      "name": "read_warning_note_body",
+      "value": "Because the selected volumes were safely ejected first, VeloDisk does not interrupt a mounted filesystem. The system may still show USB removal notices. To use a selected drive again, end reading to return the interfaces; the system decides whether to mount automatically, so reconnect the drive if it does not reappear."
+    },
+    {
+      "name": "read_warning_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "read_warning_confirm",
+      "value": "Read"
+    },
+    {
+      "name": "stop_reading",
+      "value": "Stop reading"
+    },
+    {
+      "name": "stopping_reading",
+      "value": "Stopping…"
+    },
+    {
+      "name": "scan_stage_permission",
+      "value": "Waiting for USB access permission…"
+    },
+    {
+      "name": "scan_stage_starting",
+      "value": "Starting the USB reader…"
+    },
+    {
+      "name": "scan_stage_reading",
+      "value": "Reading drive information…"
+    },
+    {
+      "name": "scan_stage_slow",
+      "value": "Taking longer than expected. You can stop and retry."
+    },
+    {
+      "name": "scan_stage_noresponse",
+      "value": "The reading thread did not respond. Tap Read drive to try again; check Diagnostics if it repeats."
+    },
+    {
+      "name": "scan_permission_timeout",
+      "value": "Timed out waiting for USB permission. If no system permission dialog appeared, reconnect the drive or restart the device and try again."
+    },
+    {
+      "name": "end_reading",
+      "value": "End reading"
+    },
+    {
+      "name": "ending_reading",
+      "value": "Ending…"
+    },
+    {
+      "name": "scan_stage_retry",
+      "value": "First read failed. Reconnecting and retrying…"
+    },
+    {
+      "name": "session_hold_message",
+      "value": "Reading is complete, but this app still holds the USB interface. Choose End reading when you are done to return the interface. The system decides whether to mount the drive again; if it does not reappear, reconnect the drive."
+    },
+    {
+      "name": "session_ended",
+      "value": "Reading ended and the USB interface was returned. If the drive does not reappear, reconnect it."
+    },
+    {
+      "name": "session_remount_failed",
+      "value": "The USB interface was returned, but the drive has not appeared again yet. Wait a moment and check Files; if it is still missing, reconnect the drive."
+    },
+    {
+      "name": "read_drive",
+      "value": "Read drive"
+    },
+    {
+      "name": "benchmark_title",
+      "value": "Performance test"
+    },
+    {
+      "name": "benchmark_entry",
+      "value": "Performance"
+    },
+    {
+      "name": "benchmark_target",
+      "value": "Test folder"
+    },
+    {
+      "name": "benchmark_choose_folder",
+      "value": "Choose folder"
+    },
+    {
+      "name": "benchmark_change_folder",
+      "value": "Change folder"
+    },
+    {
+      "name": "benchmark_no_folder",
+      "value": "No folder selected"
+    },
+    {
+      "name": "benchmark_target_hint",
+      "value": "Choose a writable folder on the internal storage or an external drive. A temporary file the size of the test file is created there."
+    },
+    {
+      "name": "benchmark_settings",
+      "value": "Test settings"
+    },
+    {
+      "name": "benchmark_profile",
+      "value": "Test profile"
+    },
+    {
+      "name": "benchmark_size",
+      "value": "Test size"
+    },
+    {
+      "name": "benchmark_count",
+      "value": "Test count"
+    },
+    {
+      "name": "benchmark_start",
+      "value": "Start benchmark"
+    },
+    {
+      "name": "benchmark_starting",
+      "value": "Starting…"
+    },
+    {
+      "name": "benchmark_stop",
+      "value": "Stop benchmark"
+    },
+    {
+      "name": "benchmark_stopping",
+      "value": "Stopping…"
+    },
+    {
+      "name": "benchmark_note_title",
+      "value": "Before you start"
+    },
+    {
+      "name": "benchmark_note_body",
+      "value": "Each item has one unscored warm-up followed by the selected number of scored runs. A run lasts 5 seconds, with 5 seconds between tests. All read tests run before write tests, and the best throughput is shown. Data is filled with random bytes; the temporary file is removed when the test ends; if direct deletion is not permitted, it is moved to the recycle bin. Keep this app in the foreground during the test."
+    },
+    {
+      "name": "benchmark_phase_idle",
+      "value": "Ready"
+    },
+    {
+      "name": "benchmark_phase_fill",
+      "value": "Preparing test file…"
+    },
+    {
+      "name": "benchmark_phase_flush",
+      "value": "Flushing test data…"
+    },
+    {
+      "name": "benchmark_phase_warmup",
+      "value": "Warm-up (not scored)"
+    },
+    {
+      "name": "benchmark_phase_run",
+      "value": "Measuring…"
+    },
+    {
+      "name": "benchmark_phase_interval",
+      "value": "Waiting between tests…"
+    },
+    {
+      "name": "benchmark_phase_done",
+      "value": "Benchmark complete"
+    },
+    {
+      "name": "benchmark_phase_cancelled",
+      "value": "Benchmark stopped"
+    },
+    {
+      "name": "benchmark_phase_error",
+      "value": "Benchmark failed"
+    },
+    {
+      "name": "benchmark_round",
+      "value": "Round"
+    },
+    {
+      "name": "benchmark_warmup_note",
+      "value": "This run is not scored"
+    },
+    {
+      "name": "benchmark_completed_tests",
+      "value": "Tests"
+    },
+    {
+      "name": "benchmark_direction_read",
+      "value": "Read"
+    },
+    {
+      "name": "benchmark_direction_write",
+      "value": "Write"
+    },
+    {
+      "name": "benchmark_results",
+      "value": "Results"
+    },
+    {
+      "name": "benchmark_no_results",
+      "value": "No results yet. Choose a folder and start a benchmark."
+    },
+    {
+      "name": "benchmark_no_value",
+      "value": "No result"
+    },
+    {
+      "name": "benchmark_random",
+      "value": "Random"
+    },
+    {
+      "name": "benchmark_sequential",
+      "value": "Sequential"
+    },
+    {
+      "name": "benchmark_latency",
+      "value": "Latency"
+    },
+    {
+      "name": "benchmark_attribution",
+      "value": "Benchmark methodology is inspired by CrystalDiskMark (MIT License, © hiyohiyo). See Open source & thanks."
+    },
+    {
+      "name": "benchmark_cache_warning",
+      "value": "Direct I/O that bypasses the cache could not be enabled for this run. Throughput, especially 4K random results, may be significantly higher than real device performance."
+    },
+    {
+      "name": "benchmark_worker_warning",
+      "value": "The system limited I/O concurrency. Some results used fewer workers than requested (actual / requested):"
+    },
+    {
+      "name": "benchmark_cleanup_warning",
+      "value": "A temporary benchmark file could not be removed. Delete it manually:"
+    },
+    {
+      "name": "benchmark_error_busy",
+      "value": "A benchmark is already running."
+    },
+    {
+      "name": "benchmark_error_no_folder",
+      "value": "Choose a folder first."
+    },
+    {
+      "name": "benchmark_error_space",
+      "value": "There is not enough free space for the test file and a safety margin."
+    },
+    {
+      "name": "benchmark_error_open",
+      "value": "Could not create the temporary test file:"
+    },
+    {
+      "name": "benchmark_error_start",
+      "value": "Could not start the benchmark:"
+    },
+    {
+      "name": "benchmark_error_native",
+      "value": "The native benchmark module is missing. Clean the build and rebuild the app."
+    },
+    {
+      "name": "benchmark_leave_block",
+      "value": "Stop the benchmark before leaving this page."
+    },
+    {
+      "name": "benchmark_smart_block",
+      "value": "Finish the benchmark before reading the drive."
+    },
+    {
+      "name": "benchmark_session_block",
+      "value": "End the SMART reading session on the main page before starting a benchmark."
+    },
+    {
+      "name": "crystaldiskmark_components",
+      "value": "CrystalDiskMark (benchmark test patterns and methodology)"
+    },
+    {
+      "name": "licenses_view_cdm",
+      "value": "View the full CrystalDiskMark license"
+    },
+    {
+      "name": "licenses_cdm_sub",
+      "value": "MIT license of the CrystalDiskMark benchmark reference"
+    },
+    {
+      "name": "benchmark_results_hint",
+      "value": "MB/s is the highest measured throughput; latency is the lowest average latency."
+    },
+    {
+      "name": "benchmark_trash_notice",
+      "value": "Direct deletion was not permitted, so some test files were moved to the recycle bin. Empty the recycle bin when you want to free their space."
+    },
+    {
+      "name": "export",
+      "value": "Export"
+    },
+    {
+      "name": "export_report",
+      "value": "Export report"
+    },
+    {
+      "name": "export_health_report",
+      "value": "Export health report"
+    },
+    {
+      "name": "export_benchmark_report",
+      "value": "Export benchmark report"
+    },
+    {
+      "name": "export_note",
+      "value": "Choose a format, then pick where to save. The report follows your serial-display and unit settings."
+    },
+    {
+      "name": "export_txt",
+      "value": "TXT"
+    },
+    {
+      "name": "export_txt_desc",
+      "value": "Plain text\nSmall, editable, easy to share"
+    },
+    {
+      "name": "export_png",
+      "value": "PNG"
+    },
+    {
+      "name": "export_png_desc",
+      "value": "Image\nFixed layout, ready to share"
+    },
+    {
+      "name": "export_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "export_save",
+      "value": "Save file"
+    },
+    {
+      "name": "export_generating",
+      "value": "Generating…"
+    },
+    {
+      "name": "export_saved",
+      "value": "Saved"
+    },
+    {
+      "name": "export_failed",
+      "value": "Export failed"
+    },
+    {
+      "name": "report_health_title",
+      "value": "Health report"
+    },
+    {
+      "name": "report_benchmark_title",
+      "value": "Benchmark report"
+    },
+    {
+      "name": "report_generated",
+      "value": "Generated"
+    },
+    {
+      "name": "report_footer",
+      "value": "Generated locally by VeloDisk. No data left this device."
+    },
+    {
+      "name": "report_thresholds_missing",
+      "value": "SMART thresholds could not be read. Health is shown as unknown; attributes are still available."
+    },
+    {
+      "name": "report_hdd_life_note",
+      "value": "On mechanical drives the condition index is estimated from normalized SMART attributes; it is not a wear-level guarantee."
+    },
+    {
+      "name": "report_description",
+      "value": "Description"
+    },
+    {
+      "name": "life_condition",
+      "value": "Condition index"
+    },
+    {
+      "name": "hdd_tip",
+      "value": "Mechanical drive detected. For benchmarking use the Default profile; the condition index is estimated from SMART attributes."
+    },
+    {
+      "name": "hdd_tip_action",
+      "value": "Go to benchmark"
+    },
+    {
+      "name": "style_title",
+      "value": "Interface style"
+    },
+    {
+      "name": "style_classic",
+      "value": "Studio"
+    },
+    {
+      "name": "style_classic_desc",
+      "value": "Clean flat surfaces for everyday diagnostics"
+    },
+    {
+      "name": "style_crystal",
+      "value": "Aurora"
+    },
+    {
+      "name": "style_crystal_desc",
+      "value": "Bright glass with ice-blue accents"
+    },
+    {
+      "name": "style_nocturne",
+      "value": "Midnight"
+    },
+    {
+      "name": "style_nocturne_desc",
+      "value": "Dark instrument panel with phosphor accents"
+    },
+    {
+      "name": "style_note",
+      "value": "Studio, Aurora and Midnight change colors and shapes. Light/dark mode and accent still apply."
+    },
+    {
+      "name": "accent_classic_only",
+      "value": "Accent color is used by the Classic style."
+    },
+    {
+      "name": "report_test",
+      "value": "Test"
+    },
+    {
+      "name": "benchmark_root_hint",
+      "value": "The test file is created in the external drive root. The first Start asks you to confirm that folder once; later runs reuse it automatically and delete the test file afterwards."
+    },
+    {
+      "name": "benchmark_device",
+      "value": "Benchmark device"
+    },
+    {
+      "name": "benchmark_device_hint",
+      "value": "Choose an internal or external storage device from the list. The temporary test file is created there and removed when the test finishes."
+    },
+    {
+      "name": "benchmark_target_internal",
+      "value": "Internal storage (app files)"
+    },
+    {
+      "name": "benchmark_target_external",
+      "value": "External storage"
+    },
+    {
+      "name": "benchmark_external_warning",
+      "value": "External-drive results depend on the enclosure bridge, USB/interface speed, file system and cache policy, and are often lower than the drive vendor's headline numbers. Treat them as a relative reference."
+    },
+    {
+      "name": "brand_name",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "overview_devices_title",
+      "value": "My devices"
+    },
+    {
+      "name": "overview_empty_title",
+      "value": "No device read yet"
+    },
+    {
+      "name": "overview_empty_body",
+      "value": "Connect a USB drive, then use Read drive in the top bar. VeloDisk keeps every diagnostic on this device."
+    },
+    {
+      "name": "feature_health_title",
+      "value": "SMART health"
+    },
+    {
+      "name": "feature_health_desc",
+      "value": "Temperature, life, power-on time and the complete attribute table."
+    },
+    {
+      "name": "feature_performance_title",
+      "value": "Performance lab"
+    },
+    {
+      "name": "feature_performance_desc",
+      "value": "Sequential and 4K benchmarks on internal or external storage, with direct I/O when available."
+    },
+    {
+      "name": "feature_reports_title",
+      "value": "Local reports"
+    },
+    {
+      "name": "feature_reports_desc",
+      "value": "Export health or performance reports as TXT or PNG, right where you choose."
+    },
+    {
+      "name": "credits_thanks_title",
+      "value": "Thank you"
+    },
+    {
+      "name": "credits_thanks_body",
+      "value": "VeloDisk is an independent project built on the work of others. Special thanks to Li Chen and the DiskInfo app published on Huawei AppGallery, which provided the foundation and inspiration for this project. Thanks also to hiyohiyo and the CrystalDiskInfo / CrystalDiskMark communities, and to every open-source contributor whose work made this app possible. VeloDisk is not affiliated with or endorsed by these projects."
+    },
+    {
+      "name": "credit_diskinfo_app",
+      "value": "DiskInfo on Huawei AppGallery — Li Chen · com.52wfun.diskinfo"
+    },
+    {
+      "name": "accent_velo",
+      "value": "Velo"
+    },
+    {
+      "name": "benchmark_safety_notice_title",
+      "value": "External-drive benchmarks write and delete temporary files"
+    },
+    {
+      "name": "benchmark_safety_notice_body",
+      "value": "A benchmark creates, writes, and deletes a large temporary file on the selected external drive. If the disk is still writing or cached metadata has not reached the disk, the filesystem can be corrupted or data lost. VeloDisk checks observable write activity and volume state before starting, but cannot detect every app's use of the disk. Back up important data first; to read SMART afterward, safely eject all external drives first. During the writes and final cleanup, do not eject or unplug the drive. The system may refuse ejection while files are open, but VeloDisk cannot guarantee that it will block a system eject or a physical unplug. Wait until the result screen reports completion and no cleanup warning remains, then safely eject the drive. If the drive was forcibly removed, reconnect it before continuing."
+    },
+    {
+      "name": "benchmark_risk_title",
+      "value": "Run a write benchmark on the external drive?"
+    },
+    {
+      "name": "benchmark_risk_message",
+      "value": "VeloDisk will create, write, and delete a large temporary file on this drive. Confirm that no other file activity is running, important data is backed up, and this is not the only copy. SMART reading requires safely ejecting the disk groups selected for that read first. Do not eject or unplug the drive during the test or cleanup, and wait until the test finishes; VeloDisk cannot guarantee that it will block a system eject or a physical unplug."
+    },
+    {
+      "name": "benchmark_risk_confirm",
+      "value": "Continue with write test"
+    },
+    {
+      "name": "benchmark_error_disk_busy",
+      "value": "External drive activity or a volume-state change was detected, so the benchmark was not started. Wait for file operations to finish and try again."
+    },
+    {
+      "name": "scan_stage_checking",
+      "value": "Checking that the selected external disks are safely ejected…"
+    },
+    {
+      "name": "read_eject_required_title",
+      "value": "Safely eject the selected disk groups first"
+    },
+    {
+      "name": "read_eject_required_message",
+      "value": "VeloDisk claims only the selected USB model groups, and only after all volumes reported for those groups are unmounted. It does not force-unmount a mounted disk. Safely eject every volume in the selected groups, then return and tap Check again; unchecked groups can stay mounted. Identical models are handled as one group. If the state cannot be confirmed, the read stays canceled."
+    },
+    {
+      "name": "read_eject_required_confirm",
+      "value": "Check again"
+    },
+    {
+      "name": "benchmark_cleanup_pending_notice",
+      "value": "Temporary files are still being cleaned up. Do not eject or unplug the drive until cleanup finishes."
+    },
+    {
+      "name": "benchmark_phase_cleanup",
+      "value": "Cleaning up temporary files — do not eject or unplug…"
+    },
+    {
+      "name": "read_scope_title",
+      "value": "Choose disks to read"
+    },
+    {
+      "name": "read_scope_intro",
+      "value": "Choose the USB model groups to read first, then safely eject those groups. Only checked groups are claimed; unchecked groups stay mounted and are not scanned."
+    },
+    {
+      "name": "read_scope_empty",
+      "value": "No selectable external USB disk groups were found. Confirm that the disks are connected and visible as mounted external storage. If you just safely ejected them, reconnect them so the system reports them again before choosing the read scope."
+    },
+    {
+      "name": "read_scope_status_ready",
+      "value": "All volumes unmounted — ready to read"
+    },
+    {
+      "name": "read_scope_status_eject",
+      "value": "Still mounted — safely eject this group after continuing"
+    },
+    {
+      "name": "read_scope_same_model_note",
+      "value": "Disks with the same USB vendor and product ID are one group, including identical models and multi-LUN enclosures. Every volume in a checked group must be unmounted first; if the state cannot be confirmed, the read is canceled."
+    },
+    {
+      "name": "read_scope_next",
+      "value": "Next"
+    },
+    {
+      "name": "read_scope_check_failed",
+      "value": "Could not verify the selected disk groups. Check USB and storage services, then try again."
+    },
+    {
+      "name": "diag_usb_scope",
+      "value": "USB / external storage"
+    }
+  ]
+}

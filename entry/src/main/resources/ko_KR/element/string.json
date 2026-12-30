@@ -1,0 +1,1236 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "VeloDisk — 저장 장치 상태 및 성능 랩"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "home",
+      "value": "개요"
+    },
+    {
+      "name": "home_intro",
+      "value": "VeloDisk는 USB-NVMe 및 USB-SATA 드라이브의 SMART 상태를 읽고, 속성을 확인하며, 내장 또는 외장 저장 장치 성능을 측정하고 로컬 보고서를 내보냅니다."
+    },
+    {
+      "name": "home_steps_title",
+      "value": "사용 방법"
+    },
+    {
+      "name": "home_step_connect_title",
+      "value": "드라이브 연결"
+    },
+    {
+      "name": "home_step_connect_desc",
+      "value": "외장 드라이브나 외장 케이스를 USB에 연결하고 시스템 안내가 나오면 접근을 허용하세요."
+    },
+    {
+      "name": "home_step_read_title",
+      "value": "자동 읽기"
+    },
+    {
+      "name": "home_step_read_desc",
+      "value": "상단의 '드라이브 읽기'를 누른 뒤 읽을 USB 모델 그룹을 선택하세요. 먼저 시스템 파일 관리자에서 선택한 그룹의 모든 볼륨을 안전하게 제거하세요. 체크하지 않은 그룹은 마운트된 상태로 둘 수 있습니다. 선택한 그룹의 볼륨이 모두 마운트 해제된 것으로 보고된 후에만 VeloDisk가 해당 그룹을 인수합니다. 확인 후 '읽기 종료'를 눌러 인터페이스를 반환하고, 선택한 드라이브가 자동으로 나타나지 않으면 다시 연결하세요."
+    },
+    {
+      "name": "home_step_view_title",
+      "value": "상태 확인"
+    },
+    {
+      "name": "home_step_view_desc",
+      "value": "디스크 페이지에서 모든 지표를 확인하세요. 읽기에 실패하면 진단에서 문제를 확인할 수 있습니다."
+    },
+    {
+      "name": "home_cta",
+      "value": "디스크 보기"
+    },
+    {
+      "name": "home_local_note",
+      "value": "모든 데이터는 기기에서만 읽으며 네트워크로 전송되지 않습니다"
+    },
+    {
+      "name": "disks",
+      "value": "장치"
+    },
+    {
+      "name": "refresh",
+      "value": "새로고침"
+    },
+    {
+      "name": "more",
+      "value": "더보기"
+    },
+    {
+      "name": "settings",
+      "value": "설정"
+    },
+    {
+      "name": "about",
+      "value": "정보"
+    },
+    {
+      "name": "diagnostics",
+      "value": "진단"
+    },
+    {
+      "name": "last_scan",
+      "value": "마지막 스캔"
+    },
+    {
+      "name": "scanning",
+      "value": "스캔 중…"
+    },
+    {
+      "name": "no_disk",
+      "value": "외장 디스크가 감지되지 않았습니다"
+    },
+    {
+      "name": "status_good",
+      "value": "양호"
+    },
+    {
+      "name": "status_caution",
+      "value": "주의"
+    },
+    {
+      "name": "status_bad",
+      "value": "불량"
+    },
+    {
+      "name": "status_unknown",
+      "value": "알 수 없음"
+    },
+    {
+      "name": "health",
+      "value": "상태"
+    },
+    {
+      "name": "temperature",
+      "value": "온도"
+    },
+    {
+      "name": "life",
+      "value": "남은 수명"
+    },
+    {
+      "name": "life_estimated",
+      "value": "추정"
+    },
+    {
+      "name": "power_on_hours",
+      "value": "사용 시간"
+    },
+    {
+      "name": "power_on_count",
+      "value": "사용 횟수"
+    },
+    {
+      "name": "capacity",
+      "value": "용량"
+    },
+    {
+      "name": "info_title",
+      "value": "기기 정보"
+    },
+    {
+      "name": "info_model",
+      "value": "모델"
+    },
+    {
+      "name": "info_serial",
+      "value": "시리얼 번호"
+    },
+    {
+      "name": "info_firmware",
+      "value": "펌웨어"
+    },
+    {
+      "name": "info_interface",
+      "value": "인터페이스"
+    },
+    {
+      "name": "info_transfer",
+      "value": "전송 모드"
+    },
+    {
+      "name": "info_form_factor",
+      "value": "폼 팩터"
+    },
+    {
+      "name": "info_rotation",
+      "value": "회전 속도"
+    },
+    {
+      "name": "info_features",
+      "value": "기능"
+    },
+    {
+      "name": "info_bus",
+      "value": "버스"
+    },
+    {
+      "name": "smart_title",
+      "value": "SMART 속성"
+    },
+    {
+      "name": "col_id",
+      "value": "ID"
+    },
+    {
+      "name": "col_name",
+      "value": "속성 이름"
+    },
+    {
+      "name": "col_current",
+      "value": "현재 값"
+    },
+    {
+      "name": "col_worst",
+      "value": "최악 값"
+    },
+    {
+      "name": "col_threshold",
+      "value": "임계값"
+    },
+    {
+      "name": "col_raw",
+      "value": "원시 값"
+    },
+    {
+      "name": "smart_unavailable",
+      "value": "이 기기에서는 SMART 데이터를 읽을 수 없습니다."
+    },
+    {
+      "name": "degraded_hint",
+      "value": "USB 하드 디스크 또는 SSD 외장 케이스를 연결하세요. 내장 디스크는 스캔하지 않습니다."
+    },
+    {
+      "name": "chart_title",
+      "value": "온도 기록"
+    },
+    {
+      "name": "chart_min",
+      "value": "최저"
+    },
+    {
+      "name": "chart_max",
+      "value": "최고"
+    },
+    {
+      "name": "bus_ata",
+      "value": "ATA"
+    },
+    {
+      "name": "bus_nvme",
+      "value": "NVMe"
+    },
+    {
+      "name": "bus_usb",
+      "value": "USB"
+    },
+    {
+      "name": "bus_unknown",
+      "value": "알 수 없음"
+    },
+    {
+      "name": "rotation_ssd",
+      "value": "SSD"
+    },
+    {
+      "name": "rotation_hdd",
+      "value": "HDD"
+    },
+    {
+      "name": "rotation_unreported",
+      "value": "회전 속도 미보고"
+    },
+    {
+      "name": "rotation_estimated",
+      "value": "모델로 추정"
+    },
+    {
+      "name": "unit_rpm",
+      "value": "rpm"
+    },
+    {
+      "name": "unit_hours",
+      "value": "시간"
+    },
+    {
+      "name": "unit_minutes",
+      "value": "분"
+    },
+    {
+      "name": "power_on_under_minute",
+      "value": "1분 미만"
+    },
+    {
+      "name": "unit_times",
+      "value": "회"
+    },
+    {
+      "name": "value_na",
+      "value": "---"
+    },
+    {
+      "name": "warnings",
+      "value": "경고"
+    },
+    {
+      "name": "settings_refresh",
+      "value": "새로고침 간격"
+    },
+    {
+      "name": "settings_unit",
+      "value": "온도 단위"
+    },
+    {
+      "name": "settings_unit_c",
+      "value": "섭씨 (°C)"
+    },
+    {
+      "name": "settings_unit_f",
+      "value": "화씨 (°F)"
+    },
+    {
+      "name": "settings_alarm",
+      "value": "온도 경고 값"
+    },
+    {
+      "name": "settings_raw",
+      "value": "원시 값 표시"
+    },
+    {
+      "name": "settings_raw_dec",
+      "value": "10진수"
+    },
+    {
+      "name": "settings_raw_hex",
+      "value": "16진수"
+    },
+    {
+      "name": "settings_hide_serial",
+      "value": "시리얼 번호 숨기기"
+    },
+    {
+      "name": "settings_thresholds",
+      "value": "디스크 상태 임계값"
+    },
+    {
+      "name": "settings_threshold_05",
+      "value": "재할당 섹터 (05)"
+    },
+    {
+      "name": "settings_threshold_c5",
+      "value": "보류 중인 섹터 (C5)"
+    },
+    {
+      "name": "settings_threshold_c6",
+      "value": "수정 불가 섹터 (C6)"
+    },
+    {
+      "name": "settings_threshold_ff",
+      "value": "수명 주의 수준"
+    },
+    {
+      "name": "settings_language",
+      "value": "언어"
+    },
+    {
+      "name": "language_auto",
+      "value": "시스템 설정 따르기"
+    },
+    {
+      "name": "language_zh",
+      "value": "简体中文"
+    },
+    {
+      "name": "language_en",
+      "value": "English"
+    },
+    {
+      "name": "about_version",
+      "value": "버전"
+    },
+    {
+      "name": "about_developer",
+      "value": "개발자"
+    },
+    {
+      "name": "about_developer_name",
+      "value": "damncabbage"
+    },
+    {
+      "name": "about_bundle",
+      "value": "애플리케이션 ID"
+    },
+    {
+      "name": "about_website",
+      "value": "업스트림 웹사이트"
+    },
+    {
+      "name": "about_email",
+      "value": "연락처 이메일"
+    },
+    {
+      "name": "about_email_copied",
+      "value": "이메일이 복사되었습니다"
+    },
+    {
+      "name": "about_website_copied",
+      "value": "웹사이트가 복사되었습니다"
+    },
+    {
+      "name": "about_license",
+      "value": "오픈 소스 및 감사"
+    },
+    {
+      "name": "diag_title",
+      "value": "진단"
+    },
+    {
+      "name": "diag_channels",
+      "value": "USB 채널 메시지"
+    },
+    {
+      "name": "app_tagline",
+      "value": "저장 장치 상태와 성능"
+    },
+    {
+      "name": "settings_core",
+      "value": "핵심 설정"
+    },
+    {
+      "name": "settings_display",
+      "value": "표시"
+    },
+    {
+      "name": "settings_group_general",
+      "value": "일반"
+    },
+    {
+      "name": "settings_group_detection",
+      "value": "감지"
+    },
+    {
+      "name": "settings_appearance",
+      "value": "모양"
+    },
+    {
+      "name": "settings_theme_mode",
+      "value": "테마"
+    },
+    {
+      "name": "settings_accent",
+      "value": "버튼 색상"
+    },
+    {
+      "name": "settings_theme_auto",
+      "value": "시스템 설정 따르기"
+    },
+    {
+      "name": "settings_light",
+      "value": "라이트"
+    },
+    {
+      "name": "settings_dark",
+      "value": "다크"
+    },
+    {
+      "name": "accent_blue",
+      "value": "파란색"
+    },
+    {
+      "name": "accent_red",
+      "value": "빨간색"
+    },
+    {
+      "name": "accent_purple",
+      "value": "보라색"
+    },
+    {
+      "name": "accent_teal",
+      "value": "청록색"
+    },
+    {
+      "name": "language_zh_hant",
+      "value": "繁體中文"
+    },
+    {
+      "name": "language_ja",
+      "value": "日本語"
+    },
+    {
+      "name": "language_ko",
+      "value": "한국어"
+    },
+    {
+      "name": "language_ru",
+      "value": "Русский"
+    },
+    {
+      "name": "licenses_list_title",
+      "value": "크레딧"
+    },
+    {
+      "name": "licenses_section_projects",
+      "value": "프로젝트 이름 및 저장소"
+    },
+    {
+      "name": "licenses_section_third",
+      "value": "타사 구성 요소 및 라이선스"
+    },
+    {
+      "name": "licenses_section_third_sub",
+      "value": "이 앱에 포함된 구성 요소와 라이선스 전문"
+    },
+    {
+      "name": "licenses_this_project",
+      "value": "이 앱 · 오픈 소스 저장소"
+    },
+    {
+      "name": "licenses_upstream_project",
+      "value": "감사하는 오픈 소스 프로젝트"
+    },
+    {
+      "name": "licenses_components",
+      "value": "구성 요소"
+    },
+    {
+      "name": "licenses_copyright",
+      "value": "저작권 고지"
+    },
+    {
+      "name": "licenses_full_text",
+      "value": "라이선스 전문"
+    },
+    {
+      "name": "licenses_note_label",
+      "value": "안내"
+    },
+    {
+      "name": "licenses_note_body",
+      "value": "VeloDisk는 독립 프로젝트입니다. CrystalDiskInfo와 CrystalDiskMark는 hiyohiyo의 오픈 소스 프로젝트이며 MIT 라이선스 전문이 이 앱과 함께 제공됩니다. Huawei AppGallery에 출시된 DiskInfo 앱과 Li Chen의 DiskInfo 오픈 소스 프로젝트가 이 앱의 기반과 영감을 제공했습니다. 모든 상표와 저작권은 각 권리자에게 있습니다."
+    },
+    {
+      "name": "licenses_view_upstream",
+      "value": "업스트림 라이선스 전문 보기"
+    },
+    {
+      "name": "licenses_view_project",
+      "value": "이 프로젝트의 라이선스 전문 보기"
+    },
+    {
+      "name": "licenses_project_sub",
+      "value": "이 프로젝트에 적용되는 MIT 라이선스"
+    },
+    {
+      "name": "licenses_view_supplement",
+      "value": "보충 고지 전문 보기"
+    },
+    {
+      "name": "licenses_supplement_title",
+      "value": "타사 보충 고지"
+    },
+    {
+      "name": "licenses_supplement_sub",
+      "value": "이 앱에 포함된 구성 요소 및 리소스"
+    },
+    {
+      "name": "licenses_upstream_sub",
+      "value": "업스트림 프로젝트에 포함된 라이선스 파일"
+    },
+    {
+      "name": "a11y_licenses_back",
+      "value": "라이선스로 돌아가기"
+    },
+    {
+      "name": "toast_link_copied",
+      "value": "링크가 클립보드에 복사되었습니다"
+    },
+    {
+      "name": "toast_license_read_failed",
+      "value": "라이선스 파일을 읽지 못했습니다"
+    },
+    {
+      "name": "crystaldiskinfo_components",
+      "value": "CrystalDiskInfo(SMART 해석 엔진, 이식됨)"
+    },
+    {
+      "name": "licenses_section_mit_sub",
+      "value": "CrystalDiskInfo 및 CrystalDiskMark 라이선스"
+    },
+    {
+      "name": "smart_nvme_hint",
+      "value": "NVMe SMART에는 ATA 정규화 값이나 임계값이 없어 원시 값을 표시합니다."
+    },
+    {
+      "name": "settings_auto_refresh",
+      "value": "자동 새로 고침"
+    },
+    {
+      "name": "settings_auto_refresh_desc",
+      "value": "기존 자동 새로 고침 옵션입니다. SMART를 읽기 전에 선택한 USB 모델 그룹을 모두 안전하게 제거해야 합니다. 마운트 상태를 유지해야 하는 드라이브에는 자동 읽기를 켜지 마세요."
+    },
+    {
+      "name": "manual_scan_title",
+      "value": "드라이브를 아직 읽지 않았습니다"
+    },
+    {
+      "name": "manual_scan_hint",
+      "value": "상단의 '드라이브 읽기'를 누르고 읽을 USB 모델 그룹을 선택하세요. 읽기 전에 선택한 그룹의 모든 볼륨을 안전하게 제거하세요. 체크하지 않은 그룹은 마운트된 상태로 둘 수 있습니다. 선택한 그룹이 마운트 해제된 것으로 보고된 후에만 앱이 해당 그룹을 인수하며, '읽기 종료'를 누르면 인터페이스를 반환합니다."
+    },
+    {
+      "name": "smart_usb_warning",
+      "value": "SMART를 읽기 전에 선택한 USB 모델 그룹을 모두 안전하게 제거하세요. VeloDisk는 마운트된 볼륨을 강제 마운트 해제하지 않으며, 체크하지 않은 그룹은 건드리지 않습니다. 읽기가 끝난 뒤 선택한 드라이브가 다시 나타나지 않으면 다시 연결하세요."
+    },
+    {
+      "name": "read_warning_title",
+      "value": "외장 드라이브 SMART 읽기"
+    },
+    {
+      "name": "read_warning_intro",
+      "value": "선택한 USB 디스크 그룹이 안전하게 제거되었습니다. 읽기 전에 다음 사항을 확인하세요."
+    },
+    {
+      "name": "read_warning_reason_title",
+      "value": "선택한 그룹을 먼저 제거해야 하는 이유"
+    },
+    {
+      "name": "read_warning_reason_body",
+      "value": "현재 HarmonyOS에는 볼륨이 마운트된 상태에서 SMART 데이터를 읽는 공개 인터페이스가 없으며, VeloDisk는 마운트된 볼륨을 강제 마운트 해제하지 않습니다. 앱은 선택한 USB 모델 그룹만 인수하며, 해당 그룹에서 보고된 모든 볼륨이 마운트 해제된 경우에만 인수합니다."
+    },
+    {
+      "name": "read_warning_reason_emphasis",
+      "value": "이는 현재 시스템의 인터페이스 제한이며 소프트웨어 오류가 아닙니다."
+    },
+    {
+      "name": "read_warning_point1_title",
+      "value": "선택한 그룹을 먼저 안전하게 제거하세요"
+    },
+    {
+      "name": "read_warning_point1_body",
+      "value": "선택한 그룹에 마운트되었거나 확인 중이거나 제거 중인 볼륨이 있으면 읽기가 취소됩니다. 해당 그룹의 모든 볼륨을 안전하게 제거하세요. 체크하지 않은 그룹은 마운트된 상태로 둘 수 있습니다. 동일 모델 여러 대와 다중 LUN 인클로저는 하나의 그룹으로 처리됩니다."
+    },
+    {
+      "name": "read_warning_point2_title",
+      "value": "선택한 USB 그룹만 인수합니다"
+    },
+    {
+      "name": "read_warning_point2_body",
+      "value": "선택한 볼륨이 이미 안전하게 제거되었으므로 해당 USB 인터페이스를 인수해도 파일 시스템 쓰기가 중단되지 않습니다. 체크하지 않은 그룹은 시스템에 남아 있습니다. 읽기가 끝나면 인터페이스를 반환합니다."
+    },
+    {
+      "name": "read_warning_point3_title",
+      "value": "읽기가 끝나면 선택한 드라이브를 다시 연결하세요"
+    },
+    {
+      "name": "read_warning_point3_body",
+      "value": "앱이 인터페이스를 점유하는 동안 선택한 드라이브는 파일 관리자에 표시되지 않습니다. '읽기 종료'를 눌러 인터페이스를 반환하고, 선택한 드라이브가 자동으로 나타나지 않으면 다시 연결하세요. 읽는 동안 플러그를 뽑지 마세요. 체크하지 않은 드라이브는 마운트된 상태로 유지됩니다."
+    },
+    {
+      "name": "read_warning_note_title",
+      "value": "시스템 제거 알림 안내"
+    },
+    {
+      "name": "read_warning_note_body",
+      "value": "선택한 볼륨이 먼저 안전하게 제거되었으므로 VeloDisk는 사용 중인 파일 시스템을 중단하지 않습니다. 시스템에 USB 장치 제거 알림이 표시될 수 있습니다. 선택한 드라이브를 다시 사용하려면 읽기를 종료해 인터페이스를 반환하세요. 자동으로 마운트될지는 시스템이 결정하므로 나타나지 않으면 다시 연결하세요."
+    },
+    {
+      "name": "read_warning_cancel",
+      "value": "취소"
+    },
+    {
+      "name": "read_warning_confirm",
+      "value": "읽기"
+    },
+    {
+      "name": "stop_reading",
+      "value": "읽기 중지"
+    },
+    {
+      "name": "stopping_reading",
+      "value": "중지 중…"
+    },
+    {
+      "name": "scan_stage_permission",
+      "value": "USB 접근 권한을 기다리는 중…"
+    },
+    {
+      "name": "scan_stage_starting",
+      "value": "읽기 스레드를 시작하는 중…"
+    },
+    {
+      "name": "scan_stage_reading",
+      "value": "드라이브 정보를 읽는 중…"
+    },
+    {
+      "name": "scan_stage_slow",
+      "value": "읽기가 지연되고 있습니다. 중지 후 다시 시도할 수 있습니다."
+    },
+    {
+      "name": "scan_stage_noresponse",
+      "value": "읽기 스레드가 응답하지 않습니다. '드라이브 읽기'를 눌러 다시 시도하고, 반복되면 '진단'을 확인하세요."
+    },
+    {
+      "name": "scan_permission_timeout",
+      "value": "USB 권한 대기 시간이 초과되었습니다. 시스템 권한 대화 상자가 나타나지 않으면 드라이브를 다시 연결하거나 기기를 재시작한 후 다시 시도하세요."
+    },
+    {
+      "name": "end_reading",
+      "value": "읽기 종료"
+    },
+    {
+      "name": "ending_reading",
+      "value": "종료 중…"
+    },
+    {
+      "name": "scan_stage_retry",
+      "value": "첫 번째 읽기에 실패했습니다. 다시 연결하여 재시도하는 중…"
+    },
+    {
+      "name": "session_hold_message",
+      "value": "읽기가 완료되었지만 앱이 아직 USB 인터페이스를 점유하고 있습니다. 확인을 마친 후 '읽기 종료'를 눌러 인터페이스를 반환하세요. 드라이브를 자동으로 다시 마운트할지는 시스템이 결정하며, 다시 나타나지 않으면 드라이브를 다시 연결하세요."
+    },
+    {
+      "name": "session_ended",
+      "value": "읽기가 끝나 USB 인터페이스를 반환했습니다. 드라이브가 자동으로 나타나지 않으면 다시 연결하세요."
+    },
+    {
+      "name": "session_remount_failed",
+      "value": "USB 인터페이스는 반환했지만 드라이브가 아직 다시 나타나지 않았습니다. 잠시 후 파일 관리자를 새로 고쳐 확인하고, 그래도 보이지 않으면 드라이브를 다시 연결하세요."
+    },
+    {
+      "name": "read_drive",
+      "value": "드라이브 읽기"
+    },
+    {
+      "name": "benchmark_title",
+      "value": "성능 테스트"
+    },
+    {
+      "name": "benchmark_entry",
+      "value": "성능"
+    },
+    {
+      "name": "benchmark_target",
+      "value": "테스트 폴더"
+    },
+    {
+      "name": "benchmark_choose_folder",
+      "value": "폴더 선택"
+    },
+    {
+      "name": "benchmark_change_folder",
+      "value": "폴더 변경"
+    },
+    {
+      "name": "benchmark_no_folder",
+      "value": "선택한 폴더 없음"
+    },
+    {
+      "name": "benchmark_target_hint",
+      "value": "내장 저장소 또는 외장 드라이브에서 쓰기 가능한 폴더를 선택하세요. 테스트 크기와 같은 임시 파일이 이 폴더에 생성됩니다."
+    },
+    {
+      "name": "benchmark_settings",
+      "value": "테스트 설정"
+    },
+    {
+      "name": "benchmark_profile",
+      "value": "테스트 프로필"
+    },
+    {
+      "name": "benchmark_size",
+      "value": "테스트 크기"
+    },
+    {
+      "name": "benchmark_count",
+      "value": "테스트 횟수"
+    },
+    {
+      "name": "benchmark_start",
+      "value": "벤치마크 시작"
+    },
+    {
+      "name": "benchmark_starting",
+      "value": "시작하는 중…"
+    },
+    {
+      "name": "benchmark_stop",
+      "value": "벤치마크 중지"
+    },
+    {
+      "name": "benchmark_stopping",
+      "value": "중지하는 중…"
+    },
+    {
+      "name": "benchmark_note_title",
+      "value": "시작하기 전에"
+    },
+    {
+      "name": "benchmark_note_body",
+      "value": "각 항목은 점수에 포함되지 않는 준비 실행 후 설정된 횟수만큼 정식 테스트를 실행합니다. 한 번 실행은 5초이며 테스트 사이는 5초입니다. 모든 읽기 테스트 후에 쓰기 테스트를 실행하고 정식 테스트의 최고 성능을 표시합니다. 데이터는 임의 바이트로 채우며, 임시 파일은 벤치마크가 끝나면 선택한 디렉터리에서 삭제됩니다. 직접 삭제할 수 없으면 휴지통으로 이동합니다. 벤치마크 중에는 앱을 포그라운드에 유지하세요."
+    },
+    {
+      "name": "benchmark_phase_idle",
+      "value": "준비됨"
+    },
+    {
+      "name": "benchmark_phase_fill",
+      "value": "테스트 파일을 준비하는 중…"
+    },
+    {
+      "name": "benchmark_phase_flush",
+      "value": "테스트 데이터를 플러시하는 중…"
+    },
+    {
+      "name": "benchmark_phase_warmup",
+      "value": "예열(점수 미포함)"
+    },
+    {
+      "name": "benchmark_phase_run",
+      "value": "측정 중…"
+    },
+    {
+      "name": "benchmark_phase_interval",
+      "value": "테스트 간격 대기 중…"
+    },
+    {
+      "name": "benchmark_phase_done",
+      "value": "벤치마크 완료"
+    },
+    {
+      "name": "benchmark_phase_cancelled",
+      "value": "벤치마크 중지됨"
+    },
+    {
+      "name": "benchmark_phase_error",
+      "value": "벤치마크 실패"
+    },
+    {
+      "name": "benchmark_round",
+      "value": "회차"
+    },
+    {
+      "name": "benchmark_warmup_note",
+      "value": "이번 실행은 점수에 포함되지 않습니다"
+    },
+    {
+      "name": "benchmark_completed_tests",
+      "value": "테스트"
+    },
+    {
+      "name": "benchmark_direction_read",
+      "value": "읽기"
+    },
+    {
+      "name": "benchmark_direction_write",
+      "value": "쓰기"
+    },
+    {
+      "name": "benchmark_results",
+      "value": "결과"
+    },
+    {
+      "name": "benchmark_no_results",
+      "value": "아직 결과가 없습니다. 폴더를 선택하고 벤치마크를 시작하세요."
+    },
+    {
+      "name": "benchmark_no_value",
+      "value": "결과 없음"
+    },
+    {
+      "name": "benchmark_random",
+      "value": "랜덤"
+    },
+    {
+      "name": "benchmark_sequential",
+      "value": "순차"
+    },
+    {
+      "name": "benchmark_latency",
+      "value": "지연 시간"
+    },
+    {
+      "name": "benchmark_attribution",
+      "value": "벤치마크 방식은 CrystalDiskMark(MIT License, © hiyohiyo)에서 영감을 받았습니다. 자세한 내용은 오픈 소스 및 감사에서 확인하세요."
+    },
+    {
+      "name": "benchmark_cache_warning",
+      "value": "이번 실행에서는 캐시를 우회하는 직접 I/O를 활성화하지 못했습니다. 처리량, 특히 4K 랜덤 결과가 실제 성능보다 크게 높게 나올 수 있습니다."
+    },
+    {
+      "name": "benchmark_worker_warning",
+      "value": "시스템이 I/O 동시성을 제한했습니다. 일부 결과는 요청보다 적은 작업자로 실행되었습니다(실제 / 요청):"
+    },
+    {
+      "name": "benchmark_cleanup_warning",
+      "value": "임시 벤치마크 파일을 삭제하지 못했습니다. 직접 삭제하세요:"
+    },
+    {
+      "name": "benchmark_error_busy",
+      "value": "이미 벤치마크가 실행 중입니다."
+    },
+    {
+      "name": "benchmark_error_no_folder",
+      "value": "먼저 폴더를 선택하세요."
+    },
+    {
+      "name": "benchmark_error_space",
+      "value": "테스트 파일과 안전 여유분을 확보할 충분한 공간이 없습니다."
+    },
+    {
+      "name": "benchmark_error_open",
+      "value": "임시 테스트 파일을 만들 수 없습니다:"
+    },
+    {
+      "name": "benchmark_error_start",
+      "value": "벤치마크를 시작할 수 없습니다:"
+    },
+    {
+      "name": "benchmark_error_native",
+      "value": "네이티브 벤치마크 모듈이 없습니다. 빌드를 정리한 뒤 앱을 다시 빌드하세요."
+    },
+    {
+      "name": "benchmark_leave_block",
+      "value": "이 페이지를 떠나기 전에 벤치마크를 중지하세요."
+    },
+    {
+      "name": "benchmark_smart_block",
+      "value": "드라이브를 읽기 전에 벤치마크를 끝내세요."
+    },
+    {
+      "name": "benchmark_session_block",
+      "value": "벤치마크를 시작하기 전에 기본 페이지에서 SMART 읽기 세션을 종료하세요."
+    },
+    {
+      "name": "crystaldiskmark_components",
+      "value": "CrystalDiskMark(벤치마크 항목 및 테스트 방식 참고)"
+    },
+    {
+      "name": "licenses_view_cdm",
+      "value": "CrystalDiskMark 라이선스 전문 보기"
+    },
+    {
+      "name": "licenses_cdm_sub",
+      "value": "벤치마크 참고용 CrystalDiskMark의 MIT 라이선스"
+    },
+    {
+      "name": "benchmark_results_hint",
+      "value": "MB/s는 정식 측정 중 최고 처리량, 지연 시간은 최저 평균 지연 시간입니다."
+    },
+    {
+      "name": "benchmark_trash_notice",
+      "value": "직접 삭제가 허용되지 않아 일부 테스트 파일을 휴지통으로 옮겼습니다. 공간을 확보하려면 휴지통을 비우세요."
+    },
+    {
+      "name": "export",
+      "value": "내보내기"
+    },
+    {
+      "name": "export_report",
+      "value": "보고서 내보내기"
+    },
+    {
+      "name": "export_health_report",
+      "value": "상태 보고서 내보내기"
+    },
+    {
+      "name": "export_benchmark_report",
+      "value": "벤치마크 보고서 내보내기"
+    },
+    {
+      "name": "export_note",
+      "value": "형식을 선택한 다음 저장 위치를 선택하세요. 보고서는 일련번호 표시 및 단위 설정을 따릅니다."
+    },
+    {
+      "name": "export_txt",
+      "value": "TXT"
+    },
+    {
+      "name": "export_txt_desc",
+      "value": "일반 텍스트\n작고 편집·공유하기 쉬움"
+    },
+    {
+      "name": "export_png",
+      "value": "PNG"
+    },
+    {
+      "name": "export_png_desc",
+      "value": "이미지\n레이아웃 고정, 바로 공유"
+    },
+    {
+      "name": "export_cancel",
+      "value": "취소"
+    },
+    {
+      "name": "export_save",
+      "value": "파일 저장"
+    },
+    {
+      "name": "export_generating",
+      "value": "생성 중…"
+    },
+    {
+      "name": "export_saved",
+      "value": "저장됨"
+    },
+    {
+      "name": "export_failed",
+      "value": "내보내기 실패"
+    },
+    {
+      "name": "report_health_title",
+      "value": "상태 보고서"
+    },
+    {
+      "name": "report_benchmark_title",
+      "value": "벤치마크 보고서"
+    },
+    {
+      "name": "report_generated",
+      "value": "생성 시간"
+    },
+    {
+      "name": "report_footer",
+      "value": "VeloDisk가 이 기기에서 로컬로 생성했습니다. 데이터는 기기를 벗어나지 않았습니다."
+    },
+    {
+      "name": "report_thresholds_missing",
+      "value": "SMART 임계값을 읽지 못했습니다. 상태는 알 수 없음으로 표시되며 속성은 계속 볼 수 있습니다."
+    },
+    {
+      "name": "report_hdd_life_note",
+      "value": "기계식 드라이브의 상태 지수는 정규화된 SMART 속성에서 추정한 값이며 마모 수명을 보장하지 않습니다."
+    },
+    {
+      "name": "report_description",
+      "value": "설명"
+    },
+    {
+      "name": "life_condition",
+      "value": "상태 지수"
+    },
+    {
+      "name": "hdd_tip",
+      "value": "기계식 드라이브가 감지되었습니다. 벤치마크에는 Default 프로필을 권장합니다. 상태 지수는 SMART 속성에서 추정됩니다."
+    },
+    {
+      "name": "hdd_tip_action",
+      "value": "벤치마크로 이동"
+    },
+    {
+      "name": "style_title",
+      "value": "인터페이스 스타일"
+    },
+    {
+      "name": "style_classic",
+      "value": "Studio"
+    },
+    {
+      "name": "style_classic_desc",
+      "value": "일상 진단을 위한 깔끔한 플랫 디자인"
+    },
+    {
+      "name": "style_crystal",
+      "value": "Aurora"
+    },
+    {
+      "name": "style_crystal_desc",
+      "value": "밝은 유리와 아이스 블루 포인트"
+    },
+    {
+      "name": "style_nocturne",
+      "value": "Midnight"
+    },
+    {
+      "name": "style_nocturne_desc",
+      "value": "어두운 계측기 패널과 형광 초록 포인트"
+    },
+    {
+      "name": "style_note",
+      "value": "Studio, Aurora, Midnight은 색상과 형태를 바꿉니다. 라이트/다크 모드와 강조 색도 적용됩니다."
+    },
+    {
+      "name": "accent_classic_only",
+      "value": "강조 색은 Classic 스타일에서만 사용됩니다."
+    },
+    {
+      "name": "report_test",
+      "value": "테스트 항목"
+    },
+    {
+      "name": "benchmark_root_hint",
+      "value": "테스트 파일은 외장 드라이브 루트에 생성됩니다. 처음 시작할 때 시스템 화면에서 폴더를 한 번만 확인하면 이후 자동으로 재사용하고 테스트 후 삭제합니다."
+    },
+    {
+      "name": "benchmark_device",
+      "value": "테스트 대상 장치"
+    },
+    {
+      "name": "benchmark_device_hint",
+      "value": "목록에서 내장 또는 외장 저장 장치를 선택하세요. 임시 테스트 파일은 선택한 장치에 생성되며 테스트가 끝나면 삭제됩니다."
+    },
+    {
+      "name": "benchmark_target_internal",
+      "value": "내장 저장소(앱 파일)"
+    },
+    {
+      "name": "benchmark_target_external",
+      "value": "외장 저장소"
+    },
+    {
+      "name": "benchmark_external_warning",
+      "value": "외장 드라이브 결과는 인클로저 브리지, USB/인터페이스 속도, 파일 시스템, 캐시 정책에 따라 달라지며 제조사 표기보다 낮은 경우가 많습니다. 상대적인 참고값으로만 사용하세요."
+    },
+    {
+      "name": "brand_name",
+      "value": "VeloDisk"
+    },
+    {
+      "name": "overview_devices_title",
+      "value": "내 장치"
+    },
+    {
+      "name": "overview_empty_title",
+      "value": "아직 읽은 장치가 없습니다"
+    },
+    {
+      "name": "overview_empty_body",
+      "value": "USB 드라이브를 연결한 뒤 상단의 드라이브 읽기를 사용하세요. VeloDisk의 모든 진단은 이 기기에서만 수행됩니다."
+    },
+    {
+      "name": "feature_health_title",
+      "value": "SMART 상태"
+    },
+    {
+      "name": "feature_health_desc",
+      "value": "온도, 수명, 사용 시간과 전체 속성 표."
+    },
+    {
+      "name": "feature_performance_title",
+      "value": "성능 랩"
+    },
+    {
+      "name": "feature_performance_desc",
+      "value": "내장 또는 외장 저장 장치에서 순차 및 4K 성능을 측정하며 가능한 경우 직접 I/O를 사용합니다."
+    },
+    {
+      "name": "feature_reports_title",
+      "value": "로컬 보고서"
+    },
+    {
+      "name": "feature_reports_desc",
+      "value": "상태 또는 성능 보고서를 TXT 또는 PNG로 원하는 위치에 내보냅니다."
+    },
+    {
+      "name": "credits_thanks_title",
+      "value": "감사합니다"
+    },
+    {
+      "name": "credits_thanks_body",
+      "value": "VeloDisk는 다른 사람들의 작업 위에 세워진 독립 프로젝트입니다. 이 프로젝트의 기반과 영감을 제공한 Li Chen과 Huawei AppGallery에 출시된 DiskInfo 앱에 특히 감사드립니다. hiyohiyo와 CrystalDiskInfo / CrystalDiskMark 커뮤니티, 그리고 이 앱을 가능하게 한 모든 오픈 소스 기여자에게도 감사드립니다. VeloDisk는 이 프로젝트들과 제휴하거나 공식 승인을 받지 않았습니다."
+    },
+    {
+      "name": "credit_diskinfo_app",
+      "value": "Huawei AppGallery DiskInfo — Li Chen · com.52wfun.diskinfo"
+    },
+    {
+      "name": "accent_velo",
+      "value": "Velo 바이올렛"
+    },
+    {
+      "name": "benchmark_safety_notice_title",
+      "value": "외장 드라이브 벤치마크는 임시 파일을 쓰고 삭제합니다"
+    },
+    {
+      "name": "benchmark_safety_notice_body",
+      "value": "벤치마크는 선택한 외장 드라이브에 큰 임시 파일을 만들고 쓰고 삭제합니다. 디스크에 아직 쓰기가 진행 중이거나 파일 시스템 캐시가 디스크에 기록되지 않았다면 파일 시스템이 손상되거나 데이터가 유실될 수 있습니다. VeloDisk는 시작 전에 관찰 가능한 쓰기 활동과 볼륨 상태를 확인하지만 모든 앱의 사용 여부를 감지할 수는 없습니다. 중요한 데이터를 먼저 백업하고, 벤치마크 후 SMART를 읽으려면 먼저 읽을 대상으로 선택한 외장 드라이브 그룹을 안전하게 제거하세요. 쓰기 테스트와 마지막 정리 중에는 시스템에서 드라이브를 제거하거나 플러그를 뽑지 마세요. 파일이 열려 있는 동안 시스템이 제거를 거부할 수 있지만, VeloDisk는 시스템 강제 제거나 물리적 분리를 막는다고 보장할 수 없습니다. 결과 화면에 완료가 표시되고 정리 경고가 남아 있지 않은지 확인한 뒤 안전하게 제거하세요. 강제로 분리했다면 다시 연결한 뒤 계속하세요."
+    },
+    {
+      "name": "benchmark_risk_title",
+      "value": "외장 드라이브에서 쓰기 벤치마크를 실행할까요?"
+    },
+    {
+      "name": "benchmark_risk_message",
+      "value": "VeloDisk는 이 드라이브에 큰 임시 파일을 만들고 쓰고 삭제합니다. 다른 파일 작업이 없고 중요한 데이터가 백업되었으며 이 드라이브가 유일한 사본이 아닌지 확인하세요. SMART를 읽기 전에 읽을 대상으로 선택한 외장 드라이브 그룹을 안전하게 제거해야 합니다. 테스트와 정리 중에는 드라이브를 제거하거나 플러그를 뽑지 말고 완료될 때까지 기다리세요. VeloDisk는 시스템 제거나 물리적 분리를 막는다고 보장할 수 없습니다."
+    },
+    {
+      "name": "benchmark_risk_confirm",
+      "value": "쓰기 벤치마크 계속"
+    },
+    {
+      "name": "benchmark_error_disk_busy",
+      "value": "외장 드라이브의 쓰기·삭제 또는 볼륨 상태 변화가 감지되어 벤치마크를 시작하지 않았습니다. 파일 작업이 끝난 뒤 다시 시도하세요."
+    },
+    {
+      "name": "scan_stage_checking",
+      "value": "선택한 외장 디스크가 안전하게 제거되었는지 확인하는 중…"
+    },
+    {
+      "name": "read_eject_required_title",
+      "value": "선택한 디스크 그룹을 먼저 안전하게 제거하세요"
+    },
+    {
+      "name": "read_eject_required_message",
+      "value": "VeloDisk는 선택한 USB 모델 그룹만 인수하며, 해당 그룹에서 보고된 모든 볼륨이 마운트 해제된 경우에만 인수합니다. 마운트된 디스크를 강제 마운트 해제하지 않습니다. 선택한 그룹의 모든 볼륨을 안전하게 제거한 뒤 돌아와 '다시 확인'을 누르세요. 체크하지 않은 그룹은 마운트된 상태로 둘 수 있습니다. 동일 모델은 하나의 그룹으로 처리됩니다. 상태를 확인할 수 없으면 읽기는 계속 취소됩니다."
+    },
+    {
+      "name": "read_eject_required_confirm",
+      "value": "다시 확인"
+    },
+    {
+      "name": "benchmark_cleanup_pending_notice",
+      "value": "임시 파일을 정리하는 중입니다. 정리가 끝날 때까지 드라이브를 제거하거나 플러그를 뽑지 마세요."
+    },
+    {
+      "name": "benchmark_phase_cleanup",
+      "value": "임시 파일을 정리하는 중입니다. 드라이브를 제거하거나 플러그를 뽑지 마세요…"
+    },
+    {
+      "name": "read_scope_title",
+      "value": "읽을 드라이브 선택"
+    },
+    {
+      "name": "read_scope_intro",
+      "value": "먼저 읽을 USB 모델 그룹을 선택한 뒤 선택한 그룹을 안전하게 제거하세요. 체크한 그룹만 인수하며, 체크하지 않은 그룹은 마운트된 상태로 유지되고 스캔하거나 인수하지 않습니다."
+    },
+    {
+      "name": "read_scope_empty",
+      "value": "선택할 수 있는 외장 USB 디스크 그룹이 없습니다. 디스크가 연결되어 시스템 파일 관리자에 마운트된 외장 저장 장치로 표시되는지 확인하세요. 방금 안전하게 제거했다면 다시 연결해 시스템이 인식하도록 한 뒤 읽기 범위를 선택하세요."
+    },
+    {
+      "name": "read_scope_status_ready",
+      "value": "모든 볼륨이 마운트 해제됨 — 읽기 가능"
+    },
+    {
+      "name": "read_scope_status_eject",
+      "value": "아직 마운트된 볼륨이 있음 — 계속한 뒤 먼저 안전하게 제거하세요"
+    },
+    {
+      "name": "read_scope_same_model_note",
+      "value": "동일한 USB 제조사/제품 ID의 디스크는 동일 모델 여러 대와 다중 LUN 인클로저를 포함해 하나의 그룹으로 처리됩니다. 체크한 그룹의 모든 볼륨을 먼저 마운트 해제해야 하며, 상태를 확인할 수 없으면 이번 읽기는 취소됩니다."
+    },
+    {
+      "name": "read_scope_next",
+      "value": "다음"
+    },
+    {
+      "name": "read_scope_check_failed",
+      "value": "선택한 디스크 그룹을 확인할 수 없습니다. USB 및 저장소 서비스를 확인한 뒤 다시 시도하세요."
+    },
+    {
+      "name": "diag_usb_scope",
+      "value": "USB / 외장 저장 장치"
+    }
+  ]
+}
