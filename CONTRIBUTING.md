@@ -6,7 +6,7 @@
 
 - HarmonyOS 应用开发工具与 API 26 SDK；
 - Node.js 24（仅运行离线测试）；
-- 本项目使用 ArkTS 与 C++ 编写，应用包名为 `com.damncabbage.velodisk`。
+- 本项目使用 ArkTS 与 C++ 编写，应用包名为 `com.damncabbage.velodisk`；当前发行目标仅支持 HarmonyOS `2in1`，手机与平板不在支持范围。
 
 构建前请在项目根目录创建本地 `build-profile.json5`，可参考 `build-profile.json5.sample` 填写自己的签名材料。**不要提交** `build-profile.json5`、`local.properties`、`signing/`、`.dev/` 或任何证书、密钥、Token、设备日志与个人路径。
 

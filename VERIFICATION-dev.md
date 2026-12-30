@@ -251,3 +251,11 @@
 - **公开前处理**：`.gitignore` 加入 `/log` 和全部测试生成文件；`VERIFICATION-dev.md`、`PHONE-TEST.md`、`DATA-SAFETY-INCIDENT.md` 中的手机内网地址、手机型号/系统小版本、电脑型号和故障卷标已移除或替换为环境描述；`CONTRIBUTING.md`、`SECURITY.md` 与 `.github/workflows/tests.yml` 已加入，后者在 Node.js 24 上运行五组离线测试。
 - **软件内登记**：`AboutPage.ets` 的 `APP_REPO_URL` 设置为公开仓库地址。关于页“开源与致谢 → 本应用 · 开源仓库”显示 `VeloDisk` 版权与仓库链接；点击链接通过 `ohos.want.action.viewData` 交给系统浏览器，若设备没有可用浏览器则回退为复制链接并提示。上游 DiskInfo、CrystalDiskInfo、CrystalDiskMark 的链接也统一改为浏览器打开。
 - **验证**：GitHub 推送与 Actions 结果见仓库页面；软件内新链接和功能卡居中仍需用户安装最终签名构建确认。应用版本保持 `0.9.0 / 1006002`。
+
+## 23. 设备支持范围收敛为仅 2in1（当前）
+
+- **用户要求**：不要继续声明手机、平板等未通过验收的设备形态，把功能范围收敛到实际支持的设备。
+- **Manifest**：`entry/src/main/module.json5` 的 `deviceTypes` 从 `["2in1", "tablet", "phone"]` 改为 `["2in1"]`；`entry/src/ohosTest/module.json5` 原本就是仅 `2in1`。`compatibleSdkVersion` / `targetSdkVersion` 仍为 `26.0.0`，包名和版本号不变。
+- **文档**：README 的设备支持范围改为“仅 2in1/PC，手机和平板不在支持范围”；`PHONE-TEST.md` 改名为历史试验记录并明确不代表当前功能；`CONTRIBUTING.md` 同步说明发行目标。现有移动端响应式代码仅作为历史实现保留，不再通过 manifest 分发或宣称支持。
+- **打包验证**：ArkTS、arm64 原生与 PackageHap 通过（仅 SignHap 受本环境签名材料限制）；五组离线测试通过。最终 HAP 的 `pack.info` 中模块与 package 的 `deviceType` 均为 `["2in1"]`，版本仍为 `0.9.0 / 1006002`。
+- **上架**：应用市场配置时应选择 2in1/PC 设备形态；该 HAP 不能在手机或平板安装，签名后仍建议在 2in1 真机确认功能卡居中、仓库链接与扩展分辨率布局。

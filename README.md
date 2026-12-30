@@ -1,6 +1,6 @@
 # VeloDisk
 
-VeloDisk 是面向 HarmonyOS 的本地存储健康与性能工具，基于 [DiskInfo](https://github.com/IChuJianI/DiskInfo)（以及华为应用市场上已上架的 DiskInfo 应用）继续开发，并在其基础上增加了 **USB-NVMe 硬盘盒** 的 SMART 读取、**CrystalDiskMark 风格测速**、本机与外接设备下拉选择、TXT/PNG 报告和三套可切换界面风格。特别感谢李晨与 DiskInfo、hiyohiyo 与 CrystalDiskInfo / CrystalDiskMark。
+VeloDisk 是面向 HarmonyOS 2in1/PC 的本地存储健康与性能工具，基于 [DiskInfo](https://github.com/IChuJianI/DiskInfo)（以及华为应用市场上已上架的 DiskInfo 应用）继续开发，并在其基础上增加了 **USB-NVMe 硬盘盒** 的 SMART 读取、**CrystalDiskMark 风格测速**、本机与外接设备下拉选择、TXT/PNG 报告和三套可切换界面风格。特别感谢李晨与 DiskInfo、hiyohiyo 与 CrystalDiskInfo / CrystalDiskMark。
 
 > VeloDisk 是独立项目，不是上游 DiskInfo、CrystalDiskInfo 或 CrystalDiskMark 的官方版本，也不与其共享包名或签名。当前包名为 `com.damncabbage.velodisk`；发布签名需用新的 bundleName 重新生成 Profile。开发、联系邮箱：`damncabbage@163.com`。
 
@@ -20,7 +20,7 @@ VeloDisk 以 MIT 许可在 GitHub 公开。源码、问题反馈和开发文档�
 ## VeloDisk 品牌与界面重设计（当前）
 
 - **独立品牌**：应用名、启动页、关于页和报告统一使用 **VeloDisk**；原创新图标为墨靛底色、青紫速度仪表弧与 V 字标记，已替换桌面图标、启动图标和应用市场图标。新图标预览见 `icon-build/preview_512.png`，设计规范见 `.superdesign/velodisk-design-system.md`。
-- **信息架构**：平板/PC 外壳使用 **88vp 窄图标导航轨**（品牌图标、概览、设备、性能、底部关于），不再复用 DiskInfo 的硬盘列表侧栏；首页改为品牌 Hero、我的设备概览、空状态、统一高度且图标/标题/说明居中的三张功能卡片、界面风格快捷切换和本地隐私提示。
+- **信息架构**：2in1/PC 外壳使用 **88vp 窄图标导航轨**（品牌图标、概览、设备、性能、底部关于），不再复用 DiskInfo 的硬盘列表侧栏；首页改为品牌 Hero、我的设备概览、空状态、统一高度且图标/标题/说明居中的三张功能卡片、界面风格快捷切换和本地隐私提示。
 - **界面风格切换**：概览页新增 Studio / Aurora / Midnight 三段式切换条，点击立即生效并持久化；设置 → 外观仍保留带预览的详细选择。三者共用 VeloDisk 新信息架构，同时保留各自不同的圆角、卡片表面、强调色和明暗表现。
 - **读取范围与确认说明**：点击读取后先显示 USB 型号组选择框；只有勾选的组会被扫描和接管，未勾选的组保持挂载。警告弹窗使用自定义排版，并将“这是当前 HarmonyOS 的接口限制，不是软件故障”放在独立的原因卡片中；三张编号说明分别解释先安全弹出所选组、只有所选组的卷未挂载才会接管 USB 接口、读取结束后重新连接。弹窗明确说明应用不会强制卸载仍挂载的磁盘，并提醒读取期间不要拔出所选设备。
 - **警告弹窗适配窗口高度**：标题和“取消 / 确认读取”操作区固定，只有中间原因与注意事项区域滚动；滚动区高度按当前窗口高度计算，按钮不会再被内容顶出屏幕。
@@ -29,7 +29,7 @@ VeloDisk 以 MIT 许可在 GitHub 公开。源码、问题反馈和开发文档�
 - **接口归还与弹出边界**：SMART 结束时应用归还 USB 接口；`releaseInterface` 不保证 `usb-storage` 自动重绑或卷自动挂载，底层重绑/设备重置只是非公开保证的 best-effort 尝试，未恢复时提示重新插拔。外接测速的写入和最终清理期间，系统可能因文件占用返回忙并拒绝弹出，但应用无法保证拦截系统强制弹出或物理拔盘；请等测速完成且没有清理警告后再安全弹出。
 - **致谢**：关于页显示版本、开发者、`damncabbage@163.com` 和新包名；“开源与致谢”单独感谢开源项目，并明确列入**华为应用市场已上架的 DiskInfo**（李晨 / Li Chen，`com.52wfun.diskinfo`）、DiskInfo 开源项目、CrystalDiskInfo 与 CrystalDiskMark。VeloDisk 与这些项目没有官方关联或背书关系。
 - **当前状态**：五组离线测试通过；ArkTS、arm64 原生与 HAP 打包通过。受本环境签名材料权限限制，真机安装与界面截图仍需在 DevEco 用新 bundleName 签名后验证。华为应用市场的旧宣传截图已移除，需在真机确认新界面后再重新截取。
-- **手机真机调试**：手机 UI 已有基础 `phone` 适配，但手机/平板的 USB 外接盘 SMART 读取尚未跑通，移动端外接盘写入测速也暂不支持；当前外接盘 SMART 和外部测速以 PC/2in1 为已验证平台。保留内部存储测速、USB 型号组选择、诊断页和无线调试清单，见 [PHONE-TEST.md](PHONE-TEST.md)。
+- **设备支持范围**：当前发行包在 manifest 中仅声明并支持 HarmonyOS `2in1`（PC/二合一），不声明手机或平板，应用市场分发也仅面向该设备形态。手机/平板相关响应式分支和 [PHONE-TEST.md](PHONE-TEST.md) 仅作为历史试验记录保留，不属于当前功能声明、分发范围或验收项。
 
 ## 新增内容
 
@@ -41,12 +41,12 @@ VeloDisk 以 MIT 许可在 GitHub 公开。源码、问题反馈和开发文档�
 - 当 INQUIRY 或 USB 产品名中包含 `NVMe` 时自动走 NVMe 分支；其他设备保留上游 ATA 分支。
 - NVMe 盘在 SMART 表中只显示 ID、属性名称和原始值；ATA 的“当前值/最差值/阈值”三列对 NVMe 不适用，界面会自动隐藏。
 - 读取失败时，“诊断”页会保留各桥接协议的具体错误，方便继续适配固件差异。
-- SMART/Identify 探测仍然只处理外接 USB 盘，不检测内置 NVMe 盘；测速目标通过应用内设备列表选择本机存储或已挂载的外接卷。手机/平板的外接写入测速在当前回退版本中暂不支持。
+- SMART/Identify 探测仍然只处理外接 USB 盘，不检测内置 NVMe 盘；测速目标通过应用内设备列表选择本机存储或已挂载的外接卷。当前发行包仅支持 2in1/PC，其他设备形态不在支持范围。
 - 顶部工具栏新增“测速”入口，使用 CrystalDiskMark 的默认与 NVMe SSD 两组测试项，详见下文。
 - 界面提供 **Studio / Aurora / Midnight**（内部键 classic / crystal / nocturne）三种可切换风格，覆盖概览、设备、测速、设置、诊断、关于与导出面板；浅色/深色模式仍然独立生效。VeloDisk 品牌重设计采用窄图标导航轨、设备概览首页和独立的开源致谢区。
-- 1.6.0 将“读取硬盘 / 结束读取”“导出”等操作移入顶部标题栏、与诊断/设置并列，不再占用内容区；“读取硬盘”成功后会在同一位置变为“结束读取”。测速入口移入左侧栏，与首页/硬盘并列；手机窄窗口保留标题栏测速图标。
+- 1.6.0 将“读取硬盘 / 结束读取”“导出”等操作移入顶部标题栏、与诊断/设置并列，不再占用内容区；“读取硬盘”成功后会在同一位置变为“结束读取”。测速入口移入左侧栏，与首页/硬盘并列；窄窗口保留标题栏测速图标。
 - 1.6.0 测速结果改为 CrystalDiskMark 风格的横向柱状展示：Read / Write 使用不同数据颜色、按本次测试最高吞吐量缩放柱长，并保留 MB/s、IOPS 与延迟信息。
-- 1.6.1 修复测速临时文件被直接以 `file://docs/...` URI 打开导致 `13900002 No such file or directory` 的问题（打开前转换为路径并按外接盘挂载路径回退）；测试文件在测速结束后删除。为修复 PC 外接测速回归，当前版本恢复为自动外接目标加既有候选路径；手机/平板外接写入测速暂不支持。
+- 1.6.1 修复测速临时文件被直接以 `file://docs/...` URI 打开导致 `13900002 No such file or directory` 的问题（打开前转换为路径并按外接盘挂载路径回退）；测试文件在测速结束后删除。为修复 PC 外接测速回归，当前版本恢复为自动外接目标加既有候选路径。
 - 1.6.1 修复“结束读取”会话期间导出按钮被误禁用的问题；顶部按钮行设置 56vp 标题栏高度并垂直居中；应用最小化/退到后台不再取消 SMART 读取会话或释放 USB 接口（只有窗口/Ability 真正销毁时才释放），不会因最小化重新弹回硬盘。
 - 1.6.0 支持从健康页和测速页导出 **TXT / PNG** 报告（见下文）。
 - 1.6.0 修复了机械硬盘的 ATA PASS-THROUGH(16) SMART 命令字段顺序，并为休眠后首次读取增加 NOT READY 等待重试；机械盘的健康/寿命与温度语义也做了修正（见下文）。
@@ -78,7 +78,7 @@ VeloDisk 以 MIT 许可在 GitHub 公开。源码、问题反馈和开发文档�
 - **Aurora**（内部键 `crystal`）：明亮玻璃质感，圆角更大，冰蓝强调色；深色模式使用“Mist”深蓝玻璃。
 - **Midnight**（内部键 `nocturne`）：深色技术仪表风格（浅色模式为 Daylight lab），小圆角、等宽数字、绿色强调色。
 
-三种风格共用同一信息架构与全部功能，浅色/深色模式和语言独立生效。强调色选择只影响 Studio。平板在窗口宽度 ≥ 840vp 时沿用 PC 的窄图标导航轨外壳，手机继续使用底部页签；手机布局会在接入手机后单独调优。
+三种风格共用同一信息架构与全部功能，浅色/深色模式和语言独立生效。强调色选择只影响 Studio。2in1 窗口宽度 ≥ 840vp 时使用窄图标导航轨外壳；当前发行包仅声明 2in1，手机与平板不在支持范围。
 
 ### 导出报告
 
@@ -99,7 +99,7 @@ VeloDisk 以 MIT 许可在 GitHub 公开。源码、问题反馈和开发文档�
 
 ## 硬盘测速（CrystalDiskMark 风格）
 
-测速入口位于平板/PC 左侧导航轨的“性能”或手机标题栏图标，仅在当前没有 SMART 读取会话时可用。目标通过应用内设备下拉栏选择：本机目标为应用私有 `filesDir`；外接卷由系统卷信息枚举，自动目标使用 `file://docs/storage/External/<uuid>` 以及 `FileUri` 转出的真实路径候选。当前 PC/2in1 的自动根目录流程已恢复；手机/平板的外接写入测速需要系统文件夹授权，但本次为修复 PC 回归已回退相关自动授权流程，移动端外接写入测速暂不支持，不能将其结果作为磁盘成绩。开始外接盘测速前会检查目标卷是否存在可观察的写入活动，并要求确认写入风险。**写入测试和最后清理期间不要在系统中弹出或拔盘**：系统可能因文件打开而拒绝弹出，但 VeloDisk 无法保证拦截强制弹出或物理拔盘；请等测速完成、没有清理警告后再安全弹出。测速结束后若要读取 SMART，需要在读取范围中勾选对应型号组并先安全弹出该组。
+测速入口位于 2in1/PC 左侧导航轨的“性能”，仅在当前没有 SMART 读取会话时可用。目标通过应用内设备下拉栏选择：本机目标为应用私有 `filesDir`；外接卷由系统卷信息枚举，自动目标使用 `file://docs/storage/External/<uuid>` 以及 `FileUri` 转出的真实路径候选。当前发行包仅在 2in1/PC 上提供外接盘测速；开始外接盘测速前会检查目标卷是否存在可观察的写入活动，并要求确认写入风险。**写入测试和最后清理期间不要在系统中弹出或拔盘**：系统可能因文件打开而拒绝弹出，但 VeloDisk 无法保证拦截强制弹出或物理拔盘；请等测速完成、没有清理警告后再安全弹出。测速结束后若要读取 SMART，需要在读取范围中勾选对应型号组并先安全弹出该组。
 
 - **测试配置**：内置 `Default (CDM)` 与 `NVMe SSD` 两组配置，测试项名称、块大小、队列深度和线程数对应 CrystalDiskMark：
   - Default：`SEQ1M Q8T1`、`SEQ1M Q1T1`、`RND4K Q32T1`、`RND4K Q1T1`；
@@ -153,7 +153,7 @@ VeloDisk 支持多块外接盘，并在读取前让用户选择目标 USB 型号
 ## 开发版 0.9.0（当前）
 
 - 版本名固定为 0.9.0，不再随每次开发修改递增；上线时才改为 1.0.0。versionCode 为 1006002，用于安装版本排序；新的 bundleName 使本开发版与旧 DiskInfo NVMe 并存安装。
-- **测速设备下拉栏**：下拉列表列出“本机存储（应用目录）”以及 `volumeManager.getExternalVolumeInfos()` 返回的所有已挂载外接存储卷；通过“刷新”按钮可在插拔设备后重新枚举，选择结果会持久化。PC/2in1 使用自动识别的根目录；手机/平板外接目标在回到旧路径逻辑后无法取得文件夹写入授权，因此本轮不支持移动端外接写入测速。
+- **测速设备下拉栏**：下拉列表列出“本机存储（应用目录）”以及 `volumeManager.getExternalVolumeInfos()` 返回的所有已挂载外接存储卷；通过“刷新”按钮可在插拔设备后重新枚举，选择结果会持久化。2in1/PC 使用自动识别的根目录；当前发行包仅支持 2in1，其他设备形态不在支持范围。
 - **测速失败修复**：1.6.1 的 `could not write test file: No such file or directory (2)` 来自任务启动后立刻删除临时文件——外部/FUSE 卷上对已 unlink 的文件继续 `pwrite` 会报 ENOENT。现在任务运行期间保留目录项，任务终止后才清理；这同时避免了启动阶段的填充失败。
 - **结果实时刷新**：结果行的 `ForEach` key 原先只有“测试项+序号”，ArkUI 复用旧行导致原生结果不显示。现在 key 包含读写有效状态、MB/s、IOPS、延迟；每完成一次正式 run，原生记录的最好成绩会立即写入对应行。
 - **配置下拉不刷新**：配置、大小、次数三行原先由带值参数的 `@Builder` 构建，参数变化时 Select 不更新；现在直接读取 `snapshot`，切换后选中项和左侧说明同步变化。
@@ -169,7 +169,7 @@ VeloDisk 支持多块外接盘，并在读取前让用户选择目标 USB 型号
 ## 1.6.1 修复与行为变化（历史）
 
 - **测速临时文件路径**：此前 `DocumentViewPicker` 返回的目录 URI 被直接拼接文件名交给 `fs.open(..., CREATE)`，在外接盘上会报 `13900002 No such file or directory`。现在改用 `fileUri.FileUri(uri).path` 转出的路径，并依次尝试 `/storage/External/<id>/...`、`/mnt/data/external/<id>/...` 和原始 URI；临时文件、释放和回收站仍以实际打开的候选路径为准。
-- **测速目录**：页面打开时通过 `volumeManager.getExternalVolumeInfos()` 自动定位已挂载外接卷的根目录，恢复使用 `file://docs/storage/External/<uuid>` 及 `FileUri` 转换后的候选路径。`DocumentViewPicker` 和目录权限持久化代码仍保留为未启用的后备实现，但当前 PC/2in1 的自动目标流程不会触发选择器；手机/平板的外接目录授权流程已回退。因此移动端外接写入测速在当前版本中暂不支持。
+- **测速目录**：页面打开时通过 `volumeManager.getExternalVolumeInfos()` 自动定位已挂载外接卷的根目录，恢复使用 `file://docs/storage/External/<uuid>` 及 `FileUri` 转换后的候选路径。`DocumentViewPicker` 和目录权限持久化代码仍保留为未启用的后备实现，但当前 2in1/PC 的自动目标流程不会触发选择器。当前发行包仅支持 2in1。
 - 为上述能力新增系统授权权限 `ohos.permission.FILE_ACCESS_PERSIST`、`ohos.permission.GET_STORAGE_VOLUME_INFO`（均为 system_grant normal）。
 - **导出**：读取会话保持期间（按钮显示“结束读取”）导出按钮保持可用，健康数据已经在内存中，不再要求先结束读取；只有扫描进行中或确认框打开时禁用。
 - **标题栏**：读取/结束读取、导出、诊断、设置所在的按钮行高度适配 56vp 标题栏并垂直居中。
@@ -241,7 +241,7 @@ node tests/read-groups/run.mjs
 - `entry/src/main/ets/service/UsbDiskProbe.ets` — **修改** 探测流程，接入 NVMe 分支
 - `entry/src/main/ets/service/UsbReadGrouping.ets` — **新增** 按 USB 型号组合并磁盘、所选组门控与状态判定
 - `entry/src/main/ets/service/UsbReadScope.ets` — **新增** 读取范围与 USB 型号组选择的门控数据来源
-- `entry/src/main/ets/components/ReadScopeDialog.ets` — **新增** 手机/平板/PC 共用的读取范围选择框
+- `entry/src/main/ets/components/ReadScopeDialog.ets` — **新增** 读取范围选择框
 - `entry/src/main/ets/service/BenchmarkService.ets` — **新增** 测速文件、状态轮询与清理
 - `entry/src/main/ets/pages/BenchmarkPage.ets` — **新增** 测速页面
 - `entry/src/main/cpp/` — C++ SMART 解释核心、多线程测速引擎与 NAPI 桥接（新增 `interpretNvme`、`benchmark*`）
