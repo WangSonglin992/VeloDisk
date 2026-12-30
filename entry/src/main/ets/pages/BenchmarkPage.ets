@@ -1355,7 +1355,7 @@ export struct BenchmarkView {
               this.exportStatus = '';
             }
           },
-          onExport: (format: string): void => {
+          onExport: (format: string, maskSerial: boolean): void => {
             this.runExport(format);
           }
         })

@@ -6,7 +6,6 @@ export class AppSettings {
   thresholdC6: number = 1;
   thresholdFF: number = 10;
   rawHexadecimal: boolean = false;
-  hideSerial: boolean = false;
   language: string = 'auto';
   themeMode: string = 'auto';
   accentColor: string = 'velo';
@@ -21,7 +20,6 @@ export class AppSettings {
     next.thresholdC6 = this.thresholdC6;
     next.thresholdFF = this.thresholdFF;
     next.rawHexadecimal = this.rawHexadecimal;
-    next.hideSerial = this.hideSerial;
     next.language = this.language;
     next.themeMode = this.themeMode;
     next.accentColor = this.accentColor;

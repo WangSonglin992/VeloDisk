@@ -21,6 +21,13 @@ function le32(data: Uint8Array, offset: number): number {
     (data[offset + 2] << 16) | (data[offset + 3] << 24)) >>> 0;
 }
 
+function putLe32(data: Uint8Array, offset: number, value: number): void {
+  data[offset] = value & 0xFF;
+  data[offset + 1] = (value >>> 8) & 0xFF;
+  data[offset + 2] = (value >>> 16) & 0xFF;
+  data[offset + 3] = (value >>> 24) & 0xFF;
+}
+
 class FakeBot {
   kind: string;
   lastNvmeOpcode: number = -1;
@@ -30,6 +37,8 @@ class FakeBot {
   realtekPrimaryWorks: boolean = true;
   realtekFallbackUsed: boolean = false;
   failFirstIdentifyData: boolean = false;
+  failIdentify4096: boolean = false;
+  identifyShortUsed: boolean = false;
   private failedIdentifyData: boolean = false;
 
   constructor(kind: string) {
@@ -88,8 +97,14 @@ class FakeBot {
       assert.equal(length, dataLength);
       this.jmicronCommands.push('data');
       if (this.lastNvmeOpcode === 0x06 && this.lastNvmeCdw10 === 1) {
+        if (length === 512) {
+          this.identifyShortUsed = true;
+        }
         if (this.failFirstIdentifyData && !this.failedIdentifyData) {
           this.failedIdentifyData = true;
+          return new TransferResult(1, new Uint8Array(0));
+        }
+        if (this.failIdentify4096 && length === 4096) {
           return new TransferResult(1, new Uint8Array(0));
         }
         return new TransferResult(0, IDENTIFY.slice(0, length));
@@ -101,6 +116,16 @@ class FakeBot {
       assert.equal(this.lastNvmeCdw10, 0x007f0002);
       assert.equal(this.lastNvmeNsid, 0xffffffff);
       return new TransferResult(0, SMART.slice(0, length));
+    }
+    if (proto === 0xF) {
+      assert.equal(dataIn, true);
+      assert.equal(dataLength, 512);
+      assert.equal((cdb[3] << 16) | (cdb[4] << 8) | cdb[5], 512);
+      this.jmicronCommands.push('response');
+      const reply = new Uint8Array(512);
+      putLe32(reply, 0, 0x454d564e);
+      putLe32(reply, 20, 0);
+      return new TransferResult(0, reply);
     }
     return new TransferResult(1, new Uint8Array(0));
   }
@@ -168,7 +193,11 @@ async function testJmicron(): Promise<void> {
   const smart = await session.smartLog();
   assert.equal(smart.ok, true);
   assert.equal(smart.data.length, 512);
-  assert.deepEqual(bot.jmicronCommands, ['nvm', 'data', 'nvm', 'data', 'nvm', 'data']);
+  assert.deepEqual(bot.jmicronCommands, [
+    'nvm', 'data', 'response',
+    'nvm', 'data', 'response',
+    'nvm', 'data', 'response'
+  ]);
 }
 
 async function testJmicronIdentifyRetry(): Promise<void> {
@@ -178,7 +207,21 @@ async function testJmicronIdentifyRetry(): Promise<void> {
   const identify = await session.identifyController();
   assert.equal(identify.ok, true);
   assert.equal(identify.data.length, 4096);
-  assert.deepEqual(bot.jmicronCommands, ['nvm', 'data', 'nvm', 'data']);
+  assert.deepEqual(bot.jmicronCommands, [
+    'nvm', 'data', 'response',
+    'nvm', 'data', 'response'
+  ]);
+}
+
+async function testJmicronIdentifyShortFallback(): Promise<void> {
+  const bot = new FakeBot('jmicron');
+  bot.failIdentify4096 = true;
+  const session = new UsbNvmeSession(bot as never, NvmeBridge.Jmicron);
+  const identify = await session.identifyController();
+  assert.equal(identify.ok, true);
+  assert.equal(identify.data.length, 4096);
+  assert.equal(identify.data[24], 0x54);
+  assert.equal(bot.identifyShortUsed, true);
 }
 
 async function testRealtek(): Promise<void> {
@@ -225,6 +268,7 @@ async function testDetection(): Promise<void> {
 
 await testJmicron();
 await testJmicronIdentifyRetry();
+await testJmicronIdentifyShortFallback();
 await testRealtek();
 await testAsmedia();
 await testDetection();

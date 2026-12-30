@@ -76,6 +76,9 @@ export class SenseInfo {
     if (this.key === 0x0B) {
       return '硬盘拒绝了该 ATA 命令';
     }
+    if (this.key === 0x04 && this.asc === 0x44) {
+      return '硬盘盒或磁盘返回硬件错误，可尝试重新插拔后再读取';
+    }
     return '';
   }
 

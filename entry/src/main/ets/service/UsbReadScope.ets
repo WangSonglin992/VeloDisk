@@ -61,16 +61,22 @@ export class UsbReadScope {
       for (let i = 0; i < devices.length; i++) {
         const device = devices[i];
         const classes: string[] = [];
+        const interfaces: string[] = [];
         for (let c = 0; c < device.configs.length; c++) {
           const config = device.configs[c];
           for (let j = 0; j < config.interfaces.length; j++) {
-            classes.push(config.interfaces[j].clazz.toString());
+            const iface = config.interfaces[j];
+            classes.push(iface.clazz.toString());
+            interfaces.push(iface.clazz.toString() + '/' +
+              iface.subClass.toString() + '/' + iface.protocol.toString());
           }
         }
         lines.push('  bus=' + device.busNum.toString() + ' addr=' +
           device.devAddress.toString() + ' usb=' + device.vendorId.toString() +
           ':' + device.productId.toString() + ' class=' + classes.join(',') +
-          ' name=' + device.name + ' product=' + device.productName);
+          ' iface=' + interfaces.join(',') + ' name=' + device.name +
+          ' manufacturer=' + device.manufacturerName +
+          ' product=' + device.productName + ' bcdDevice=' + device.version);
       }
     } catch (error) {
       lines.push('USB devices error: ' + (error as Error).message);

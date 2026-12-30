@@ -37,6 +37,7 @@ tests/nvme-protocol/UsbAtaTransport.underTest.ts
 tests/nvme-protocol/UsbDiskProbe.underTest.ts
 tests/report/ReportDocument.ts
 tests/report/ReportText.ts
+tests/report/SerialPrivacy.ts
 tests/read-groups/UsbReadGrouping.ts
 tests/benchmark-path/BenchmarkPath.ts
 tests/disk-activity/DiskActivityGuard.ts

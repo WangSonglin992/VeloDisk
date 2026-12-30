@@ -317,10 +317,6 @@
       "value": "Hexadecimal"
     },
     {
-      "name": "settings_hide_serial",
-      "value": "Hide serial number"
-    },
-    {
       "name": "settings_thresholds",
       "value": "Disk status thresholds"
     },
@@ -950,7 +946,7 @@
     },
     {
       "name": "export_note",
-      "value": "Choose a format, then pick where to save. The report follows your serial-display and unit settings."
+      "value": "Choose a format, then pick where to save. The report follows your unit settings; use the option below to control whether part of the serial number is hidden."
     },
     {
       "name": "export_txt",
@@ -1231,6 +1227,22 @@
     {
       "name": "diag_usb_scope",
       "value": "USB / external storage"
+    },
+    {
+      "name": "export_mask_serial",
+      "value": "Hide part of the serial number"
+    },
+    {
+      "name": "export_mask_serial_hint",
+      "value": "Only the first half of the serial number will be included in this export."
+    },
+    {
+      "name": "a11y_show_serial",
+      "value": "Show full serial number"
+    },
+    {
+      "name": "a11y_hide_serial",
+      "value": "Hide part of the serial number"
     }
   ]
 }

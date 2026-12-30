@@ -4,6 +4,14 @@ import {
   displayTimestamp, fileTimestamp, sanitizeFilePrefix
 } from './ReportDocument.ts';
 import { reportToText, displayWidth, padDisplay } from './ReportText.ts';
+import { maskSerialHalf } from './SerialPrivacy.ts';
+
+// Serial numbers are partially hidden by default; odd lengths hide the larger
+// half so no more than half is ever exposed.
+assert.equal(maskSerialHalf('S6PTNX0T91234567'), 'S6PTNX0T••••••••');
+assert.equal(maskSerialHalf('12345'), '12•••');
+assert.equal(maskSerialHalf('A'), '•');
+assert.equal(maskSerialHalf(''), '');
 
 // File names: illegal characters replaced, trailing dots/spaces removed,
 // Windows reserved names prefixed. Dates are local-time zero-padded.

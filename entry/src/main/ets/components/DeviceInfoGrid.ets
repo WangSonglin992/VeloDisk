@@ -12,6 +12,9 @@ import {
 export struct DeviceInfoGrid {
   @Prop entries: InfoEntry[];
   @Prop uiStyle: string = 'classic';
+  @Prop serialRevealed: boolean = false;
+  onToggleSerial: () => void = (): void => {
+  };
 
   @Builder
   cell(entry: InfoEntry) {
@@ -20,12 +23,41 @@ export struct DeviceInfoGrid {
         .fontSize(11)
         .fontColor($r('app.color.text_tertiary'))
         .maxLines(1)
-      Text(entry.value.length > 0 ? entry.value : '---')
-        .fontSize(13)
-        .fontColor($r('app.color.text_primary'))
-        .fontFamily(this.uiStyle === 'nocturne' ? 'monospace' : 'sans-serif')
-        .maxLines(2)
-        .textOverflow({ overflow: TextOverflow.Ellipsis })
+      if (entry.revealable) {
+        Row({ space: 4 }) {
+          Text(entry.value.length > 0 ? entry.value : '---')
+            .fontSize(13)
+            .fontColor($r('app.color.text_primary'))
+            .fontFamily(this.uiStyle === 'nocturne' ? 'monospace' : 'sans-serif')
+            .maxLines(2)
+            .textOverflow({ overflow: TextOverflow.Ellipsis })
+            .layoutWeight(1)
+          Button({ type: ButtonType.Circle }) {
+            SymbolGlyph(this.serialRevealed ?
+              $r('sys.symbol.eye_slash') : $r('sys.symbol.eye'))
+              .fontSize(16)
+              .fontColor([$r('app.color.text_secondary')])
+          }
+          .width(30)
+          .height(30)
+          .padding(0)
+          .backgroundColor(Color.Transparent)
+          .accessibilityText(this.serialRevealed ?
+            $r('app.string.a11y_hide_serial') : $r('app.string.a11y_show_serial'))
+          .onClick((): void => {
+            this.onToggleSerial();
+          })
+        }
+        .width('100%')
+        .alignItems(VerticalAlign.Center)
+      } else {
+        Text(entry.value.length > 0 ? entry.value : '---')
+          .fontSize(13)
+          .fontColor($r('app.color.text_primary'))
+          .fontFamily(this.uiStyle === 'nocturne' ? 'monospace' : 'sans-serif')
+          .maxLines(2)
+          .textOverflow({ overflow: TextOverflow.Ellipsis })
+      }
     }
     .alignItems(HorizontalAlign.Start)
     .layoutWeight(1)

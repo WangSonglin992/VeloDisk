@@ -24,6 +24,7 @@ const JMICRON_PROTO_NVM_CMD = 0x0;
 const JMICRON_PROTO_NON_DATA = 0x1;
 const JMICRON_PROTO_DMA_IN = 0x2;
 const JMICRON_PROTO_DMA_OUT = 0x3;
+const JMICRON_PROTO_RESPONSE = 0xF;
 
 const SCSI_STATUS_OK = 0;
 
@@ -40,6 +41,11 @@ function writeLe32(target: Uint8Array, offset: number, value: number): void {
   target[offset + 1] = (value >>> 8) & 0xFF;
   target[offset + 2] = (value >>> 16) & 0xFF;
   target[offset + 3] = (value >>> 24) & 0xFF;
+}
+
+function readLe32(source: Uint8Array, offset: number): number {
+  return (source[offset] | (source[offset + 1] << 8) |
+    (source[offset + 2] << 16) | (source[offset + 3] << 24)) >>> 0;
 }
 
 function writeBe24(target: number[], offset: number, value: number): void {
@@ -124,6 +130,8 @@ export class NvmeResponse {
   ok: boolean = false;
   data: Uint8Array = new Uint8Array(0);
   status: number = 0;
+  stage: string = '';
+  nvmeStatus: number = 0;
   message: string = '';
   sense: SenseInfo = new SenseInfo();
 }
@@ -134,6 +142,16 @@ class NvmeCommand {
 
   static identifyController(): NvmeAdminCommand {
     return new NvmeAdminCommand(NVME_ADMIN_IDENTIFY, 0, NVME_IDENTIFY_CONTROLLER, 4096);
+  }
+
+  /**
+   * Some JMS583 firmware accepts the fixed-size Identify Controller command
+   * but fails the 4 KiB data phase. The fields this app needs (serial, model,
+   * firmware and total capacity) live in the first 512 bytes. A short data
+   * phase is therefore a safe, read-only compatibility fallback.
+   */
+  static identifyControllerShort(): NvmeAdminCommand {
+    return new NvmeAdminCommand(NVME_ADMIN_IDENTIFY, 0, NVME_IDENTIFY_CONTROLLER, 512);
   }
 
   static identifyNamespace(): NvmeAdminCommand {
@@ -201,6 +219,22 @@ export class UsbNvmeSession {
       await delay(250 * attempt);
       response = await this.admin(NvmeCommand.identifyController(), 'Identify Controller');
       attempt++;
+    }
+    if (!response.ok && this.bridge === NvmeBridge.Jmicron &&
+      response.stage === 'data' && response.sense.valid &&
+      (response.sense.key === 0x04 || response.sense.asc === 0x44)) {
+      // Some JMS583 firmware accepts Identify Controller but fails only the
+      // 4 KiB data phase. Every field needed here is in the first 512 bytes,
+      // so make one read-only short-transfer attempt before falling back to
+      // the ATA path.
+      const shortResponse = await this.admin(
+        NvmeCommand.identifyControllerShort(), 'Identify Controller');
+      if (shortResponse.ok && !allZero(shortResponse.data)) {
+        const padded = new Uint8Array(4096);
+        padded.set(shortResponse.data.subarray(0, JMICRON_NVM_CMD_LEN), 0);
+        shortResponse.data = padded;
+        response = shortResponse;
+      }
     }
     if (response.ok && allZero(response.data)) {
       response.ok = false;
@@ -275,6 +309,9 @@ export class UsbNvmeSession {
       const dataStep = await this.runScsi(jmicronCdb(JMICRON_PROTO_DMA_IN, command.dataLength),
         true, command.dataLength, null, label, 'data');
       if (!dataStep.ok) {
+        // JMS583 uses a separate final reply phase. Drain it even when the
+        // data phase failed so a retry does not observe stale bridge state.
+        await this.jmicronReply(label);
         return dataStep;
       }
       data = dataStep.data;
@@ -282,8 +319,22 @@ export class UsbNvmeSession {
       const noData = await this.runScsi(jmicronCdb(JMICRON_PROTO_NON_DATA, 0),
         false, 0, null, label, 'no data');
       if (!noData.ok) {
+        await this.jmicronReply(label);
         return noData;
       }
+    }
+
+    const reply = await this.jmicronReply(label);
+    if (!reply.ok) {
+      return reply;
+    }
+    if (reply.nvmeStatus !== 0) {
+      reply.ok = false;
+      reply.data = new Uint8Array(0);
+      reply.stage = 'response';
+      reply.message = this.failure(label,
+        'NVMe 状态 0x' + reply.nvmeStatus.toString(16).toUpperCase());
+      return reply;
     }
 
     const result = new NvmeResponse();
@@ -291,6 +342,24 @@ export class UsbNvmeSession {
     result.data = data;
     result.status = 0;
     return result;
+  }
+
+  private async jmicronReply(label: string): Promise<NvmeResponse> {
+    const reply = await this.runScsi(
+      jmicronCdb(JMICRON_PROTO_RESPONSE, JMICRON_NVM_CMD_LEN),
+      true, JMICRON_NVM_CMD_LEN, null, label, 'response');
+    if (!reply.ok) {
+      return reply;
+    }
+    if (readLe32(reply.data, 0) !== JMICRON_SIGNATURE) {
+      reply.ok = false;
+      reply.message = this.failure(label, 'response: 回包签名无效');
+      return reply;
+    }
+    // In the 512-byte JMS583 reply word 5 contains the NVMe completion
+    // status. Bit 17 is where the 15-bit status field begins.
+    reply.nvmeStatus = readLe32(reply.data, 20) >>> 17;
+    return reply;
   }
 
   private async realtekAdmin(command: NvmeAdminCommand, label: string,
@@ -302,6 +371,7 @@ export class UsbNvmeSession {
   private async runScsi(cdb: number[], dataIn: boolean, dataLength: number,
     dataOut: Uint8Array | null, label: string, stage: string): Promise<NvmeResponse> {
     const response = new NvmeResponse();
+    response.stage = stage;
     let result: TransferResult;
     try {
       result = await this.bot.command(cdb, dataIn, dataLength, dataOut);
@@ -319,7 +389,7 @@ export class UsbNvmeSession {
     }
     if (result.status !== SCSI_STATUS_OK) {
       let detail = 'CSW ' + result.status.toString();
-      const sense = response.sense.describeRaw();
+      const sense = response.sense.describe();
       if (sense.length > 0) {
         detail += ', ' + sense;
       }

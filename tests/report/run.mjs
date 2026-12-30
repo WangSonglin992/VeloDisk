@@ -14,6 +14,7 @@ const copy = (name) => {
 };
 copy('ReportDocument');
 copy('ReportText');
+copy('SerialPrivacy');
 const result = spawnSync(process.execPath, [
   '--experimental-transform-types', path.join(here, 'test.ts')
 ], { stdio: 'inherit', cwd: here });

@@ -317,10 +317,6 @@
       "value": "16 進数"
     },
     {
-      "name": "settings_hide_serial",
-      "value": "シリアル番号を隠す"
-    },
-    {
       "name": "settings_thresholds",
       "value": "ディスク状態のしきい値"
     },
@@ -950,7 +946,7 @@
     },
     {
       "name": "export_note",
-      "value": "形式を選んでから保存先を選択します。レポートはシリアル表示と単位の設定に従います。"
+      "value": "形式を選んでから保存先を選択します。レポートは単位の設定に従い、下のオプションでシリアル番号の一部を隠すかどうかを選択できます。"
     },
     {
       "name": "export_txt",
@@ -1231,6 +1227,22 @@
     {
       "name": "diag_usb_scope",
       "value": "USB / 外付けストレージ"
+    },
+    {
+      "name": "export_mask_serial",
+      "value": "シリアル番号の一部を隠す"
+    },
+    {
+      "name": "export_mask_serial_hint",
+      "value": "今回のエクスポートにはシリアル番号の前半分だけが含まれます。"
+    },
+    {
+      "name": "a11y_show_serial",
+      "value": "シリアル番号をすべて表示"
+    },
+    {
+      "name": "a11y_hide_serial",
+      "value": "シリアル番号の一部を隠す"
     }
   ]
 }

@@ -317,10 +317,6 @@
       "value": "十六進位"
     },
     {
-      "name": "settings_hide_serial",
-      "value": "隱藏序號"
-    },
-    {
       "name": "settings_thresholds",
       "value": "硬碟狀態閾值"
     },
@@ -950,7 +946,7 @@
     },
     {
       "name": "export_note",
-      "value": "先選擇格式，再選擇儲存位置。報告會遵循你的序號顯示與單位設定。"
+      "value": "先選擇格式，再選擇儲存位置。報告會遵循你的單位設定，並可透過下方選項決定是否隱藏部分序號。"
     },
     {
       "name": "export_txt",
@@ -1231,6 +1227,22 @@
     {
       "name": "diag_usb_scope",
       "value": "USB / 外接儲存"
+    },
+    {
+      "name": "export_mask_serial",
+      "value": "隱藏部分序號"
+    },
+    {
+      "name": "export_mask_serial_hint",
+      "value": "本次匯出只保留序號的前半部分。"
+    },
+    {
+      "name": "a11y_show_serial",
+      "value": "顯示完整序號"
+    },
+    {
+      "name": "a11y_hide_serial",
+      "value": "隱藏部分序號"
     }
   ]
 }

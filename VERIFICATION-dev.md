@@ -67,7 +67,7 @@
 1. 读取任意磁盘成功后，顶部操作栏出现“导出”。
 2. 打开导出面板，分别选 TXT 与 PNG，点“保存文件”，在系统保存面板确认位置。
 3. 检查成功提示；取消系统面板应直接关闭面板、不产生文件。
-4. 打开 TXT：应为 UTF-8 BOM + CRLF；检查隐藏序列号开启时显示 `••••••••`；检查十进制/十六进制与温标设置。
+4. 打开 TXT：应为 UTF-8 BOM + CRLF；分别验证导出面板“隐藏部分序列号”开启时只显示前半段、关闭时显示完整序列号；检查十进制/十六进制与温标设置。
 5. 打开 PNG：白底，标题、真实应用图标、KPI、设备信息、SMART 表格完整，中文可读；长表不应裁切，底部有生成信息。
 
 测速页：
@@ -277,3 +277,22 @@
   - 版本仍为 `0.9.0 / 1006002`，设备类型仅 `2in1`；
   - 重建产物为 `build/outputs/default/DiskInfo-NVMe-default-signed.app`（约 2.49 MB）。
 - **第三项“鸿蒙生态规则检测”告警**：截图只显示告警汇总，未包含“详情”报告，无法从工程侧判断具体规则；它不同于前两项的“不通过”，需要用户在 AGC 点击“详情”提供报告后处理。
+
+## 26. USB-NVMe 硬盘盒读取失败排查（当前）
+
+- **用户现象**：HarmonyOS 2in1 连接产品名为 `NVME USB3.2` 的外接 SSD。诊断页显示 `usb=5421:1411`，换算为十六进制是 `0x152D:0x0583`（JMicron JMS583 Gen2）；`NVMe Identify Controller` 在数据阶段失败，返回 `CSW 1, sense 0x4/0x44/0x83`，随后 ATA 回退也不被该 NVMe 桥接器接受。卷能挂载，容量约 1 TB。
+- **协议核对**：对照 smartmontools 的 `sntjmicron` 实现，命令负载布局和 CDB 字段一致，但原实现只做了 NVM 命令和 data-in 两段，缺少第三步 `proto_response (0xF)` 的 512 字节响应读取与 NVMe 完成状态校验；在失败时也没有读取这一响应。
+- **已补强**：
+  - JMS583 完整三阶段：NVM command → data/no-data → response，校验 `NVME` 签名并读取 word 5 的 NVMe completion status；
+  - 数据阶段失败时仍尝试读取一次响应用于清理桥接状态，再进入原有瞬时错误重试；
+  - 对 4 KiB Identify Controller 数据阶段返回的特定硬件错误（sense key 0x04 或 ASC 0x44），额外尝试一次 512 字节只读 Identify；所需序列号、型号、固件、总容量字段均在前 512 字节内，随后补齐为 4096 字节交给 native 解析；
+  - 诊断页增加 USB 序列/固件版本（`bcdDevice`）、厂商名和接口 class/subclass/protocol；错误提示对硬件错误建议重新插拔后重试。
+- **边界与验证**：离线 NVMe 测试覆盖三阶段响应、瞬时失败重试和 4096→512 回退；真机尚未复测。部分 JMS583 固件/SSD 组合本身会对 Identify Controller 返回硬件错误（上游也有重新插拔后恢复的报告），若新包仍失败，需要重新插拔硬盘盒并对照 CrystalDiskInfo 验证是否为桥接器/磁盘兼容性问题。
+- **构建标识**：SMART engine 从 `9.9.4-harmony.37` 提升到 `9.9.4-harmony.38`，可在“诊断”页确认运行的是包含本次协议改动的新包。
+
+## 27. 序列号半隐藏与导出时选择（当前）
+
+- **界面行为**：序列号默认显示前半部分，后半部分以 `•` 覆盖；同长度奇数时至少隐藏一半。点击设备信息行旁的眼睛按钮切换完整显示，再点一次恢复半隐藏；切换磁盘时恢复默认半隐藏。
+- **导出行为**：移除设置页原来的全局“隐藏序列号”开关，改为导出面板中的“隐藏部分序列号”开关，默认开启，同时对 TXT 和 PNG 健康报告生效；Benchmark 报告不含序列号，因此不显示该选项。
+- **实现位置**：新增纯函数 `SerialPrivacy.maskSerialHalf()`；`InfoEntry` 增加 `revealable`；`DeviceInfoGrid` 增加眼睛按钮及无障碍文本；`ExportSheet.onExport(format, maskSerial)` 把本次选择传给健康报告；`buildHealthReport(maskSerial)` 使用全量机器信息并按选择遮蔽；旧 Settings/Preferences 的 `hideSerial` 字段与界面移除。
+- **测试**：`tests/report` 增加偶数、奇数、单字符和空序列号断言。版本保持 `0.9.0 / 1006002`。ArkTS、native、PackageHap、SignHap、PackageApp 与 SignApp 全部通过；五组离线测试通过。序列号眼睛按钮、导出面板开关和 JMS583 真机读取仍需要安装新调试包后在设备上确认。

@@ -165,7 +165,7 @@ napi_value InterpretNvme(napi_env env, napi_callback_info info) {
 }
 
 napi_value Version(napi_env env, napi_callback_info) {
-  return MakeString(env, "9.9.4-harmony.37");
+  return MakeString(env, "9.9.4-harmony.38");
 }
 
 napi_value RebindUsbInterface(napi_env env, napi_callback_info info) {

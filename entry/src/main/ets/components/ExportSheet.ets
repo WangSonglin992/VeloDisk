@@ -26,10 +26,13 @@ export struct ExportSheet {
   @Prop busy: boolean = false;
   @Prop status: string = '';
   @Prop failed: boolean = false;
+  @Prop hasSerial: boolean = false;
   @State format: string = REPORT_FORMAT_TXT;
+  @State maskSerial: boolean = true;
   onClose: () => void = (): void => {
   };
-  onExport: (format: string) => void = (format: string): void => {
+  onExport: (format: string, maskSerial: boolean) => void =
+    (format: string, maskSerial: boolean): void => {
   };
 
   private formatSelected(format: string): boolean {
@@ -134,6 +137,36 @@ export struct ExportSheet {
         }
         .width('100%')
 
+        if (this.hasSerial) {
+          Row({ space: 12 }) {
+            Column({ space: 3 }) {
+              Text($r('app.string.export_mask_serial'))
+                .fontSize(14)
+                .fontWeight(FontWeight.Medium)
+                .fontColor($r('app.color.text_primary'))
+                .width('100%')
+              Text($r('app.string.export_mask_serial_hint'))
+                .fontSize(11)
+                .lineHeight(16)
+                .fontColor($r('app.color.text_secondary'))
+                .width('100%')
+            }
+            .alignItems(HorizontalAlign.Start)
+            .layoutWeight(1)
+            Toggle({ type: ToggleType.Switch, isOn: this.maskSerial })
+              .selectedColor(styleAccent(this.styleName, this.accentName))
+              .enabled(!this.busy)
+              .onChange((isOn: boolean): void => {
+                this.maskSerial = isOn;
+              })
+          }
+          .width('100%')
+          .alignItems(VerticalAlign.Center)
+          .padding({ left: 14, right: 12, top: 10, bottom: 10 })
+          .backgroundColor(styleChipBg(this.styleName))
+          .borderRadius(styleCardRadius(this.styleName))
+        }
+
         if (this.status.length > 0) {
           Text(this.status)
             .fontSize(13)
@@ -170,7 +203,7 @@ export struct ExportSheet {
             .enabled(!this.busy)
             .onClick((): void => {
               if (!this.busy) {
-                this.onExport(this.format);
+                this.onExport(this.format, this.maskSerial);
               }
             })
         }

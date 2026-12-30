@@ -51,6 +51,7 @@ import {
   fileTimestamp
 } from '../service/ReportDocument';
 import { exportReportDocument } from '../service/ReportExporter';
+import { maskSerialHalf } from '../service/SerialPrivacy';
 import {
   STYLE_CLASSIC,
   STYLE_CRYSTAL,
@@ -95,6 +96,7 @@ struct Index {
   @StorageLink('diskinfoBenchmarkActive') benchmarkActive: boolean = false;
   @State disks: NativeDisk[] = [];
   @State selectedNode: string = '';
+  @State serialRevealed: boolean = false;
   @State scanning: boolean = false;
   @State confirming: boolean = false;
   @State cancelling: boolean = false;
@@ -850,7 +852,11 @@ struct Index {
     this.messages = outcome.messages;
     AppStorage.setOrCreate('diskinfoMessages', outcome.messages);
     if (!this.containsNode(this.selectedNode)) {
-      this.selectedNode = this.disks.length > 0 ? this.disks[0].node : '';
+      const nextNode = this.disks.length > 0 ? this.disks[0].node : '';
+      if (this.selectedNode !== nextNode) {
+        this.serialRevealed = false;
+      }
+      this.selectedNode = nextNode;
     }
     this.lastScan = this.clock();
     this.sampleHistory();
@@ -987,6 +993,9 @@ struct Index {
   private selectDisk(node: string): void {
     if (this.blockIfBenchmarkBusy()) {
       return;
+    }
+    if (this.selectedNode !== node) {
+      this.serialRevealed = false;
     }
     this.selectedNode = node;
     this.showHome = false;
@@ -1158,7 +1167,7 @@ struct Index {
     return items;
   }
 
-  private infoEntries(): InfoEntry[] {
+  private infoEntries(revealSerial: boolean = false): InfoEntry[] {
     const disk = this.currentDisk();
     const entries: InfoEntry[] = [];
     this.addEntry(entries, $r('app.string.info_model').id, this.modelText(disk));
@@ -1170,18 +1179,21 @@ struct Index {
     this.addEntry(entries, $r('app.string.info_form_factor').id, disk.formFactor);
     this.addEntry(entries, $r('app.string.info_rotation').id, this.rotationText(disk));
     this.addEntry(entries, $r('app.string.info_firmware').id, disk.firmware);
-    this.addEntry(entries, $r('app.string.info_serial').id, this.serialText(disk));
+    this.addEntry(entries, $r('app.string.info_serial').id,
+      this.serialText(disk, revealSerial), true);
     this.addEntry(entries, $r('app.string.info_features').id, disk.features);
     return entries;
   }
 
-  private addEntry(entries: InfoEntry[], labelId: number, value: string): void {
+  private addEntry(entries: InfoEntry[], labelId: number, value: string,
+    revealable: boolean = false): void {
     if (value.length === 0) {
       return;
     }
     const entry = new InfoEntry();
     entry.label = this.text(labelId);
     entry.value = value;
+    entry.revealable = revealable;
     entries.push(entry);
   }
 
@@ -1199,11 +1211,11 @@ struct Index {
       this.text($r('app.string.rotation_unreported').id);
   }
 
-  private serialText(disk: NativeDisk): string {
+  private serialText(disk: NativeDisk, reveal: boolean): string {
     if (disk.serial.length === 0) {
       return '';
     }
-    return this.settings.hideSerial ? '••••••••' : disk.serial;
+    return reveal ? disk.serial : maskSerialHalf(disk.serial);
   }
 
   private lastScanLine(): string {
@@ -1232,7 +1244,7 @@ struct Index {
    * hidden serials, raw format and temperature units follow the current
    * settings, and estimated HDD life is labelled as an estimate.
    */
-  private buildHealthReport(): ReportDocument {
+  private buildHealthReport(maskSerial: boolean): ReportDocument {
     const disk = this.currentDisk();
     const now = new Date();
     const doc = new ReportDocument();
@@ -1273,7 +1285,7 @@ struct Index {
 
     const info = new ReportSection();
     info.title = this.text($r('app.string.info_title').id);
-    const entries = this.infoEntries();
+    const entries = this.infoEntries(!maskSerial);
     for (let i = 0; i < entries.length; i++) {
       info.pairs.push(new ReportPair(entries[i].label, entries[i].value,
         entries[i].label === this.text($r('app.string.info_serial').id), false));
@@ -1338,7 +1350,7 @@ struct Index {
     this.exportOpen = true;
   }
 
-  private async runHealthExport(format: string): Promise<void> {
+  private async runHealthExport(format: string, maskSerial: boolean): Promise<void> {
     if (this.exportBusy) {
       return;
     }
@@ -1350,7 +1362,7 @@ struct Index {
         throw new Error('missing context');
       }
       const result = await exportReportDocument(this.context,
-        this.buildHealthReport(), format);
+        this.buildHealthReport(maskSerial), format);
       if (result.cancelled) {
         this.exportOpen = false;
         this.exportStatus = '';
@@ -2355,8 +2367,12 @@ struct Index {
               isMechanical: !this.currentDisk().isSsd
             })
             DeviceInfoGrid({
-              entries: this.infoEntries(),
-              uiStyle: this.settings.uiStyle
+              entries: this.infoEntries(this.serialRevealed),
+              uiStyle: this.settings.uiStyle,
+              serialRevealed: this.serialRevealed,
+              onToggleSerial: (): void => {
+                this.serialRevealed = !this.serialRevealed;
+              }
             })
             if (this.currentDisk().smartAvailable && this.history.length > 1) {
               ThermalChart({
@@ -2416,14 +2432,15 @@ struct Index {
           busy: this.exportBusy,
           status: this.exportStatus,
           failed: this.exportFailed,
+          hasSerial: this.disks.length > 0 && this.currentDisk().serial.length > 0,
           onClose: (): void => {
             if (!this.exportBusy) {
               this.exportOpen = false;
               this.exportStatus = '';
             }
           },
-          onExport: (format: string): void => {
-            this.runHealthExport(format);
+          onExport: (format: string, maskSerial: boolean): void => {
+            this.runHealthExport(format, maskSerial);
           }
         })
       }

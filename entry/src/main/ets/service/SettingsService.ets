@@ -29,7 +29,6 @@ export class SettingsService {
     settings.thresholdC6 = this.number('thresholdC6', settings.thresholdC6);
     settings.thresholdFF = this.number('thresholdFF', settings.thresholdFF);
     settings.rawHexadecimal = this.boolean('rawHexadecimal', settings.rawHexadecimal);
-    settings.hideSerial = this.boolean('hideSerial', settings.hideSerial);
     settings.language = this.text('language', settings.language);
     settings.themeMode = this.text('themeMode', '');
     if (settings.themeMode.length === 0) {
@@ -55,7 +54,6 @@ export class SettingsService {
       this.store.putSync('thresholdC6', settings.thresholdC6);
       this.store.putSync('thresholdFF', settings.thresholdFF);
       this.store.putSync('rawHexadecimal', settings.rawHexadecimal);
-      this.store.putSync('hideSerial', settings.hideSerial);
       this.store.putSync('language', settings.language);
       this.store.putSync('themeMode', settings.themeMode);
       this.store.putSync('accentColor', settings.accentColor);

@@ -92,7 +92,6 @@ export struct SettingsView {
     target.thresholdC6 = source.thresholdC6;
     target.thresholdFF = source.thresholdFF;
     target.rawHexadecimal = source.rawHexadecimal;
-    target.hideSerial = source.hideSerial;
     target.language = source.language;
     target.themeMode = source.themeMode;
     target.accentColor = source.accentColor;
@@ -590,20 +589,6 @@ export struct SettingsView {
       .height(52)
       .padding({ left: 16, right: 16 })
 
-      this.cellDivider()
-
-      Row() {
-        this.cellLabel($r('app.string.settings_hide_serial'))
-        Toggle({ type: ToggleType.Switch, isOn: this.draft.hideSerial })
-          .selectedColor(styleAccent(this.draft.uiStyle, this.draft.accentColor))
-          .onChange((isOn: boolean) => {
-            this.draft.hideSerial = isOn;
-            this.persist();
-          })
-      }
-      .width('100%')
-      .height(52)
-      .padding({ left: 16, right: 16 })
     }
     .width('100%')
     .backgroundColor(styleCardBg(this.draft.uiStyle))

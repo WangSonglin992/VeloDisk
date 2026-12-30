@@ -8,6 +8,7 @@ export class DiskListItem {
 export class InfoEntry {
   label: string = '';
   value: string = '';
+  revealable: boolean = false;
 }
 
 export class SmartRow {
