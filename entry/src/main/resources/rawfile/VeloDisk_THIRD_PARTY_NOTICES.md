@@ -25,7 +25,7 @@ VeloDisk 的原生测速引擎（`entry/src/main/cpp/benchmark.*`）和 ArkTS �
 - NVMe SMART 解析中的通电时间标记修正（`cdi_interpret.cpp`）— MIT — Copyright (c) 2026 VeloDisk contributors
 - 离线协议测试（`tests/nvme-protocol/`）— MIT — Copyright (c) 2026 VeloDisk contributors
 - CrystalDiskMark 风格测速引擎、测速服务与测速页面（`entry/src/main/cpp/benchmark.*`、`entry/src/main/ets/service/BenchmarkService.ets`、`entry/src/main/ets/pages/BenchmarkPage.ets`）— MIT — Copyright (c) 2026 VeloDisk contributors
-- VeloDisk 品牌、界面设计、三风格系统、报告导出、设备下拉栏与品牌图标 — Copyright (c) 2026 damncabbage
+- VeloDisk 品牌、界面设计、三风格系统、报告导出、设备下拉栏与品牌图标 — Copyright (c) 2026 王松林
 
 USB-NVMe 桥接命令格式在实现时参考了 CrystalDiskInfo 的 `AtaSmart.cpp`（MIT，Copyright (c) 2008-2023 hiyohiyo）以及 smartmontools 的 `scsinvme.cpp`（GPL-2.0-or-later，Copyright (C) 2020-25 Christian Franke、2018 Harry Mallon）的协议行为；本应用未包含 smartmontools 源代码。VeloDisk 的 ArkTS 传输实现按协议重新编写。
 

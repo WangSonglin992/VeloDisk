@@ -2,7 +2,7 @@
 
 VeloDisk 是面向 HarmonyOS 2in1/PC 的本地存储健康与性能工具，基于 [DiskInfo](https://github.com/IChuJianI/DiskInfo)（以及华为应用市场上已上架的 DiskInfo 应用）继续开发，并在其基础上增加了 **USB-NVMe 硬盘盒** 的 SMART 读取、**CrystalDiskMark 风格测速**、本机与外接设备下拉选择、TXT/PNG 报告和三套可切换界面风格。特别感谢李晨与 DiskInfo、hiyohiyo 与 CrystalDiskInfo / CrystalDiskMark。
 
-> VeloDisk 是独立项目，不是上游 DiskInfo、CrystalDiskInfo 或 CrystalDiskMark 的官方版本，也不与其共享包名或签名。当前包名为 `com.damncabbage.velodisk`；发布签名需用新的 bundleName 重新生成 Profile。开发、联系邮箱：`damncabbage@163.com`。
+> VeloDisk 是独立项目，不是上游 DiskInfo、CrystalDiskInfo 或 CrystalDiskMark 的官方版本，也不与其共享包名或签名。当前包名为 `com.damncabbage.velodisk`；发布签名需用新的 bundleName 重新生成 Profile。开发者：王松林，联系邮箱：`damncabbage@163.com`。
 
 > **开发版本策略**：当前开发版固定为 `versionName 0.9.0`，后续开发修复不再修改 versionName；正式上线时统一改为 `1.0.0`。`versionCode` 目前为 `1006002`，不再随每次修改递增。由于 VeloDisk 已改用新的 `com.damncabbage.velodisk`，安装排序不再与旧包名的 1.6.1 相关；它作为独立应用安装，不会覆盖旧 DiskInfo NVMe。下方 1.5.x / 1.6.x 是开发阶段的历史记录，不是发布计划。
 

@@ -296,3 +296,11 @@
 - **导出行为**：移除设置页原来的全局“隐藏序列号”开关，改为导出面板中的“隐藏部分序列号”开关，默认开启，同时对 TXT 和 PNG 健康报告生效；Benchmark 报告不含序列号，因此不显示该选项。
 - **实现位置**：新增纯函数 `SerialPrivacy.maskSerialHalf()`；`InfoEntry` 增加 `revealable`；`DeviceInfoGrid` 增加眼睛按钮及无障碍文本；`ExportSheet.onExport(format, maskSerial)` 把本次选择传给健康报告；`buildHealthReport(maskSerial)` 使用全量机器信息并按选择遮蔽；旧 Settings/Preferences 的 `hideSerial` 字段与界面移除。
 - **测试**：`tests/report` 增加偶数、奇数、单字符和空序列号断言。版本保持 `0.9.0 / 1006002`。ArkTS、native、PackageHap、SignHap、PackageApp 与 SignApp 全部通过；五组离线测试通过。序列号眼睛按钮、导出面板开关和 JMS583 真机读取仍需要安装新调试包后在设备上确认。
+
+## 28. AGC 开发者名称一致性修复（当前）
+
+- **审核反馈**：AGC 提示“应用内关于模块展示的公司名称与在 HarmonyOS 开发者中心提交的开发者信息不一致”。开发者中心登记为个人开发者 **王松林**，签名证书主体也是该姓名；应用关于页此前显示别名 `damncabbage`，与审核名称不一致。
+- **修复范围**：关于页“开发者”在全部六个 locale 资源中改为 `王松林`；关于页版权署名、根目录与 rawfile 内的 VeloDisk LICENSE / THIRD_PARTY_NOTICES、仓库 LICENSE、README 中的 VeloDisk 修改部分署名统一为 `王松林`；`AppScope/app.json5` 的 `vendor` 改为 `王松林`。邮箱 `damncabbage@163.com`、品牌 `VeloDisk`、包名 `com.damncabbage.velodisk`、版本 `0.9.0 / 1006002` 保持不变。
+- **构建验证**：以 `release` 签名构建 `.app`，`CompileArkTS`、`PackageHap`、`SignHap`、`PackageApp`、`SignApp` 全部通过；新包 `vendor` 为 `王松林`，`buildMode` 为 `release`、`debug` 为 `false`，权限仍只有 `ohos.permission.GET_STORAGE_VOLUME_INFO`。`resources.index` 含 UTF-8 编码的 `王松林`，不再含用作展示名的 `damncabbage`；包名、邮箱与仓库地址中的 `damncabbage` 不属于展示名。
+- **签名与测试**：`hap-sign-tool verify-app` 成功，Profile 为 `release` / `app_gallery`、bundle 为 `com.damncabbage.velodisk`；`tests/report` 与 `tests/read-groups` 通过。应用逻辑代码未改动，本轮上架需上传重新构建的 APP，并在 AGC 重新运行生态检测。
+- **交付**：`dist/VeloDisk-0.9.0-release-signed.app`，SHA-256 `d9cdbd27c8c95abad734fde2a76b4b6b4267ee3f32d66edc008da4ccd7cfab46`。本机 `build-profile.json5` 已恢复为 `default` 调试签名，方便继续在 DevEco 运行。

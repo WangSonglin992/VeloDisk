@@ -1,7 +1,7 @@
 {
   "app": {
     "bundleName": "com.damncabbage.velodisk",
-    "vendor": "damncabbage",
+    "vendor": "王松林",
     "versionCode": 1006002,
     "versionName": "0.9.0",
     "icon": "$media:layered_image",
